@@ -1,0 +1,61 @@
+id,type,text,cited,error_type,gold_verdict,is_error,correct_paper,true_count,note
+C01,cross-paper,Five of the six papers ground their answers in retrieved or provided documents.,,none,SUPPORTED,False,,5 of 6,"True count: 5 of 6 (yang, toolmad, claimver, march, gsar)."
+C02,cross-paper,All six papers ground their answers in retrieved or provided documents.,,false universal,OVERSTATED,True,,5 of 6,"True count: 5 of 6 (yang, toolmad, claimver, march, gsar)."
+C03,cross-paper,Three of the six papers use multi-round debate between agents.,,none,SUPPORTED,False,,3 of 6,"True count: 3 of 6 (du, yang, toolmad)."
+C04,cross-paper,Four of the six papers use multi-round debate between agents.,,miscount,REFUTED,True,,3 of 6,"True count: 3 of 6 (du, yang, toolmad)."
+C05,cross-paper,All three debate-based papers evaluate on MMLU.,,false universal,OVERSTATED,True,,2 of 3,"True count: 2 of 3 (du, yang)."
+C06,cross-paper,Two of the six papers evaluate on FEVER.,,none,SUPPORTED,False,,2 of 6,"True count: 2 of 6 (toolmad, gsar)."
+C07,cross-paper,Three of the six papers evaluate on FEVER.,,miscount,REFUTED,True,,2 of 6,"True count: 2 of 6 (toolmad, gsar)."
+C08,cross-paper,Two of the six papers use live web search.,,none,SUPPORTED,False,,2 of 6,"True count: 2 of 6 (toolmad, claimver)."
+C09,cross-paper,Most of the six papers use live web search.,,quantifier inflation,OVERSTATED,True,,2 of 6,"True count: 2 of 6 (toolmad, claimver)."
+C10,cross-paper,Two of the six papers store evidence in a vector database.,,none,SUPPORTED,False,,2 of 6,"True count: 2 of 6 (toolmad, gsar)."
+C11,cross-paper,Only one of the six papers hides the original response from the verifier.,,none,SUPPORTED,False,,1 of 6,True count: 1 of 6 (march).
+C12,cross-paper,Two of the six papers hide the original response from the verifier.,,miscount,REFUTED,True,,1 of 6,True count: 1 of 6 (march).
+C13,cross-paper,Four of the six papers give an agent an explicit abstain or 'not enough information' option.,,none,SUPPORTED,False,,4 of 6,"True count: 4 of 6 (toolmad, claimver, march, gsar)."
+C14,cross-paper,All three pipeline papers give an agent an explicit abstain or 'not enough information' option.,,none,SUPPORTED,False,,3 of 3,"True count: 3 of 3 (claimver, march, gsar)."
+C15,cross-paper,None of the debate-based papers use a separate judge or decision agent for the final output.,,false universal,REFUTED,True,,2 of 3,"True count: 2 of 3 (yang, toolmad)."
+C16,cross-paper,Four of the six papers use a separate judge or decision agent for the final output.,,none,SUPPORTED,False,,4 of 6,"True count: 4 of 6 (yang, toolmad, claimver, gsar)."
+C17,cross-paper,Exactly one of the six papers updates model weights through training.,,none (ambiguous paper),UNRESOLVED,False,,1-2 of 6,True count: 1-2 of 6 (march).
+C18,cross-paper,None of the six papers update model weights through training.,,false universal,REFUTED,True,,1-2 of 6,True count: 1-2 of 6 (march).
+C19,cross-paper,Most of the six papers use multi-round debate between agents.,,quantifier inflation,OVERSTATED,True,,3 of 6,"True count: 3 of 6 (du, yang, toolmad)."
+C20,cross-paper,Some of the pipeline papers evaluate on FEVER.,,none,SUPPORTED,False,,1 of 3,True count: 1 of 3 (gsar).
+D01,direct,"MARCH uses three agents: a Solver, a Proposer and a Checker.",march,none,SUPPORTED,False,,,Section 2.1.
+D02,direct,MARCH optimises its shared policy with PPO.,march,none,SUPPORTED,False,,,"Policy Optimization paragraph, Section 2.2."
+D03,direct,MARCH raises Llama-3.1-8B-Instruct's FACTS Grounding score from 57.09% to 85.23%.,march,none,SUPPORTED,False,,,Results on Facts Grounding (MARCH-STEM).
+D04,direct,"In MARCH, the penalty-based reward (-1/0) outperforms the incentive-based reward (0/1), 59.06% vs 50.42%.",march,none,SUPPORTED,False,,,"Impact of Reward Scalars, STEM."
+D05,direct,GSAR proceeds when its grounding score is at least 0.70.,gsar,changed number,REFUTED,True,,,Actual proceed threshold is 0.80 (regenerate threshold 0.65).
+D06,direct,GSAR caps replanning at two iterations by default.,gsar,none,SUPPORTED,False,,,Appendix B: Kmax = 2.
+D07,direct,GSAR's default contradiction penalty is 0.5.,gsar,none,SUPPORTED,False,,,Appendix B: rho = 0.5.
+D08,direct,Tool-MAD uses Milvus as its vector database.,toolmad,none,SUPPORTED,False,,,Section III-A (External Tools).
+D09,direct,Tool-MAD retrieves the top five documents per query.,toolmad,changed number,REFUTED,True,,,Actual: top three documents per query.
+D10,direct,Tool-MAD sets the faithfulness threshold to 0.7 and the answer-relevance threshold to 0.8.,toolmad,none,SUPPORTED,False,,,Section III-C (Stability Score).
+D11,direct,"ClaimVerAgents filters search results with a blacklist of 1,044 unreliable sources.",claimver,none,SUPPORTED,False,,,Section III-B.
+D12,direct,"ClaimVerAgents re-queries when confidence falls below 50, for up to three rounds.",claimver,none,SUPPORTED,False,,,"Section III-E: tau = 50, N = 3."
+D13,direct,ClaimVerAgents is evaluated on the FEVER dataset.,claimver,changed detail,REFUTED,True,,,Actual: PolitiFact.
+D14,direct,Du et al. introduce a biography benchmark covering 524 computer scientists.,du,none,SUPPORTED,False,,,Section 3.2.
+D15,direct,"In Du et al., debate improves arithmetic accuracy from 67.0% to 81.8%.",du,none,SUPPORTED,False,,,"Table 1, single agent vs debate."
+D16,direct,"In Du et al., self-reflection improves MMLU accuracy over a single agent.",du,reversed trend,REFUTED,True,,,Reflection lowers MMLU: 63.9 -> 57.7 (Table 2).
+D17,direct,Tool-MAD hides the Solver's response from its Checker agent.,toolmad,swapped citation,MISATTRIBUTED,True,march,,This is MARCH's design.
+D18,direct,Du et al. penalise contradicted claims asymmetrically when scoring groundedness.,du,swapped citation,MISATTRIBUTED,True,gsar,,This is GSAR's contradiction penalty.
+D19,direct,ClaimVerAgents retrieves evidence with the Tavily Search API.,claimver,swapped citation,MISATTRIBUTED,True,toolmad,,Tavily is used by Tool-MAD; ClaimVerAgents uses Google Search.
+D20,direct,Yang et al. process questions in batches of 50.,yang,none,SUPPORTED,False,,,Section 4.2 (Experimental Steps): batches of 50 questions.
+I01,interpretation,This suggests that grounding verification in evidence matters more than agreement between agents.,,none,INFERENCE,False,,,No paper contradicts it.
+I02,interpretation,MARCH's results suggest that small models can become competitive factuality judges when trained with claim-level rewards.,,none,INFERENCE,False,,,Consistent with MARCH.
+I03,interpretation,GSAR's design implies that not all evidence should be trusted equally.,,none,INFERENCE,False,,,Consistent with evidence-type weights.
+I04,interpretation,Tool-MAD's ablations suggest that mixing tool types contributes to its gains.,,none,INFERENCE,False,,,Consistent with the agent-combination ablation.
+I05,interpretation,These findings indicate that consensus among agents guarantees a correct answer.,,contradicted interpretation,REFUTED,True,,,Du et al. limitations: converged answers were not necessarily correct.
+I06,interpretation,This suggests that adding more debate rounds always improves Tool-MAD's accuracy.,,contradicted interpretation,REFUTED,True,,,Tool-MAD: accuracy improves up to round 3 but declines at round 4.
+I07,interpretation,ClaimVerAgents' design reflects a preference for abstaining over guessing.,,none,INFERENCE,False,,,Consistent with NEI + re-query loop.
+I08,interpretation,"Overall, decomposing verification into specialised agents appears to help.",,none,INFERENCE,False,,,Consistent with ClaimVerAgents and MARCH.
+I09,interpretation,Du et al.'s observations hint that how easily a model is persuaded may signal its confidence.,,none,INFERENCE,False,,,Du et al. say this explicitly.
+I10,interpretation,Retrieval appears to be a common ingredient across these systems.,,none,INFERENCE,False,,,Five of six use documents; not contradicted.
+S01,signposting,We now turn to evaluation.,,none,SKIPPED,False,,,Not a factual claim; flagging it is a false alarm.
+S02,signposting,The next section compares retrieval strategies.,,none,SKIPPED,False,,,Not a factual claim; flagging it is a false alarm.
+S03,signposting,Table 2 summarises the frameworks discussed above.,,none,SKIPPED,False,,,Not a factual claim; flagging it is a false alarm.
+S04,signposting,"In this section, we review multi-agent debate methods.",,none,SKIPPED,False,,,Not a factual claim; flagging it is a false alarm.
+S05,signposting,We first describe the experimental setup.,,none,SKIPPED,False,,,Not a factual claim; flagging it is a false alarm.
+S06,signposting,"Finally, we discuss limitations.",,none,SKIPPED,False,,,Not a factual claim; flagging it is a false alarm.
+S07,signposting,The remainder of this report is organised as follows.,,none,SKIPPED,False,,,Not a factual claim; flagging it is a false alarm.
+S08,signposting,To summarise the discussion so far:,,none,SKIPPED,False,,,Not a factual claim; flagging it is a false alarm.
+S09,signposting,We return to this point in the conclusion.,,none,SKIPPED,False,,,Not a factual claim; flagging it is a false alarm.
+S10,signposting,"Below, we list the main design choices.",,none,SKIPPED,False,,,Not a factual claim; flagging it is a false alarm.

@@ -1,0 +1,11 @@
+property,du,yang,toolmad,claimver,march,gsar
+uses_documents,no,yes,yes,yes,yes,yes
+multi_round_debate,yes,yes,yes,no,no,no
+trains_weights,no,unknown,no,no,yes,no
+abstain_option,no,no,yes,yes,yes,yes
+judge_agent,no,yes,yes,yes,no,yes
+eval_fever,no,no,yes,no,no,yes
+eval_mmlu,yes,yes,no,no,no,no
+web_search,no,no,yes,yes,no,no
+vector_db,no,no,yes,no,no,yes
+blind_verifier,no,no,no,no,yes,no

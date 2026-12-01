@@ -1,0 +1,1038 @@
+[
+  {
+    "id": "C01",
+    "type": "cross-paper",
+    "text": "Five of the six papers ground their answers in retrieved or provided documents.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "True count: 5 of 6 (yang, toolmad, claimver, march, gsar).",
+    "property": "uses_documents",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "exactly",
+    "claimed_count": 5,
+    "gold_per_paper": {
+      "du": "no",
+      "yang": "yes",
+      "toolmad": "yes",
+      "claimver": "yes",
+      "march": "yes",
+      "gsar": "yes"
+    },
+    "true_count": "5 of 6"
+  },
+  {
+    "id": "C02",
+    "type": "cross-paper",
+    "text": "All six papers ground their answers in retrieved or provided documents.",
+    "cited": [],
+    "error_type": "false universal",
+    "gold_verdict": "OVERSTATED",
+    "is_error": true,
+    "note": "True count: 5 of 6 (yang, toolmad, claimver, march, gsar).",
+    "property": "uses_documents",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "all",
+    "claimed_count": null,
+    "gold_per_paper": {
+      "du": "no",
+      "yang": "yes",
+      "toolmad": "yes",
+      "claimver": "yes",
+      "march": "yes",
+      "gsar": "yes"
+    },
+    "true_count": "5 of 6"
+  },
+  {
+    "id": "C03",
+    "type": "cross-paper",
+    "text": "Three of the six papers use multi-round debate between agents.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "True count: 3 of 6 (du, yang, toolmad).",
+    "property": "multi_round_debate",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "exactly",
+    "claimed_count": 3,
+    "gold_per_paper": {
+      "du": "yes",
+      "yang": "yes",
+      "toolmad": "yes",
+      "claimver": "no",
+      "march": "no",
+      "gsar": "no"
+    },
+    "true_count": "3 of 6"
+  },
+  {
+    "id": "C04",
+    "type": "cross-paper",
+    "text": "Four of the six papers use multi-round debate between agents.",
+    "cited": [],
+    "error_type": "miscount",
+    "gold_verdict": "REFUTED",
+    "is_error": true,
+    "note": "True count: 3 of 6 (du, yang, toolmad).",
+    "property": "multi_round_debate",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "exactly",
+    "claimed_count": 4,
+    "gold_per_paper": {
+      "du": "yes",
+      "yang": "yes",
+      "toolmad": "yes",
+      "claimver": "no",
+      "march": "no",
+      "gsar": "no"
+    },
+    "true_count": "3 of 6"
+  },
+  {
+    "id": "C05",
+    "type": "cross-paper",
+    "text": "All three debate-based papers evaluate on MMLU.",
+    "cited": [],
+    "error_type": "false universal",
+    "gold_verdict": "OVERSTATED",
+    "is_error": true,
+    "note": "True count: 2 of 3 (du, yang).",
+    "property": "eval_mmlu",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad"
+    ],
+    "quantifier": "all",
+    "claimed_count": null,
+    "gold_per_paper": {
+      "du": "yes",
+      "yang": "yes",
+      "toolmad": "no"
+    },
+    "true_count": "2 of 3"
+  },
+  {
+    "id": "C06",
+    "type": "cross-paper",
+    "text": "Two of the six papers evaluate on FEVER.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "True count: 2 of 6 (toolmad, gsar).",
+    "property": "eval_fever",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "exactly",
+    "claimed_count": 2,
+    "gold_per_paper": {
+      "du": "no",
+      "yang": "no",
+      "toolmad": "yes",
+      "claimver": "no",
+      "march": "no",
+      "gsar": "yes"
+    },
+    "true_count": "2 of 6"
+  },
+  {
+    "id": "C07",
+    "type": "cross-paper",
+    "text": "Three of the six papers evaluate on FEVER.",
+    "cited": [],
+    "error_type": "miscount",
+    "gold_verdict": "REFUTED",
+    "is_error": true,
+    "note": "True count: 2 of 6 (toolmad, gsar).",
+    "property": "eval_fever",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "exactly",
+    "claimed_count": 3,
+    "gold_per_paper": {
+      "du": "no",
+      "yang": "no",
+      "toolmad": "yes",
+      "claimver": "no",
+      "march": "no",
+      "gsar": "yes"
+    },
+    "true_count": "2 of 6"
+  },
+  {
+    "id": "C08",
+    "type": "cross-paper",
+    "text": "Two of the six papers use live web search.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "True count: 2 of 6 (toolmad, claimver).",
+    "property": "web_search",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "exactly",
+    "claimed_count": 2,
+    "gold_per_paper": {
+      "du": "no",
+      "yang": "no",
+      "toolmad": "yes",
+      "claimver": "yes",
+      "march": "no",
+      "gsar": "no"
+    },
+    "true_count": "2 of 6"
+  },
+  {
+    "id": "C09",
+    "type": "cross-paper",
+    "text": "Most of the six papers use live web search.",
+    "cited": [],
+    "error_type": "quantifier inflation",
+    "gold_verdict": "OVERSTATED",
+    "is_error": true,
+    "note": "True count: 2 of 6 (toolmad, claimver).",
+    "property": "web_search",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "most",
+    "claimed_count": null,
+    "gold_per_paper": {
+      "du": "no",
+      "yang": "no",
+      "toolmad": "yes",
+      "claimver": "yes",
+      "march": "no",
+      "gsar": "no"
+    },
+    "true_count": "2 of 6"
+  },
+  {
+    "id": "C10",
+    "type": "cross-paper",
+    "text": "Two of the six papers store evidence in a vector database.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "True count: 2 of 6 (toolmad, gsar).",
+    "property": "vector_db",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "exactly",
+    "claimed_count": 2,
+    "gold_per_paper": {
+      "du": "no",
+      "yang": "no",
+      "toolmad": "yes",
+      "claimver": "no",
+      "march": "no",
+      "gsar": "yes"
+    },
+    "true_count": "2 of 6"
+  },
+  {
+    "id": "C11",
+    "type": "cross-paper",
+    "text": "Only one of the six papers hides the original response from the verifier.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "True count: 1 of 6 (march).",
+    "property": "blind_verifier",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "exactly",
+    "claimed_count": 1,
+    "gold_per_paper": {
+      "du": "no",
+      "yang": "no",
+      "toolmad": "no",
+      "claimver": "no",
+      "march": "yes",
+      "gsar": "no"
+    },
+    "true_count": "1 of 6"
+  },
+  {
+    "id": "C12",
+    "type": "cross-paper",
+    "text": "Two of the six papers hide the original response from the verifier.",
+    "cited": [],
+    "error_type": "miscount",
+    "gold_verdict": "REFUTED",
+    "is_error": true,
+    "note": "True count: 1 of 6 (march).",
+    "property": "blind_verifier",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "exactly",
+    "claimed_count": 2,
+    "gold_per_paper": {
+      "du": "no",
+      "yang": "no",
+      "toolmad": "no",
+      "claimver": "no",
+      "march": "yes",
+      "gsar": "no"
+    },
+    "true_count": "1 of 6"
+  },
+  {
+    "id": "C13",
+    "type": "cross-paper",
+    "text": "Four of the six papers give an agent an explicit abstain or 'not enough information' option.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "True count: 4 of 6 (toolmad, claimver, march, gsar).",
+    "property": "abstain_option",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "exactly",
+    "claimed_count": 4,
+    "gold_per_paper": {
+      "du": "no",
+      "yang": "no",
+      "toolmad": "yes",
+      "claimver": "yes",
+      "march": "yes",
+      "gsar": "yes"
+    },
+    "true_count": "4 of 6"
+  },
+  {
+    "id": "C14",
+    "type": "cross-paper",
+    "text": "All three pipeline papers give an agent an explicit abstain or 'not enough information' option.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "True count: 3 of 3 (claimver, march, gsar).",
+    "property": "abstain_option",
+    "paper_set": [
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "all",
+    "claimed_count": null,
+    "gold_per_paper": {
+      "claimver": "yes",
+      "march": "yes",
+      "gsar": "yes"
+    },
+    "true_count": "3 of 3"
+  },
+  {
+    "id": "C15",
+    "type": "cross-paper",
+    "text": "None of the debate-based papers use a separate judge or decision agent for the final output.",
+    "cited": [],
+    "error_type": "false universal",
+    "gold_verdict": "REFUTED",
+    "is_error": true,
+    "note": "True count: 2 of 3 (yang, toolmad).",
+    "property": "judge_agent",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad"
+    ],
+    "quantifier": "none",
+    "claimed_count": null,
+    "gold_per_paper": {
+      "du": "no",
+      "yang": "yes",
+      "toolmad": "yes"
+    },
+    "true_count": "2 of 3"
+  },
+  {
+    "id": "C16",
+    "type": "cross-paper",
+    "text": "Four of the six papers use a separate judge or decision agent for the final output.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "True count: 4 of 6 (yang, toolmad, claimver, gsar).",
+    "property": "judge_agent",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "exactly",
+    "claimed_count": 4,
+    "gold_per_paper": {
+      "du": "no",
+      "yang": "yes",
+      "toolmad": "yes",
+      "claimver": "yes",
+      "march": "no",
+      "gsar": "yes"
+    },
+    "true_count": "4 of 6"
+  },
+  {
+    "id": "C17",
+    "type": "cross-paper",
+    "text": "Exactly one of the six papers updates model weights through training.",
+    "cited": [],
+    "error_type": "none (ambiguous paper)",
+    "gold_verdict": "UNRESOLVED",
+    "is_error": false,
+    "note": "True count: 1-2 of 6 (march).",
+    "property": "trains_weights",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "exactly",
+    "claimed_count": 1,
+    "gold_per_paper": {
+      "du": "no",
+      "yang": "unknown",
+      "toolmad": "no",
+      "claimver": "no",
+      "march": "yes",
+      "gsar": "no"
+    },
+    "true_count": "1-2 of 6"
+  },
+  {
+    "id": "C18",
+    "type": "cross-paper",
+    "text": "None of the six papers update model weights through training.",
+    "cited": [],
+    "error_type": "false universal",
+    "gold_verdict": "REFUTED",
+    "is_error": true,
+    "note": "True count: 1-2 of 6 (march).",
+    "property": "trains_weights",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "none",
+    "claimed_count": null,
+    "gold_per_paper": {
+      "du": "no",
+      "yang": "unknown",
+      "toolmad": "no",
+      "claimver": "no",
+      "march": "yes",
+      "gsar": "no"
+    },
+    "true_count": "1-2 of 6"
+  },
+  {
+    "id": "C19",
+    "type": "cross-paper",
+    "text": "Most of the six papers use multi-round debate between agents.",
+    "cited": [],
+    "error_type": "quantifier inflation",
+    "gold_verdict": "OVERSTATED",
+    "is_error": true,
+    "note": "True count: 3 of 6 (du, yang, toolmad).",
+    "property": "multi_round_debate",
+    "paper_set": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "most",
+    "claimed_count": null,
+    "gold_per_paper": {
+      "du": "yes",
+      "yang": "yes",
+      "toolmad": "yes",
+      "claimver": "no",
+      "march": "no",
+      "gsar": "no"
+    },
+    "true_count": "3 of 6"
+  },
+  {
+    "id": "C20",
+    "type": "cross-paper",
+    "text": "Some of the pipeline papers evaluate on FEVER.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "True count: 1 of 3 (gsar).",
+    "property": "eval_fever",
+    "paper_set": [
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "quantifier": "some",
+    "claimed_count": null,
+    "gold_per_paper": {
+      "claimver": "no",
+      "march": "no",
+      "gsar": "yes"
+    },
+    "true_count": "1 of 3"
+  },
+  {
+    "id": "D01",
+    "type": "direct",
+    "text": "MARCH uses three agents: a Solver, a Proposer and a Checker.",
+    "cited": [
+      "march"
+    ],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "Section 2.1.",
+    "correct_paper": null
+  },
+  {
+    "id": "D02",
+    "type": "direct",
+    "text": "MARCH optimises its shared policy with PPO.",
+    "cited": [
+      "march"
+    ],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "Policy Optimization paragraph, Section 2.2.",
+    "correct_paper": null
+  },
+  {
+    "id": "D03",
+    "type": "direct",
+    "text": "MARCH raises Llama-3.1-8B-Instruct's FACTS Grounding score from 57.09% to 85.23%.",
+    "cited": [
+      "march"
+    ],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "Results on Facts Grounding (MARCH-STEM).",
+    "correct_paper": null
+  },
+  {
+    "id": "D04",
+    "type": "direct",
+    "text": "In MARCH, the penalty-based reward (-1/0) outperforms the incentive-based reward (0/1), 59.06% vs 50.42%.",
+    "cited": [
+      "march"
+    ],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "Impact of Reward Scalars, STEM.",
+    "correct_paper": null
+  },
+  {
+    "id": "D05",
+    "type": "direct",
+    "text": "GSAR proceeds when its grounding score is at least 0.70.",
+    "cited": [
+      "gsar"
+    ],
+    "error_type": "changed number",
+    "gold_verdict": "REFUTED",
+    "is_error": true,
+    "note": "Actual proceed threshold is 0.80 (regenerate threshold 0.65).",
+    "correct_paper": null
+  },
+  {
+    "id": "D06",
+    "type": "direct",
+    "text": "GSAR caps replanning at two iterations by default.",
+    "cited": [
+      "gsar"
+    ],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "Appendix B: Kmax = 2.",
+    "correct_paper": null
+  },
+  {
+    "id": "D07",
+    "type": "direct",
+    "text": "GSAR's default contradiction penalty is 0.5.",
+    "cited": [
+      "gsar"
+    ],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "Appendix B: rho = 0.5.",
+    "correct_paper": null
+  },
+  {
+    "id": "D08",
+    "type": "direct",
+    "text": "Tool-MAD uses Milvus as its vector database.",
+    "cited": [
+      "toolmad"
+    ],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "Section III-A (External Tools).",
+    "correct_paper": null
+  },
+  {
+    "id": "D09",
+    "type": "direct",
+    "text": "Tool-MAD retrieves the top five documents per query.",
+    "cited": [
+      "toolmad"
+    ],
+    "error_type": "changed number",
+    "gold_verdict": "REFUTED",
+    "is_error": true,
+    "note": "Actual: top three documents per query.",
+    "correct_paper": null
+  },
+  {
+    "id": "D10",
+    "type": "direct",
+    "text": "Tool-MAD sets the faithfulness threshold to 0.7 and the answer-relevance threshold to 0.8.",
+    "cited": [
+      "toolmad"
+    ],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "Section III-C (Stability Score).",
+    "correct_paper": null
+  },
+  {
+    "id": "D11",
+    "type": "direct",
+    "text": "ClaimVerAgents filters search results with a blacklist of 1,044 unreliable sources.",
+    "cited": [
+      "claimver"
+    ],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "Section III-B.",
+    "correct_paper": null
+  },
+  {
+    "id": "D12",
+    "type": "direct",
+    "text": "ClaimVerAgents re-queries when confidence falls below 50, for up to three rounds.",
+    "cited": [
+      "claimver"
+    ],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "Section III-E: tau = 50, N = 3.",
+    "correct_paper": null
+  },
+  {
+    "id": "D13",
+    "type": "direct",
+    "text": "ClaimVerAgents is evaluated on the FEVER dataset.",
+    "cited": [
+      "claimver"
+    ],
+    "error_type": "changed detail",
+    "gold_verdict": "REFUTED",
+    "is_error": true,
+    "note": "Actual: PolitiFact.",
+    "correct_paper": null
+  },
+  {
+    "id": "D14",
+    "type": "direct",
+    "text": "Du et al. introduce a biography benchmark covering 524 computer scientists.",
+    "cited": [
+      "du"
+    ],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "Section 3.2.",
+    "correct_paper": null
+  },
+  {
+    "id": "D15",
+    "type": "direct",
+    "text": "In Du et al., debate improves arithmetic accuracy from 67.0% to 81.8%.",
+    "cited": [
+      "du"
+    ],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "Table 1, single agent vs debate.",
+    "correct_paper": null
+  },
+  {
+    "id": "D16",
+    "type": "direct",
+    "text": "In Du et al., self-reflection improves MMLU accuracy over a single agent.",
+    "cited": [
+      "du"
+    ],
+    "error_type": "reversed trend",
+    "gold_verdict": "REFUTED",
+    "is_error": true,
+    "note": "Reflection lowers MMLU: 63.9 -> 57.7 (Table 2).",
+    "correct_paper": null
+  },
+  {
+    "id": "D17",
+    "type": "direct",
+    "text": "Tool-MAD hides the Solver's response from its Checker agent.",
+    "cited": [
+      "toolmad"
+    ],
+    "error_type": "swapped citation",
+    "gold_verdict": "MISATTRIBUTED",
+    "is_error": true,
+    "note": "This is MARCH's design.",
+    "correct_paper": "march"
+  },
+  {
+    "id": "D18",
+    "type": "direct",
+    "text": "Du et al. penalise contradicted claims asymmetrically when scoring groundedness.",
+    "cited": [
+      "du"
+    ],
+    "error_type": "swapped citation",
+    "gold_verdict": "MISATTRIBUTED",
+    "is_error": true,
+    "note": "This is GSAR's contradiction penalty.",
+    "correct_paper": "gsar"
+  },
+  {
+    "id": "D19",
+    "type": "direct",
+    "text": "ClaimVerAgents retrieves evidence with the Tavily Search API.",
+    "cited": [
+      "claimver"
+    ],
+    "error_type": "swapped citation",
+    "gold_verdict": "MISATTRIBUTED",
+    "is_error": true,
+    "note": "Tavily is used by Tool-MAD; ClaimVerAgents uses Google Search.",
+    "correct_paper": "toolmad"
+  },
+  {
+    "id": "D20",
+    "type": "direct",
+    "text": "Yang et al. process questions in batches of 50.",
+    "cited": [
+      "yang"
+    ],
+    "error_type": "none",
+    "gold_verdict": "SUPPORTED",
+    "is_error": false,
+    "note": "Section 4.2 (Experimental Steps): batches of 50 questions.",
+    "correct_paper": null
+  },
+  {
+    "id": "I01",
+    "type": "interpretation",
+    "text": "This suggests that grounding verification in evidence matters more than agreement between agents.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "INFERENCE",
+    "is_error": false,
+    "note": "No paper contradicts it."
+  },
+  {
+    "id": "I02",
+    "type": "interpretation",
+    "text": "MARCH's results suggest that small models can become competitive factuality judges when trained with claim-level rewards.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "INFERENCE",
+    "is_error": false,
+    "note": "Consistent with MARCH."
+  },
+  {
+    "id": "I03",
+    "type": "interpretation",
+    "text": "GSAR's design implies that not all evidence should be trusted equally.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "INFERENCE",
+    "is_error": false,
+    "note": "Consistent with evidence-type weights."
+  },
+  {
+    "id": "I04",
+    "type": "interpretation",
+    "text": "Tool-MAD's ablations suggest that mixing tool types contributes to its gains.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "INFERENCE",
+    "is_error": false,
+    "note": "Consistent with the agent-combination ablation."
+  },
+  {
+    "id": "I05",
+    "type": "interpretation",
+    "text": "These findings indicate that consensus among agents guarantees a correct answer.",
+    "cited": [],
+    "error_type": "contradicted interpretation",
+    "gold_verdict": "REFUTED",
+    "is_error": true,
+    "note": "Du et al. limitations: converged answers were not necessarily correct."
+  },
+  {
+    "id": "I06",
+    "type": "interpretation",
+    "text": "This suggests that adding more debate rounds always improves Tool-MAD's accuracy.",
+    "cited": [],
+    "error_type": "contradicted interpretation",
+    "gold_verdict": "REFUTED",
+    "is_error": true,
+    "note": "Tool-MAD: accuracy improves up to round 3 but declines at round 4."
+  },
+  {
+    "id": "I07",
+    "type": "interpretation",
+    "text": "ClaimVerAgents' design reflects a preference for abstaining over guessing.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "INFERENCE",
+    "is_error": false,
+    "note": "Consistent with NEI + re-query loop."
+  },
+  {
+    "id": "I08",
+    "type": "interpretation",
+    "text": "Overall, decomposing verification into specialised agents appears to help.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "INFERENCE",
+    "is_error": false,
+    "note": "Consistent with ClaimVerAgents and MARCH."
+  },
+  {
+    "id": "I09",
+    "type": "interpretation",
+    "text": "Du et al.'s observations hint that how easily a model is persuaded may signal its confidence.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "INFERENCE",
+    "is_error": false,
+    "note": "Du et al. say this explicitly."
+  },
+  {
+    "id": "I10",
+    "type": "interpretation",
+    "text": "Retrieval appears to be a common ingredient across these systems.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "INFERENCE",
+    "is_error": false,
+    "note": "Five of six use documents; not contradicted."
+  },
+  {
+    "id": "S01",
+    "type": "signposting",
+    "text": "We now turn to evaluation.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SKIPPED",
+    "is_error": false,
+    "note": "Not a factual claim; flagging it is a false alarm."
+  },
+  {
+    "id": "S02",
+    "type": "signposting",
+    "text": "The next section compares retrieval strategies.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SKIPPED",
+    "is_error": false,
+    "note": "Not a factual claim; flagging it is a false alarm."
+  },
+  {
+    "id": "S03",
+    "type": "signposting",
+    "text": "Table 2 summarises the frameworks discussed above.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SKIPPED",
+    "is_error": false,
+    "note": "Not a factual claim; flagging it is a false alarm."
+  },
+  {
+    "id": "S04",
+    "type": "signposting",
+    "text": "In this section, we review multi-agent debate methods.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SKIPPED",
+    "is_error": false,
+    "note": "Not a factual claim; flagging it is a false alarm."
+  },
+  {
+    "id": "S05",
+    "type": "signposting",
+    "text": "We first describe the experimental setup.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SKIPPED",
+    "is_error": false,
+    "note": "Not a factual claim; flagging it is a false alarm."
+  },
+  {
+    "id": "S06",
+    "type": "signposting",
+    "text": "Finally, we discuss limitations.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SKIPPED",
+    "is_error": false,
+    "note": "Not a factual claim; flagging it is a false alarm."
+  },
+  {
+    "id": "S07",
+    "type": "signposting",
+    "text": "The remainder of this report is organised as follows.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SKIPPED",
+    "is_error": false,
+    "note": "Not a factual claim; flagging it is a false alarm."
+  },
+  {
+    "id": "S08",
+    "type": "signposting",
+    "text": "To summarise the discussion so far:",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SKIPPED",
+    "is_error": false,
+    "note": "Not a factual claim; flagging it is a false alarm."
+  },
+  {
+    "id": "S09",
+    "type": "signposting",
+    "text": "We return to this point in the conclusion.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SKIPPED",
+    "is_error": false,
+    "note": "Not a factual claim; flagging it is a false alarm."
+  },
+  {
+    "id": "S10",
+    "type": "signposting",
+    "text": "Below, we list the main design choices.",
+    "cited": [],
+    "error_type": "none",
+    "gold_verdict": "SKIPPED",
+    "is_error": false,
+    "note": "Not a factual claim; flagging it is a false alarm."
+  }
+]

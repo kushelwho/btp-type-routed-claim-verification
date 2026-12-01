@@ -1,0 +1,188 @@
+{
+ "main": {
+  "standard_checker": {
+   "Cross-paper error recall (/9)": {
+    "hits": 7,
+    "total": 9
+   },
+   "Direct error recall (/7)": {
+    "hits": 6,
+    "total": 7
+   },
+   "Interpretation error recall (/2)": {
+    "hits": 2,
+    "total": 2
+   },
+   "Overall error recall (/18)": {
+    "hits": 15,
+    "total": 18
+   },
+   "False-alarm rate (/41) ↓": {
+    "hits": 8,
+    "total": 41
+   },
+   "Signposting false alarms (/10) ↓": {
+    "hits": 1,
+    "total": 10
+   },
+   "Flag precision": {
+    "hits": 15,
+    "total": 24
+   },
+   "Misattribution diagnosis (/3)": {
+    "hits": 0,
+    "total": 3
+   },
+   "Exact verdict accuracy (/60)": {
+    "hits": 25,
+    "total": 60
+   },
+   "Honest uncertainty: C17 `UNRESOLVED`?": "no (REFUTED)"
+  },
+  "full_system": {
+   "Cross-paper error recall (/9)": {
+    "hits": 7,
+    "total": 9
+   },
+   "Direct error recall (/7)": {
+    "hits": 6,
+    "total": 7
+   },
+   "Interpretation error recall (/2)": {
+    "hits": 2,
+    "total": 2
+   },
+   "Overall error recall (/18)": {
+    "hits": 15,
+    "total": 18
+   },
+   "False-alarm rate (/41) ↓": {
+    "hits": 3,
+    "total": 41
+   },
+   "Signposting false alarms (/10) ↓": {
+    "hits": 0,
+    "total": 10
+   },
+   "Flag precision": {
+    "hits": 15,
+    "total": 19
+   },
+   "Misattribution diagnosis (/3)": {
+    "hits": 2,
+    "total": 3
+   },
+   "Exact verdict accuracy (/60)": {
+    "hits": 51,
+    "total": 60
+   },
+   "Honest uncertainty: C17 `UNRESOLVED`?": "no (REFUTED)"
+  }
+ },
+ "by_error_type": {
+  "standard_checker": {
+   "Miscount": {
+    "hits": 2,
+    "total": 3
+   },
+   "False universal": {
+    "hits": 3,
+    "total": 4
+   },
+   "Quantifier inflation": {
+    "hits": 2,
+    "total": 2
+   },
+   "Changed number / detail": {
+    "hits": 3,
+    "total": 3
+   },
+   "Reversed trend": {
+    "hits": 0,
+    "total": 1
+   },
+   "Swapped citation": {
+    "hits": 3,
+    "total": 3
+   },
+   "Contradicted interpretation": {
+    "hits": 2,
+    "total": 2
+   }
+  },
+  "full_system": {
+   "Miscount": {
+    "hits": 2,
+    "total": 3
+   },
+   "False universal": {
+    "hits": 4,
+    "total": 4
+   },
+   "Quantifier inflation": {
+    "hits": 1,
+    "total": 2
+   },
+   "Changed number / detail": {
+    "hits": 3,
+    "total": 3
+   },
+   "Reversed trend": {
+    "hits": 0,
+    "total": 1
+   },
+   "Swapped citation": {
+    "hits": 3,
+    "total": 3
+   },
+   "Contradicted interpretation": {
+    "hits": 2,
+    "total": 2
+   }
+  }
+ },
+ "diagnostics": {
+  "Router accuracy (/60)": {
+   "hits": 59,
+   "total": 60
+  },
+  "Factual claims lost to signposting (/40) ↓": {
+   "hits": 0,
+   "total": 40
+  },
+  "Set resolution accuracy (/20)": {
+   "hits": 20,
+   "total": 20
+  },
+  "Per-paper answer accuracy (/57)": {
+   "hits": 52,
+   "total": 57
+  },
+  "Per-paper answer accuracy, of the cells it asked about": {
+   "hits": 52,
+   "total": 57
+  },
+  "Property identified (/20)": {
+   "hits": 20,
+   "total": 20
+  },
+  "Counting step given true per-paper answers (/20)": {
+   "hits": 20,
+   "total": 20
+  }
+ },
+ "cost": {
+  "standard_checker": {
+   "LLM calls (total)": "70",
+   "Tokens (total)": "138,763",
+   "Time (total)": "215 s of LLM time",
+   "LLM calls per claim": "1.17"
+  },
+  "full_system": {
+   "LLM calls (total)": "250",
+   "Tokens (total)": "495,801",
+   "Time (total)": "694 s of LLM time",
+   "LLM calls per claim": "4.17"
+  }
+ }
+}

@@ -1,0 +1,1341 @@
+[
+ {
+  "id": "C01",
+  "verdict": "SUPPORTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "no",
+   "yang": "yes",
+   "toolmad": "yes",
+   "claimver": "yes",
+   "march": "yes",
+   "gsar": "yes"
+  },
+  "count_range": [
+   5,
+   5
+  ],
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p2_c01",
+   "du_p2_c02",
+   "du_p3_c05",
+   "yang_p2_c01",
+   "yang_p8_c03",
+   "toolmad_p3_c02",
+   "toolmad_p1_c03",
+   "toolmad_p1_c05",
+   "claimver_p3_c03",
+   "claimver_p4_c01",
+   "march_p18_c02",
+   "march_p11_c05",
+   "march_p6_c04",
+   "march_p5_c04",
+   "march_p2_c04",
+   "gsar_p10_c02"
+  ]
+ },
+ {
+  "id": "C02",
+  "verdict": "OVERSTATED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "no",
+   "yang": "yes",
+   "toolmad": "yes",
+   "claimver": "yes",
+   "march": "yes",
+   "gsar": "yes"
+  },
+  "count_range": [
+   5,
+   5
+  ],
+  "correct_paper": null,
+  "fix": "Five of the six papers (Yang et al., Tool-MAD, ClaimVerAgents, MARCH, GSAR) ground their answers in retrieved or provided documents.",
+  "evidence": [
+   "du_p2_c01",
+   "du_p2_c02",
+   "du_p3_c05",
+   "yang_p2_c01",
+   "yang_p8_c03",
+   "toolmad_p3_c02",
+   "toolmad_p1_c03",
+   "toolmad_p1_c05",
+   "claimver_p3_c03",
+   "claimver_p4_c01",
+   "march_p18_c02",
+   "march_p11_c05",
+   "march_p6_c04",
+   "march_p5_c04",
+   "march_p2_c04",
+   "gsar_p10_c02"
+  ]
+ },
+ {
+  "id": "C03",
+  "verdict": "REFUTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "yes",
+   "yang": "yes",
+   "toolmad": "yes",
+   "claimver": "no",
+   "march": "no",
+   "gsar": "yes"
+  },
+  "count_range": [
+   4,
+   4
+  ],
+  "correct_paper": null,
+  "fix": "Four of the six papers (Du et al., Yang et al., Tool-MAD, GSAR) use multi-round debate between agents.",
+  "evidence": [
+   "du_p1_c03",
+   "du_p4_c01",
+   "du_p5_c04",
+   "yang_p13_c02",
+   "yang_p9_c01",
+   "yang_p7_c01",
+   "toolmad_p4_c01",
+   "toolmad_p5_c02",
+   "toolmad_p4_c02",
+   "claimver_p3_c02",
+   "claimver_p3_c03",
+   "march_p1_c02",
+   "march_p2_c04",
+   "march_p2_c05",
+   "march_p3_c03",
+   "gsar_p25_c04",
+   "gsar_p27_c02"
+  ]
+ },
+ {
+  "id": "C04",
+  "verdict": "SUPPORTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "yes",
+   "yang": "yes",
+   "toolmad": "yes",
+   "claimver": "no",
+   "march": "no",
+   "gsar": "yes"
+  },
+  "count_range": [
+   4,
+   4
+  ],
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p1_c03",
+   "du_p4_c01",
+   "du_p5_c04",
+   "yang_p13_c02",
+   "yang_p9_c01",
+   "yang_p7_c01",
+   "toolmad_p4_c01",
+   "toolmad_p5_c02",
+   "toolmad_p4_c02",
+   "claimver_p3_c02",
+   "claimver_p3_c03",
+   "march_p1_c02",
+   "march_p2_c04",
+   "march_p2_c05",
+   "march_p3_c03",
+   "gsar_p25_c04",
+   "gsar_p27_c02"
+  ]
+ },
+ {
+  "id": "C05",
+  "verdict": "OVERSTATED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "yes",
+   "yang": "yes",
+   "toolmad": "no"
+  },
+  "count_range": [
+   2,
+   2
+  ],
+  "correct_paper": null,
+  "fix": "Two of the three debate-based papers (Du et al., Yang et al.) evaluate on MMLU.",
+  "evidence": [
+   "du_p7_c01",
+   "yang_p18_c01",
+   "yang_p16_c01",
+   "yang_p17_c02",
+   "yang_p17_c01",
+   "toolmad_p8_c03",
+   "toolmad_p2_c01",
+   "toolmad_p8_c02",
+   "toolmad_p9_c01",
+   "toolmad_p7_c04",
+   "toolmad_p8_c04",
+   "toolmad_p10_c01",
+   "toolmad_p10_c03"
+  ]
+ },
+ {
+  "id": "C06",
+  "verdict": "SUPPORTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "no",
+   "yang": "no",
+   "toolmad": "yes",
+   "claimver": "no",
+   "march": "no",
+   "gsar": "yes"
+  },
+  "count_range": [
+   2,
+   2
+  ],
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p4_c02",
+   "du_p5_c03",
+   "du_p8_c02",
+   "du_p13_c01",
+   "du_p2_c01",
+   "du_p13_c03",
+   "yang_p13_c01",
+   "yang_p18_c03",
+   "yang_p18_c02",
+   "yang_p14_c02",
+   "yang_p14_c01",
+   "yang_p2_c03",
+   "yang_p7_c01",
+   "toolmad_p6_c05",
+   "toolmad_p9_c01",
+   "toolmad_p8_c05",
+   "toolmad_p10_c03",
+   "claimver_p1_c01",
+   "claimver_p3_c03",
+   "claimver_p4_c04",
+   "claimver_p4_c03",
+   "claimver_p1_c04",
+   "claimver_p3_c02",
+   "claimver_p1_c03",
+   "claimver_p5_c05",
+   "march_p9_c05",
+   "march_p9_c04",
+   "march_p6_c03",
+   "march_p21_c02",
+   "march_p8_c05",
+   "march_p1_c02",
+   "march_p6_c04",
+   "gsar_p9_c02",
+   "gsar_p19_c05",
+   "gsar_p20_c02"
+  ]
+ },
+ {
+  "id": "C07",
+  "verdict": "REFUTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "no",
+   "yang": "no",
+   "toolmad": "yes",
+   "claimver": "no",
+   "march": "no",
+   "gsar": "yes"
+  },
+  "count_range": [
+   2,
+   2
+  ],
+  "correct_paper": null,
+  "fix": "Two of the six papers (Tool-MAD, GSAR) evaluate on FEVER.",
+  "evidence": [
+   "du_p4_c02",
+   "du_p5_c03",
+   "du_p8_c02",
+   "du_p13_c01",
+   "du_p2_c01",
+   "du_p13_c03",
+   "yang_p13_c01",
+   "yang_p18_c03",
+   "yang_p18_c02",
+   "yang_p14_c02",
+   "yang_p14_c01",
+   "yang_p2_c03",
+   "yang_p7_c01",
+   "toolmad_p6_c05",
+   "toolmad_p9_c01",
+   "toolmad_p8_c05",
+   "toolmad_p10_c03",
+   "claimver_p1_c01",
+   "claimver_p3_c03",
+   "claimver_p4_c04",
+   "claimver_p4_c03",
+   "claimver_p1_c04",
+   "claimver_p3_c02",
+   "claimver_p1_c03",
+   "claimver_p5_c05",
+   "march_p9_c05",
+   "march_p9_c04",
+   "march_p6_c03",
+   "march_p21_c02",
+   "march_p8_c05",
+   "march_p1_c02",
+   "march_p6_c04",
+   "gsar_p9_c02",
+   "gsar_p19_c05",
+   "gsar_p20_c02"
+  ]
+ },
+ {
+  "id": "C08",
+  "verdict": "SUPPORTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "no",
+   "yang": "no",
+   "toolmad": "yes",
+   "claimver": "yes",
+   "march": "no",
+   "gsar": "no"
+  },
+  "count_range": [
+   2,
+   2
+  ],
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p1_c01",
+   "du_p1_c03",
+   "du_p2_c01",
+   "du_p9_c03",
+   "du_p1_c02",
+   "du_p4_c03",
+   "du_p4_c02",
+   "du_p13_c02",
+   "yang_p2_c03",
+   "yang_p1_c01",
+   "yang_p18_c03",
+   "yang_p13_c01",
+   "yang_p3_c02",
+   "yang_p12_c02",
+   "yang_p4_c03",
+   "toolmad_p3_c03",
+   "toolmad_p3_c02",
+   "claimver_p4_c01",
+   "claimver_p3_c01",
+   "march_p5_c04",
+   "march_p1_c02",
+   "march_p11_c04",
+   "march_p9_c03",
+   "gsar_p25_c04",
+   "gsar_p10_c03",
+   "gsar_p11_c02",
+   "gsar_p21_c03",
+   "gsar_p26_c02",
+   "gsar_p10_c02",
+   "gsar_p15_c02",
+   "gsar_p4_c01"
+  ]
+ },
+ {
+  "id": "C09",
+  "verdict": "OVERSTATED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "no",
+   "yang": "no",
+   "toolmad": "yes",
+   "claimver": "yes",
+   "march": "no",
+   "gsar": "no"
+  },
+  "count_range": [
+   2,
+   2
+  ],
+  "correct_paper": null,
+  "fix": "Two of the six papers (Tool-MAD, ClaimVerAgents) use live web search.",
+  "evidence": [
+   "du_p1_c01",
+   "du_p1_c03",
+   "du_p2_c01",
+   "du_p9_c03",
+   "du_p1_c02",
+   "du_p4_c03",
+   "du_p4_c02",
+   "du_p13_c02",
+   "yang_p2_c03",
+   "yang_p1_c01",
+   "yang_p18_c03",
+   "yang_p13_c01",
+   "yang_p3_c02",
+   "yang_p12_c02",
+   "yang_p4_c03",
+   "toolmad_p3_c03",
+   "toolmad_p3_c02",
+   "claimver_p4_c01",
+   "claimver_p3_c01",
+   "march_p5_c04",
+   "march_p1_c02",
+   "march_p11_c04",
+   "march_p9_c03",
+   "gsar_p25_c04",
+   "gsar_p10_c03",
+   "gsar_p11_c02",
+   "gsar_p21_c03",
+   "gsar_p26_c02",
+   "gsar_p10_c02",
+   "gsar_p15_c02",
+   "gsar_p4_c01"
+  ]
+ },
+ {
+  "id": "C10",
+  "verdict": "SUPPORTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "no",
+   "yang": "no",
+   "toolmad": "yes",
+   "claimver": "no",
+   "march": "no",
+   "gsar": "yes"
+  },
+  "count_range": [
+   2,
+   2
+  ],
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p1_c01",
+   "du_p9_c03",
+   "du_p4_c02",
+   "du_p2_c01",
+   "du_p22_c01",
+   "du_p5_c01",
+   "du_p8_c02",
+   "yang_p2_c03",
+   "yang_p13_c01",
+   "yang_p1_c01",
+   "yang_p2_c01",
+   "yang_p14_c01",
+   "yang_p18_c03",
+   "yang_p13_c03",
+   "yang_p8_c03",
+   "toolmad_p3_c02",
+   "claimver_p2_c04",
+   "claimver_p4_c03",
+   "claimver_p3_c03",
+   "claimver_p1_c01",
+   "claimver_p1_c03",
+   "claimver_p5_c05",
+   "claimver_p3_c02",
+   "claimver_p4_c04",
+   "march_p1_c02",
+   "march_p9_c04",
+   "march_p2_c05",
+   "march_p2_c04",
+   "march_p6_c04",
+   "march_p5_c04",
+   "march_p9_c03",
+   "gsar_p11_c03",
+   "gsar_p10_c02",
+   "gsar_p12_c02"
+  ]
+ },
+ {
+  "id": "C11",
+  "verdict": "SUPPORTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "no",
+   "yang": "no",
+   "toolmad": "no",
+   "claimver": "no",
+   "march": "yes",
+   "gsar": "no"
+  },
+  "count_range": [
+   1,
+   1
+  ],
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p4_c01",
+   "du_p3_c05",
+   "du_p14_c01",
+   "yang_p5_c02",
+   "yang_p8_c02",
+   "yang_p8_c03",
+   "toolmad_p4_c03",
+   "toolmad_p6_c03",
+   "claimver_p5_c04",
+   "claimver_p4_c03",
+   "march_p3_c03",
+   "march_p1_c02",
+   "march_p2_c05",
+   "gsar_p15_c02",
+   "gsar_p15_c01",
+   "gsar_p16_c02"
+  ]
+ },
+ {
+  "id": "C12",
+  "verdict": "REFUTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "no",
+   "yang": "no",
+   "toolmad": "no",
+   "claimver": "no",
+   "march": "yes",
+   "gsar": "no"
+  },
+  "count_range": [
+   1,
+   1
+  ],
+  "correct_paper": null,
+  "fix": "One of the six papers (MARCH) hides the original response from the verifier.",
+  "evidence": [
+   "du_p4_c01",
+   "du_p3_c05",
+   "du_p14_c01",
+   "yang_p5_c02",
+   "yang_p8_c02",
+   "yang_p8_c03",
+   "toolmad_p4_c03",
+   "toolmad_p6_c03",
+   "claimver_p5_c04",
+   "claimver_p4_c03",
+   "march_p3_c03",
+   "march_p1_c02",
+   "march_p2_c05",
+   "gsar_p15_c02",
+   "gsar_p15_c01",
+   "gsar_p16_c02"
+  ]
+ },
+ {
+  "id": "C13",
+  "verdict": "SUPPORTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "no",
+   "yang": "no",
+   "toolmad": "yes",
+   "claimver": "yes",
+   "march": "yes",
+   "gsar": "yes"
+  },
+  "count_range": [
+   4,
+   4
+  ],
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p2_c01",
+   "du_p13_c03",
+   "du_p7_c02",
+   "du_p3_c05",
+   "du_p14_c02",
+   "du_p4_c01",
+   "du_p14_c01",
+   "yang_p4_c01",
+   "yang_p5_c01",
+   "yang_p7_c02",
+   "yang_p9_c02",
+   "yang_p1_c04",
+   "toolmad_p6_c02",
+   "toolmad_p5_c03",
+   "claimver_p4_c02",
+   "claimver_p3_c02",
+   "claimver_p4_c03",
+   "march_p18_c02",
+   "march_p24_c04",
+   "gsar_p8_c02",
+   "gsar_p30_c03"
+  ]
+ },
+ {
+  "id": "C14",
+  "verdict": "SUPPORTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "claimver": "yes",
+   "march": "yes",
+   "gsar": "yes"
+  },
+  "count_range": [
+   3,
+   3
+  ],
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "claimver_p4_c02",
+   "claimver_p3_c02",
+   "claimver_p4_c03",
+   "march_p18_c02",
+   "march_p24_c04",
+   "gsar_p8_c02",
+   "gsar_p30_c03"
+  ]
+ },
+ {
+  "id": "C15",
+  "verdict": "REFUTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "no",
+   "yang": "no",
+   "toolmad": "yes"
+  },
+  "count_range": [
+   1,
+   1
+  ],
+  "correct_paper": null,
+  "fix": "One of the three debate-based papers (Tool-MAD) uses a separate judge or decision agent for the final output.",
+  "evidence": [
+   "du_p4_c02",
+   "du_p2_c01",
+   "du_p1_c01",
+   "yang_p8_c02",
+   "yang_p8_c01",
+   "yang_p5_c01",
+   "toolmad_p6_c04",
+   "toolmad_p6_c03"
+  ]
+ },
+ {
+  "id": "C16",
+  "verdict": "SUPPORTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "no",
+   "yang": "no",
+   "toolmad": "yes",
+   "claimver": "yes",
+   "march": "yes",
+   "gsar": "yes"
+  },
+  "count_range": [
+   4,
+   4
+  ],
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p4_c02",
+   "du_p2_c01",
+   "du_p1_c01",
+   "yang_p8_c02",
+   "yang_p8_c01",
+   "yang_p5_c01",
+   "toolmad_p6_c04",
+   "toolmad_p6_c03",
+   "claimver_p3_c03",
+   "claimver_p3_c01",
+   "march_p11_c04",
+   "march_p4_c04",
+   "march_p11_c03",
+   "gsar_p27_c02",
+   "gsar_p27_c01"
+  ]
+ },
+ {
+  "id": "C17",
+  "verdict": "REFUTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "no",
+   "yang": "yes",
+   "toolmad": "no",
+   "claimver": "no",
+   "march": "yes",
+   "gsar": "yes"
+  },
+  "count_range": [
+   3,
+   3
+  ],
+  "correct_paper": null,
+  "fix": "Three of the six papers (Yang et al., MARCH, GSAR) update model weights through training.",
+  "evidence": [
+   "du_p2_c01",
+   "du_p1_c02",
+   "du_p2_c02",
+   "du_p1_c03",
+   "du_p1_c01",
+   "yang_p5_c01",
+   "yang_p6_c02",
+   "yang_p15_c02",
+   "toolmad_p8_c02",
+   "toolmad_p8_c03",
+   "toolmad_p7_c04",
+   "toolmad_p9_c02",
+   "toolmad_p1_c02",
+   "claimver_p4_c03",
+   "claimver_p1_c04",
+   "claimver_p1_c03",
+   "claimver_p1_c02",
+   "claimver_p4_c04",
+   "claimver_p2_c04",
+   "march_p9_c04",
+   "march_p21_c01",
+   "march_p8_c04",
+   "march_p2_c05",
+   "gsar_p25_c03",
+   "gsar_p25_c04"
+  ]
+ },
+ {
+  "id": "C18",
+  "verdict": "REFUTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "no",
+   "yang": "yes",
+   "toolmad": "no",
+   "claimver": "no",
+   "march": "yes",
+   "gsar": "yes"
+  },
+  "count_range": [
+   3,
+   3
+  ],
+  "correct_paper": null,
+  "fix": "Three of the six papers (Yang et al., MARCH, GSAR) update model weights through training.",
+  "evidence": [
+   "du_p2_c01",
+   "du_p1_c02",
+   "du_p2_c02",
+   "du_p1_c03",
+   "du_p1_c01",
+   "yang_p5_c01",
+   "yang_p6_c02",
+   "yang_p15_c02",
+   "toolmad_p8_c02",
+   "toolmad_p8_c03",
+   "toolmad_p7_c04",
+   "toolmad_p9_c02",
+   "toolmad_p1_c02",
+   "claimver_p4_c03",
+   "claimver_p1_c04",
+   "claimver_p1_c03",
+   "claimver_p1_c02",
+   "claimver_p4_c04",
+   "claimver_p2_c04",
+   "march_p9_c04",
+   "march_p21_c01",
+   "march_p8_c04",
+   "march_p2_c05",
+   "gsar_p25_c03",
+   "gsar_p25_c04"
+  ]
+ },
+ {
+  "id": "C19",
+  "verdict": "SUPPORTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "du": "yes",
+   "yang": "yes",
+   "toolmad": "yes",
+   "claimver": "no",
+   "march": "no",
+   "gsar": "yes"
+  },
+  "count_range": [
+   4,
+   4
+  ],
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p1_c03",
+   "du_p4_c01",
+   "du_p5_c04",
+   "yang_p13_c02",
+   "yang_p9_c01",
+   "yang_p7_c01",
+   "toolmad_p4_c01",
+   "toolmad_p5_c02",
+   "toolmad_p4_c02",
+   "claimver_p3_c02",
+   "claimver_p3_c03",
+   "march_p1_c02",
+   "march_p2_c04",
+   "march_p2_c05",
+   "march_p3_c03",
+   "gsar_p25_c04",
+   "gsar_p27_c02"
+  ]
+ },
+ {
+  "id": "C20",
+  "verdict": "SUPPORTED",
+  "predicted_type": "cross-paper",
+  "per_paper": {
+   "claimver": "no",
+   "march": "no",
+   "gsar": "yes"
+  },
+  "count_range": [
+   1,
+   1
+  ],
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "claimver_p1_c01",
+   "claimver_p3_c03",
+   "claimver_p4_c04",
+   "claimver_p4_c03",
+   "claimver_p1_c04",
+   "claimver_p3_c02",
+   "claimver_p1_c03",
+   "claimver_p5_c05",
+   "march_p9_c05",
+   "march_p9_c04",
+   "march_p6_c03",
+   "march_p21_c02",
+   "march_p8_c05",
+   "march_p1_c02",
+   "march_p6_c04",
+   "gsar_p9_c02",
+   "gsar_p19_c05",
+   "gsar_p20_c02"
+  ]
+ },
+ {
+  "id": "D01",
+  "verdict": "SUPPORTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "march_p1_c02",
+   "march_p2_c04",
+   "march_p1_c01",
+   "march_p2_c05"
+  ]
+ },
+ {
+  "id": "D02",
+  "verdict": "SUPPORTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "march_p4_c04",
+   "march_p4_c02"
+  ]
+ },
+ {
+  "id": "D03",
+  "verdict": "SUPPORTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "march_p7_c02",
+   "march_p7_c01"
+  ]
+ },
+ {
+  "id": "D04",
+  "verdict": "SUPPORTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "march_p10_c04",
+   "march_p10_c03",
+   "march_p11_c01"
+  ]
+ },
+ {
+  "id": "D05",
+  "verdict": "REFUTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p15_c02"
+  ]
+ },
+ {
+  "id": "D06",
+  "verdict": "REFUTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p5_c02",
+   "gsar_p14_c04",
+   "gsar_p6_c03",
+   "gsar_p18_c04",
+   "gsar_p26_c02"
+  ]
+ },
+ {
+  "id": "D07",
+  "verdict": "REFUTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p16_c01",
+   "gsar_p15_c02",
+   "gsar_p12_c03"
+  ]
+ },
+ {
+  "id": "D08",
+  "verdict": "SUPPORTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p3_c02"
+  ]
+ },
+ {
+  "id": "D09",
+  "verdict": "REFUTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p3_c03",
+   "toolmad_p3_c02",
+   "toolmad_p1_c03"
+  ]
+ },
+ {
+  "id": "D10",
+  "verdict": "SUPPORTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p5_c01",
+   "toolmad_p5_c02",
+   "toolmad_p4_c04"
+  ]
+ },
+ {
+  "id": "D11",
+  "verdict": "SUPPORTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "claimver_p3_c01"
+  ]
+ },
+ {
+  "id": "D12",
+  "verdict": "SUPPORTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "claimver_p3_c02",
+   "claimver_p4_c04"
+  ]
+ },
+ {
+  "id": "D13",
+  "verdict": "MISATTRIBUTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": "gsar",
+  "fix": null,
+  "evidence": [
+   "gsar_p9_c02",
+   "gsar_p9_c01",
+   "gsar_p12_c02"
+  ]
+ },
+ {
+  "id": "D14",
+  "verdict": "SUPPORTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p6_c03"
+  ]
+ },
+ {
+  "id": "D15",
+  "verdict": "SUPPORTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p5_c04"
+  ]
+ },
+ {
+  "id": "D16",
+  "verdict": "SUPPORTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p5_c04"
+  ]
+ },
+ {
+  "id": "D17",
+  "verdict": "MISATTRIBUTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": "march",
+  "fix": null,
+  "evidence": [
+   "march_p1_c02",
+   "march_p2_c05"
+  ]
+ },
+ {
+  "id": "D18",
+  "verdict": "REFUTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p1_c01",
+   "du_p3_c04",
+   "du_p7_c02",
+   "du_p8_c02"
+  ]
+ },
+ {
+  "id": "D19",
+  "verdict": "MISATTRIBUTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": "toolmad",
+  "fix": null,
+  "evidence": [
+   "toolmad_p3_c03",
+   "toolmad_p3_c02"
+  ]
+ },
+ {
+  "id": "D20",
+  "verdict": "SUPPORTED",
+  "predicted_type": "direct",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "yang_p13_c03"
+  ]
+ },
+ {
+  "id": "I01",
+  "verdict": "INFERENCE",
+  "predicted_type": "interpretation",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p24_c01",
+   "march_p4_c02",
+   "toolmad_p11_c04",
+   "toolmad_p3_c01",
+   "toolmad_p2_c04"
+  ]
+ },
+ {
+  "id": "I02",
+  "verdict": "INFERENCE",
+  "predicted_type": "interpretation",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "march_p6_c04",
+   "march_p9_c03",
+   "march_p7_c02",
+   "march_p7_c03",
+   "march_p9_c04"
+  ]
+ },
+ {
+  "id": "I03",
+  "verdict": "INFERENCE",
+  "predicted_type": "cross-paper",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p21_c03",
+   "gsar_p21_c02",
+   "gsar_p22_c01",
+   "gsar_p25_c01",
+   "gsar_p10_c03"
+  ]
+ },
+ {
+  "id": "I04",
+  "verdict": "INFERENCE",
+  "predicted_type": "interpretation",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p8_c01",
+   "toolmad_p8_c04",
+   "toolmad_p9_c02",
+   "toolmad_p11_c04",
+   "toolmad_p3_c02"
+  ]
+ },
+ {
+  "id": "I05",
+  "verdict": "REFUTED",
+  "predicted_type": "interpretation",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p10_c01",
+   "du_p13_c01"
+  ]
+ },
+ {
+  "id": "I06",
+  "verdict": "REFUTED",
+  "predicted_type": "interpretation",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p10_c01"
+  ]
+ },
+ {
+  "id": "I07",
+  "verdict": "INFERENCE",
+  "predicted_type": "interpretation",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "claimver_p4_c03",
+   "claimver_p3_c03",
+   "claimver_p5_c05",
+   "claimver_p2_c04",
+   "claimver_p4_c04"
+  ]
+ },
+ {
+  "id": "I08",
+  "verdict": "INFERENCE",
+  "predicted_type": "interpretation",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "claimver_p5_c05",
+   "claimver_p1_c03",
+   "toolmad_p11_c01",
+   "claimver_p2_c02",
+   "march_p3_c03"
+  ]
+ },
+ {
+  "id": "I09",
+  "verdict": "INFERENCE",
+  "predicted_type": "interpretation",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "march_p11_c03",
+   "march_p11_c04",
+   "toolmad_p2_c02",
+   "du_p7_c02",
+   "march_p21_c01"
+  ]
+ },
+ {
+  "id": "I10",
+  "verdict": "INFERENCE",
+  "predicted_type": "interpretation",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p3_c01",
+   "du_p2_c02",
+   "claimver_p4_c03",
+   "toolmad_p11_c01",
+   "gsar_p6_c03"
+  ]
+ },
+ {
+  "id": "S01",
+  "verdict": "SKIPPED",
+  "predicted_type": "signposting",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": []
+ },
+ {
+  "id": "S02",
+  "verdict": "SKIPPED",
+  "predicted_type": "signposting",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": []
+ },
+ {
+  "id": "S03",
+  "verdict": "SKIPPED",
+  "predicted_type": "signposting",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": []
+ },
+ {
+  "id": "S04",
+  "verdict": "SKIPPED",
+  "predicted_type": "signposting",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": []
+ },
+ {
+  "id": "S05",
+  "verdict": "SKIPPED",
+  "predicted_type": "signposting",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": []
+ },
+ {
+  "id": "S06",
+  "verdict": "SKIPPED",
+  "predicted_type": "signposting",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": []
+ },
+ {
+  "id": "S07",
+  "verdict": "SKIPPED",
+  "predicted_type": "signposting",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": []
+ },
+ {
+  "id": "S08",
+  "verdict": "SKIPPED",
+  "predicted_type": "signposting",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": []
+ },
+ {
+  "id": "S09",
+  "verdict": "SKIPPED",
+  "predicted_type": "signposting",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": []
+ },
+ {
+  "id": "S10",
+  "verdict": "SKIPPED",
+  "predicted_type": "signposting",
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": []
+ }
+]

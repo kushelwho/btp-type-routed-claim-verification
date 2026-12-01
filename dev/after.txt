@@ -1,0 +1,13 @@
+ok    eval_gsm8k  du        got yes      expected yes  du_p5_c03, du_p5_c02
+ok    eval_gsm8k  yang      got yes      expected yes  yang_p13_c01
+ok    eval_gsm8k  toolmad   got no       expected no   toolmad_p8_c03, toolmad_p9_c01, toolmad_p2_c01, toolmad_p8_c02, toolmad_p8_c01, toolmad_p10_c01, toolmad_p7_c04, toolmad_p8_c04
+ok    eval_gsm8k  claimver  got no       expected no   claimver_p1_c01, claimver_p3_c03, claimver_p4_c04, claimver_p1_c04, claimver_p4_c03, claimver_p1_c03, claimver_p5_c05, claimver_p2_c04
+ok    eval_gsm8k  march     got no       expected no   march_p9_c05, march_p6_c03, march_p21_c02, march_p9_c04, march_p7_c02, march_p6_c02, march_p10_c04, march_p1_c02
+ok    eval_gsm8k  gsar      got no       expected no   gsar_p22_c01, gsar_p21_c03, gsar_p27_c02, gsar_p20_c02, gsar_p6_c03, gsar_p10_c03, gsar_p24_c03, gsar_p7_c03
+ok    uses_llama  du        got no       expected no   du_p5_c03, du_p2_c01, du_p4_c02, du_p10_c01, du_p2_c02, du_p9_c04, du_p9_c03, du_p13_c01
+ok    uses_llama  yang      got yes      expected yes  yang_p13_c01, yang_p6_c01, yang_p5_c02
+ok    uses_llama  toolmad   got yes      expected yes  toolmad_p7_c02
+ok    uses_llama  claimver  got no       expected no   claimver_p4_c03, claimver_p1_c01, claimver_p1_c02, claimver_p2_c02, claimver_p2_c04, claimver_p4_c04, claimver_p3_c03
+ok    uses_llama  march     got yes      expected yes  march_p7_c02, march_p9_c04
+ok    uses_llama  gsar      got no       expected no   gsar_p20_c02, gsar_p20_c01
+accuracy: 12/12

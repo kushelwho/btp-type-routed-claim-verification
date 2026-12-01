@@ -1,0 +1,308 @@
+{
+ "run_id": "standard_checker-20261201T184156",
+ "model": "qwen3:8b",
+ "errors": [],
+ "wall_seconds": 118.6,
+ "claims": [
+  {
+   "id": "C01",
+   "judgement": "supported",
+   "reason": "The claim is supported by the passage mentioning that the training setup involves retrieved documents and the multi-agent debate process uses multiple documents for reasoning."
+  },
+  {
+   "id": "C02",
+   "judgement": "supported",
+   "reason": "The passages state that the models use retrieved documents for fact-checking and grounding answers, supporting the claim."
+  },
+  {
+   "id": "C03",
+   "judgement": "not_enough_info",
+   "reason": "The passages mention multi-agent debate frameworks and experiments with multiple rounds of debate, but do not specify the number of papers using multi-round debate."
+  },
+  {
+   "id": "C04",
+   "judgement": "not_enough_info",
+   "reason": "The passages mention multi-agent debate frameworks and experiments, but do not specify the number of papers using multi-round debate."
+  },
+  {
+   "id": "C05",
+   "judgement": "not_enough_info",
+   "reason": "The passages mention MMLU in the context of evaluating debate-based methods, but do not explicitly state that all three debate-based papers evaluate on MMLU."
+  },
+  {
+   "id": "C06",
+   "judgement": "supported",
+   "reason": "The passages mention that Tool-MAD is evaluated on the FEVER dataset, and GSAR is evaluated on FEVER with gold Wikipedia evidence."
+  },
+  {
+   "id": "C07",
+   "judgement": "refuted",
+   "reason": "The passages mention that GSAR evaluates all five design claims on FEVER, and Tool-MAD evaluates across FEVER, FEVEROUS, and FAVIQ. Du et al. does not mention FEVER evaluation."
+  },
+  {
+   "id": "C08",
+   "judgement": "supported",
+   "reason": "The passages indicate that Tool-MAD uses both a static RAG corpus and a live web Search API, while ClaimVerAgents uses a Google Search API. This suggests that at least two of the six papers (Tool-MAD and ClaimVerAgents) use live web search."
+  },
+  {
+   "id": "C09",
+   "judgement": "refuted",
+   "reason": "The claim is refuted because the passages indicate that only two of the six papers use live web search, not most."
+  },
+  {
+   "id": "C10",
+   "judgement": "supported",
+   "reason": "The passages mention that GSAR uses Oracle Database 26ai with the native VECTOR data type and an in-memory cosine-similarity store, and Tool-MAD uses Milvus as a vector database. These are two of the six papers mentioned in the claim."
+  },
+  {
+   "id": "C11",
+   "judgement": "refuted",
+   "reason": "The claim is refuted because the passages indicate that multiple papers, not just one, involve hiding the original response from the verifier."
+  },
+  {
+   "id": "C12",
+   "judgement": "supported",
+   "reason": "The passages mention that the Checker in MARCH is blinded to the Solver's original response, and Tool-MAD uses a stability score based on faithfulness and answer relevance, which implies the verifier does not see the original response."
+  },
+  {
+   "id": "C13",
+   "judgement": "refuted",
+   "reason": "The claim is refuted because only one paper (gsar_p1_c02) mentions an 'abstain' option, not four out of six papers."
+  },
+  {
+   "id": "C14",
+   "judgement": "not_enough_info",
+   "reason": "The passages do not mention all three pipeline papers providing an explicit abstain or 'not enough information' option."
+  },
+  {
+   "id": "C15",
+   "judgement": "refuted",
+   "reason": "The passages explicitly mention the use of a separate Judge agent for final decisions."
+  },
+  {
+   "id": "C16",
+   "judgement": "refuted",
+   "reason": "The claim is refuted because the passages describe a single judge agent making the final decision, not four separate judges."
+  },
+  {
+   "id": "C17",
+   "judgement": "refuted",
+   "reason": "The claim is refuted because multiple papers describe updating model weights during training."
+  },
+  {
+   "id": "C18",
+   "judgement": "refuted",
+   "reason": "The passages mention dynamic weight adjustments and weight update formulas, which indicate model weights are updated."
+  },
+  {
+   "id": "C19",
+   "judgement": "not_enough_info",
+   "reason": "The passages mention multi-agent debate frameworks and experiments with multi-round debate, but do not specify that most of the six papers use this approach."
+  },
+  {
+   "id": "C20",
+   "judgement": "supported",
+   "reason": "The passages mention that the FEVER dataset is used in evaluations."
+  },
+  {
+   "id": "D01",
+   "judgement": "supported",
+   "reason": "The claim is directly stated in multiple passages."
+  },
+  {
+   "id": "D02",
+   "judgement": "supported",
+   "reason": "The passages explicitly mention that MARCH optimizes its shared policy using Proximal Policy Optimization (PPO)."
+  },
+  {
+   "id": "D03",
+   "judgement": "supported",
+   "reason": "The passages explicitly state that MARCH-STEM achieves a factuality score of 85.23%, compared to the base Llama3.1-8B-Instruct's 57.09%."
+  },
+  {
+   "id": "D04",
+   "judgement": "supported",
+   "reason": "The passages state that the −1/0 configuration (59.06%) significantly outperforms the 0/1 setting (50.42%) in the STEM dataset."
+  },
+  {
+   "id": "D05",
+   "judgement": "refuted",
+   "reason": "The claim is refuted because the passages show that the mean score in adversarial mode is 0.83 for GPT-5.4 and 0.86 for Claude-Sonnet-4-5, which are higher than 0.70, indicating GSAR proceeds when the score is above 0.70."
+  },
+  {
+   "id": "D06",
+   "judgement": "not_enough_info",
+   "reason": "The passages do not mention any default cap on replanning iterations."
+  },
+  {
+   "id": "D07",
+   "judgement": "not_enough_info",
+   "reason": "The passages mention the ρ = 0 ablation and its effect on the score, but do not specify the default contradiction penalty as 0.5."
+  },
+  {
+   "id": "D08",
+   "judgement": "supported",
+   "reason": "The passage explicitly states that Milvus is used as the vector database in Tool-MAD."
+  },
+  {
+   "id": "D09",
+   "judgement": "refuted",
+   "reason": "The passages state that Tool-MAD retrieves the top three most relevant documents per query, not five."
+  },
+  {
+   "id": "D10",
+   "judgement": "supported",
+   "reason": "The passages explicitly state the thresholds for faithfulness and answer relevance."
+  },
+  {
+   "id": "D11",
+   "judgement": "supported",
+   "reason": "The passage explicitly mentions the use of a curated blacklist of 1,044 unreliable sources for filtering search results."
+  },
+  {
+   "id": "D12",
+   "judgement": "supported",
+   "reason": "The passages state that the system re-queries when confidence is below 50 and for up to three rounds."
+  },
+  {
+   "id": "D13",
+   "judgement": "refuted",
+   "reason": "The passages state that ClaimVerAgents is evaluated on the PolitiFact dataset, not the FEVER dataset."
+  },
+  {
+   "id": "D14",
+   "judgement": "supported",
+   "reason": "The passage states that the authors constructed ground truth bullet point biographies of 524 well-known computer scientists."
+  },
+  {
+   "id": "D15",
+   "judgement": "supported",
+   "reason": "The passages state that multi-agent debate improves arithmetic accuracy from 67.0% to 81.8%."
+  },
+  {
+   "id": "D16",
+   "judgement": "supported",
+   "reason": "The passage states that self-reflection gives a modest boost in performance on MMLU."
+  },
+  {
+   "id": "D17",
+   "judgement": "not_enough_info",
+   "reason": "The passages do not mention anything about hiding the Solver's response from the Checker agent in Tool-MAD."
+  },
+  {
+   "id": "D18",
+   "judgement": "not_enough_info",
+   "reason": "The passages do not mention anything about asymmetric penalty for contradicted claims in scoring groundedness."
+  },
+  {
+   "id": "D19",
+   "judgement": "refuted",
+   "reason": "The passages state that ClaimVerAgents uses the Google Search API, not the Tavily Search API."
+  },
+  {
+   "id": "D20",
+   "judgement": "supported",
+   "reason": "The passage explicitly states that questions are divided into batches of 50."
+  },
+  {
+   "id": "I01",
+   "judgement": "supported",
+   "reason": "The passage indicates that grounding verification in evidence is crucial for factual accuracy, while agreement between agents is not the primary focus."
+  },
+  {
+   "id": "I02",
+   "judgement": "supported",
+   "reason": "MARCH's results show that small models can achieve competitive factuality scores when trained with claim-level auditing logic."
+  },
+  {
+   "id": "I03",
+   "judgement": "supported",
+   "reason": "The passages mention evidence-typed weighting, which implies different types of evidence are weighted differently."
+  },
+  {
+   "id": "I04",
+   "judgement": "supported",
+   "reason": "The passages state that configurations using a single type of tool performed worse than the hybrid configuration (RAG+SEARCH), indicating that mixing tool types contributes to gains."
+  },
+  {
+   "id": "I05",
+   "judgement": "refuted",
+   "reason": "The passages state that debates can converge into single answers, but these answers are not necessarily correct."
+  },
+  {
+   "id": "I06",
+   "judgement": "refuted",
+   "reason": "The passage states that performance improves up to round 3 but slightly declines at round 4, contradicting the claim that more rounds always improve accuracy."
+  },
+  {
+   "id": "I07",
+   "judgement": "supported",
+   "reason": "The passages state that ClaimVerAgents abstains using the NEI label when evidence is insufficient, supporting the claim."
+  },
+  {
+   "id": "I08",
+   "judgement": "supported",
+   "reason": "The passages state that decomposing tasks into specialized agents improves interpretability and evidence alignment, supporting the claim."
+  },
+  {
+   "id": "I09",
+   "judgement": "supported",
+   "reason": "Du et al. observed that models are harder to persuade when they are confident in facts, implying that ease of persuasion correlates with confidence."
+  },
+  {
+   "id": "I10",
+   "judgement": "supported",
+   "reason": "Multiple passages mention retrieval modules or systems as part of the tool-augmented agents and frameworks."
+  },
+  {
+   "id": "S01",
+   "judgement": "supported",
+   "reason": "The claim is supported by the passage discussing evaluation details and benchmarks."
+  },
+  {
+   "id": "S02",
+   "judgement": "supported",
+   "reason": "The claim is about comparing retrieval strategies, which is mentioned in the context of Tool-MAD's use of RAG and Search API."
+  },
+  {
+   "id": "S03",
+   "judgement": "supported",
+   "reason": "The passages mention Table II and Table III, which summarize the frameworks discussed."
+  },
+  {
+   "id": "S04",
+   "judgement": "supported",
+   "reason": "The passages discuss multi-agent debate methods and their applications in improving reasoning and fact verification."
+  },
+  {
+   "id": "S05",
+   "judgement": "supported",
+   "reason": "The passages mention the experimental setup in the context of evaluating the proposed framework."
+  },
+  {
+   "id": "S06",
+   "judgement": "supported",
+   "reason": "The passage explicitly mentions discussing limitations."
+  },
+  {
+   "id": "S07",
+   "judgement": "supported",
+   "reason": "The claim is about the organisation of the remainder of the report, which is explicitly stated in the passage."
+  },
+  {
+   "id": "S08",
+   "judgement": "not_enough_info",
+   "reason": "The claim is not supported or refuted by the provided passages."
+  },
+  {
+   "id": "S09",
+   "judgement": "supported",
+   "reason": "The claim is mentioned in the context of the conclusion section."
+  },
+  {
+   "id": "S10",
+   "judgement": "supported",
+   "reason": "The passages mention the main design choices of GSAR, including typed weights, complementary class, contradiction penalty, and three-tier decision."
+  }
+ ]
+}

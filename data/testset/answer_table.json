@@ -1,0 +1,332 @@
+{
+  "papers": {
+    "du": "Du et al. (2023), Improving Factuality and Reasoning through Multiagent Debate",
+    "yang": "Yang et al. (2025), Minimizing Hallucinations and Communication Costs (Adversarial Debate + Voting)",
+    "toolmad": "Jeong et al. (2026), Tool-MAD",
+    "claimver": "Sallami et al. (2025), ClaimVerAgents",
+    "march": "Li et al. (2026), MARCH",
+    "gsar": "Kamelhar (2026), GSAR"
+  },
+  "groups": {
+    "all six papers": [
+      "du",
+      "yang",
+      "toolmad",
+      "claimver",
+      "march",
+      "gsar"
+    ],
+    "debate-based papers": [
+      "du",
+      "yang",
+      "toolmad"
+    ],
+    "pipeline papers": [
+      "claimver",
+      "march",
+      "gsar"
+    ]
+  },
+  "properties": {
+    "uses_documents": {
+      "question": "Does {paper} retrieve or receive external documents as evidence during inference?",
+      "definition": "The system's answers or checks draw on documents outside the model (retrieved or provided). Pure model-internal knowledge = no.",
+      "answers": {
+        "du": [
+          "no",
+          "Debate uses only black-box model generations; retrieval is named as an orthogonal technique, not used."
+        ],
+        "yang": [
+          "yes",
+          "Section 4.2: when weighted consistency falls below a threshold, a summarization model retrieves relevant information from the dataset as added context; the abstract calls this external knowledge retrieval."
+        ],
+        "toolmad": [
+          "yes",
+          "RAG agent (Milvus over Wikipedia) and Search agent (Tavily) retrieve documents every round."
+        ],
+        "claimver": [
+          "yes",
+          "Web Search Agent queries the Google Search API for evidence."
+        ],
+        "march": [
+          "yes",
+          "Solver and Checker work from the retrieved documents D supplied with each query."
+        ],
+        "gsar": [
+          "yes",
+          "Claims are judged against an evidence corpus retrieved from a vector store (top-k cosine search)."
+        ]
+      }
+    },
+    "multi_round_debate": {
+      "question": "Do agents in {paper} debate, exchanging and revising answers over multiple rounds?",
+      "definition": "Two or more agents see each other's answers and update their own across rounds. A one-way pipeline = no.",
+      "answers": {
+        "du": [
+          "yes",
+          "Agents read others' answers and update over rounds (3 agents, 2 rounds in main results)."
+        ],
+        "yang": [
+          "yes",
+          "Adversarial debate between multiple LLMs, refined over rounds from summarized feedback."
+        ],
+        "toolmad": [
+          "yes",
+          "RAG and Search debaters exchange responses for up to 3 rounds."
+        ],
+        "claimver": [
+          "no",
+          "Sequential pipeline of specialised agents; no agent argues with another."
+        ],
+        "march": [
+          "no",
+          "Solver \u2192 Proposer \u2192 Checker pipeline; no exchange of arguments."
+        ],
+        "gsar": [
+          "no",
+          "Specialists report to an orchestrator and a judge; no debate."
+        ]
+      }
+    },
+    "trains_weights": {
+      "question": "Does {paper} update model weights through training as part of its method?",
+      "definition": "The method fine-tunes or trains an LLM (RL, SFT, gradient updates). Yes = training is described AND results from trained models are reported. No = no training in the method (training of baselines or future work does not count). Unknown = the method describes training but no trained-model results are reported.",
+      "answers": {
+        "du": [
+          "no",
+          "Black-box prompting only; distillation mentioned only as future use."
+        ],
+        "yang": [
+          "unknown",
+          "Sections 3.4.1 and 3.4.3 describe a training loss and gradient-descent updates of model parameters W, but the experiments (Section 4) run off-the-shelf models and report no training results."
+        ],
+        "toolmad": [
+          "no",
+          "Prompt-based framework on GPT-4o-mini / Llama-3.3-70B."
+        ],
+        "claimver": [
+          "no",
+          "Prompted GPT-3.5 / GPT-4 agents."
+        ],
+        "march": [
+          "yes",
+          "Shared policy trained with PPO (multi-agent RL) in VerL."
+        ],
+        "gsar": [
+          "no",
+          "Prompted LLM judges; a fine-tuned model is mentioned only as future work."
+        ]
+      }
+    },
+    "abstain_option": {
+      "question": "Does {paper} give an agent an explicit option to answer 'not enough information', 'cannot answer' or 'abstain'?",
+      "definition": "A prompt or output schema in the method includes an explicit abstain / not-enough-information / cannot-answer option.",
+      "answers": {
+        "du": [
+          "no",
+          "No abstain option described."
+        ],
+        "yang": [
+          "no",
+          "Inconsistent outputs are corrected or escalated to a stronger model or human evaluator (Algorithm 1; Section 3.1). Escalation is not an abstain option."
+        ],
+        "toolmad": [
+          "yes",
+          "Debate and judge prompts allow NOT ENOUGH INFO."
+        ],
+        "claimver": [
+          "yes",
+          "Decision Agent can output NEI (Not Enough Information)."
+        ],
+        "march": [
+          "yes",
+          "Checker prompt: if information is not found, state 'Cannot answer'."
+        ],
+        "gsar": [
+          "yes",
+          "Judge output has an abstain decision-status channel."
+        ]
+      }
+    },
+    "judge_agent": {
+      "question": "Does {paper} use a separate judge, decision or final-verification agent to settle the final output?",
+      "definition": "A distinct model/agent (not the debaters or generator) issues or verifies the final verdict. Rule-based matching = no.",
+      "answers": {
+        "du": [
+          "no",
+          "Final answer emerges from agent consensus; no judge."
+        ],
+        "yang": [
+          "yes",
+          "Algorithm 1: 'Perform final verification of aggregated responses with GPTsummary'; it corrects or escalates inconsistent results."
+        ],
+        "toolmad": [
+          "yes",
+          "Judge agent decides when debaters don't reach consensus."
+        ],
+        "claimver": [
+          "yes",
+          "Decision Agent assigns the final verdict."
+        ],
+        "march": [
+          "no",
+          "Reward comes from exact matching of Solver vs Checker answers; no judge in the method."
+        ],
+        "gsar": [
+          "yes",
+          "Grounding judge J produces the partition and score."
+        ]
+      }
+    },
+    "eval_fever": {
+      "question": "Does {paper} report results on the FEVER dataset?",
+      "definition": "FEVER (not FEVEROUS or other variants) appears in the paper's own experiments.",
+      "answers": {
+        "du": [
+          "no",
+          "Arithmetic, GSM8K, chess, biographies, MMLU."
+        ],
+        "yang": [
+          "no",
+          "Math, GSM8K, MMLU, HaluEval."
+        ],
+        "toolmad": [
+          "yes",
+          "FEVER is one of four fact-verification benchmarks."
+        ],
+        "claimver": [
+          "no",
+          "PolitiFact only."
+        ],
+        "march": [
+          "no",
+          "RAGTruth, FaithBench, ContextualJudgeBench, FACTS Grounding, multi-hop QA."
+        ],
+        "gsar": [
+          "yes",
+          "All experiments run on FEVER."
+        ]
+      }
+    },
+    "eval_mmlu": {
+      "question": "Does {paper} report results on MMLU?",
+      "definition": "MMLU appears in the paper's own experiments.",
+      "answers": {
+        "du": [
+          "yes",
+          "MMLU is one of the factuality tasks."
+        ],
+        "yang": [
+          "yes",
+          "MMLU is the main evaluation dataset."
+        ],
+        "toolmad": [
+          "no",
+          "Fact-verification and medical QA datasets only."
+        ],
+        "claimver": [
+          "no",
+          "PolitiFact only."
+        ],
+        "march": [
+          "no",
+          "No MMLU."
+        ],
+        "gsar": [
+          "no",
+          "FEVER only."
+        ]
+      }
+    },
+    "web_search": {
+      "question": "Does {paper} query a live web search engine?",
+      "definition": "A live web search API is called at inference (e.g. Google Search, Tavily).",
+      "answers": {
+        "du": [
+          "no",
+          "No retrieval."
+        ],
+        "yang": [
+          "no",
+          "Retrieves from the dataset, not the web."
+        ],
+        "toolmad": [
+          "yes",
+          "Search agent uses the Tavily Search API."
+        ],
+        "claimver": [
+          "yes",
+          "Web Search Agent uses the Google Search API."
+        ],
+        "march": [
+          "no",
+          "Uses supplied retrieved documents."
+        ],
+        "gsar": [
+          "no",
+          "Vector store over FEVER evidence."
+        ]
+      }
+    },
+    "vector_db": {
+      "question": "Does {paper} store evidence in a vector database?",
+      "definition": "Evidence is embedded and retrieved from a vector store or vector database.",
+      "answers": {
+        "du": [
+          "no",
+          "No retrieval."
+        ],
+        "yang": [
+          "no",
+          "No vector store described."
+        ],
+        "toolmad": [
+          "yes",
+          "Milvus vector database over a Wikipedia corpus."
+        ],
+        "claimver": [
+          "no",
+          "Google Search results, no vector store."
+        ],
+        "march": [
+          "no",
+          "Documents supplied with each query."
+        ],
+        "gsar": [
+          "yes",
+          "Oracle Database 26ai AI Vector Search."
+        ]
+      }
+    },
+    "blind_verifier": {
+      "question": "Does {paper} hide the original response from the agent that verifies it?",
+      "definition": "The verifying agent is deliberately denied the generated response it is checking.",
+      "answers": {
+        "du": [
+          "no",
+          "Agents see all other agents' responses."
+        ],
+        "yang": [
+          "no",
+          "Summarizer sees all responses."
+        ],
+        "toolmad": [
+          "no",
+          "Judge sees the full debate history."
+        ],
+        "claimver": [
+          "no",
+          "Agents receive the claim being judged."
+        ],
+        "march": [
+          "yes",
+          "Checker answers from documents only, blinded to the Solver's response and claims."
+        ],
+        "gsar": [
+          "no",
+          "Judge receives the synthesis it evaluates."
+        ]
+      }
+    }
+  }
+}

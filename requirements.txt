@@ -1,0 +1,7 @@
+openai
+pymupdf
+sentence-transformers
+numpy
+pydantic
+pytest
+python-dotenv

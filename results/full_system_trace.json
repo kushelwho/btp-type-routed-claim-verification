@@ -1,0 +1,747 @@
+{
+ "run_id": "full_system-20261201T190013",
+ "model": "qwen3:8b",
+ "errors": [],
+ "wall_seconds": 13.0,
+ "claims": [
+  {
+   "id": "C01",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "uses_documents",
+   "quantifier": "exactly",
+   "claimed_count": 5
+  },
+  {
+   "id": "C02",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "uses_documents",
+   "quantifier": "all",
+   "claimed_count": null
+  },
+  {
+   "id": "C03",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "multi_round_debate",
+   "quantifier": "exactly",
+   "claimed_count": 3
+  },
+  {
+   "id": "C04",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "multi_round_debate",
+   "quantifier": "exactly",
+   "claimed_count": 4
+  },
+  {
+   "id": "C05",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "debate-based papers",
+   "property": "eval_mmlu",
+   "quantifier": "all",
+   "claimed_count": null
+  },
+  {
+   "id": "C06",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "eval_fever",
+   "quantifier": "exactly",
+   "claimed_count": 2
+  },
+  {
+   "id": "C07",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "eval_fever",
+   "quantifier": "exactly",
+   "claimed_count": 3
+  },
+  {
+   "id": "C08",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "web_search",
+   "quantifier": "exactly",
+   "claimed_count": 2
+  },
+  {
+   "id": "C09",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "web_search",
+   "quantifier": "most",
+   "claimed_count": null
+  },
+  {
+   "id": "C10",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "vector_db",
+   "quantifier": "exactly",
+   "claimed_count": 2
+  },
+  {
+   "id": "C11",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "blind_verifier",
+   "quantifier": "exactly",
+   "claimed_count": 1
+  },
+  {
+   "id": "C12",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "blind_verifier",
+   "quantifier": "exactly",
+   "claimed_count": 2
+  },
+  {
+   "id": "C13",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "abstain_option",
+   "quantifier": "exactly",
+   "claimed_count": 4
+  },
+  {
+   "id": "C14",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "pipeline papers",
+   "property": "abstain_option",
+   "quantifier": "all",
+   "claimed_count": null
+  },
+  {
+   "id": "C15",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.95,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "debate-based papers",
+   "property": "judge_agent",
+   "quantifier": "none",
+   "claimed_count": null
+  },
+  {
+   "id": "C16",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "judge_agent",
+   "quantifier": "exactly",
+   "claimed_count": 4
+  },
+  {
+   "id": "C17",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "trains_weights",
+   "quantifier": "exactly",
+   "claimed_count": 1
+  },
+  {
+   "id": "C18",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.95,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "trains_weights",
+   "quantifier": "none",
+   "claimed_count": null
+  },
+  {
+   "id": "C19",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "all six papers",
+   "property": "multi_round_debate",
+   "quantifier": "most",
+   "claimed_count": null
+  },
+  {
+   "id": "C20",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "cross-paper",
+    "confidence": 0.92,
+    "keyword_hit": false
+   },
+   "check_applied": "cross-paper",
+   "group": "pipeline papers",
+   "property": "eval_fever",
+   "quantifier": "some",
+   "claimed_count": null
+  },
+  {
+   "id": "D01",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "supported",
+   "reason": "The claim is directly stated in multiple passages."
+  },
+  {
+   "id": "D02",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "supported",
+   "reason": "The passages explicitly mention that MARCH optimizes its shared policy using Proximal Policy Optimization (PPO)."
+  },
+  {
+   "id": "D03",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "supported",
+   "reason": "The passages explicitly state that MARCH-STEM achieves a factuality score of 85.23%, compared to the base Llama3.1-8B-Instruct's 57.09%."
+  },
+  {
+   "id": "D04",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "supported",
+   "reason": "The passages state that the −1/0 configuration (59.06%) significantly outperforms the 0/1 setting (50.42%) in the STEM dataset."
+  },
+  {
+   "id": "D05",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "refuted",
+   "reason": "The claim is refuted because the passages show that the mean score in adversarial mode is 0.83 for GPT-5.4 and 0.86 for Claude-Sonnet-4-5, which are higher than 0.70, indicating GSAR proceeds when the score is above 0.70."
+  },
+  {
+   "id": "D06",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "not_enough_info",
+   "reason": "The passages do not mention any default cap on replanning iterations."
+  },
+  {
+   "id": "D07",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "not_enough_info",
+   "reason": "The passages mention the ρ = 0 ablation and its effect on the score, but do not specify the default contradiction penalty as 0.5."
+  },
+  {
+   "id": "D08",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "supported",
+   "reason": "The passage explicitly states that Milvus is used as the vector database in Tool-MAD."
+  },
+  {
+   "id": "D09",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "refuted",
+   "reason": "The passages state that Tool-MAD retrieves the top three most relevant documents per query, not five."
+  },
+  {
+   "id": "D10",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "supported",
+   "reason": "The passages explicitly state the thresholds for faithfulness and answer relevance."
+  },
+  {
+   "id": "D11",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "supported",
+   "reason": "The passage explicitly mentions the use of a curated blacklist of 1,044 unreliable sources for filtering search results."
+  },
+  {
+   "id": "D12",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "supported",
+   "reason": "The passages state that the system re-queries when confidence is below 50 and for up to three rounds."
+  },
+  {
+   "id": "D13",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "refuted",
+   "reason": "The passages state that ClaimVerAgents is evaluated on the PolitiFact dataset, not the FEVER dataset.",
+   "misattribution_reason": "The passages state that the evaluation uses the FEVER dataset."
+  },
+  {
+   "id": "D14",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "supported",
+   "reason": "The passage states that the authors constructed ground truth bullet point biographies of 524 well-known computer scientists."
+  },
+  {
+   "id": "D15",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "supported",
+   "reason": "The passages state that multi-agent debate improves arithmetic accuracy from 67.0% to 81.8%."
+  },
+  {
+   "id": "D16",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.96,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "supported",
+   "reason": "The passage states that self-reflection gives a modest boost in performance on MMLU."
+  },
+  {
+   "id": "D17",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "not_enough_info",
+   "reason": "The passages do not mention anything about hiding the Solver's response from the Checker agent in Tool-MAD.",
+   "misattribution_reason": "The Checker is blinded to the Solver's response to avoid cognitive contamination."
+  },
+  {
+   "id": "D18",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "not_enough_info",
+   "reason": "The passages do not mention anything about asymmetric penalty for contradicted claims in scoring groundedness."
+  },
+  {
+   "id": "D19",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "refuted",
+   "reason": "The passages state that ClaimVerAgents uses the Google Search API, not the Tavily Search API.",
+   "misattribution_reason": "The passages state that Tool-MAD uses the Tavily Search API for real-time information access."
+  },
+  {
+   "id": "D20",
+   "route": {
+    "type": "direct",
+    "llm_type": "direct",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "direct",
+   "cited_judgement": "supported",
+   "reason": "The passage explicitly states that questions are divided into batches of 50."
+  },
+  {
+   "id": "I01",
+   "route": {
+    "type": "interpretation",
+    "llm_type": "interpretation",
+    "confidence": 0.95,
+    "keyword_hit": false
+   },
+   "check_applied": "interpretation",
+   "reason": "The passage indicates that multi-agent debate can enhance factual verification beyond static fact checking, implying that agreement between agents is not the primary focus."
+  },
+  {
+   "id": "I02",
+   "route": {
+    "type": "interpretation",
+    "llm_type": "interpretation",
+    "confidence": 0.93,
+    "keyword_hit": false
+   },
+   "check_applied": "interpretation",
+   "reason": "The passages show that MARCH improves small models' factuality judgment capabilities, supporting the statement."
+  },
+  {
+   "id": "I03",
+   "route": {
+    "type": "cross-paper",
+    "llm_type": "interpretation",
+    "confidence": 0.68,
+    "keyword_hit": true
+   },
+   "check_applied": "interpretation",
+   "not_countable": {
+    "group": "pipeline papers",
+    "property": "none",
+    "quantifier": "some",
+    "claimed_count": null
+   },
+   "reason": "The passages explain that GSAR uses evidence-typed weighting to respect the epistemic-strength difference between tool-observed and model-inferred claims, which directly supports the idea that not all evidence should be trusted equally."
+  },
+  {
+   "id": "I04",
+   "route": {
+    "type": "interpretation",
+    "llm_type": "interpretation",
+    "confidence": 0.93,
+    "keyword_hit": false
+   },
+   "check_applied": "interpretation",
+   "reason": "The passage states that configurations using a single type of tool performed worse than the hybrid configuration (RAG+SEARCH), indicating that mixing tool types contributes to gains."
+  },
+  {
+   "id": "I05",
+   "route": {
+    "type": "interpretation",
+    "llm_type": "interpretation",
+    "confidence": 0.95,
+    "keyword_hit": false
+   },
+   "check_applied": "interpretation",
+   "reason": "The passage states that debates can converge to incorrect answers even when there is consensus."
+  },
+  {
+   "id": "I06",
+   "route": {
+    "type": "interpretation",
+    "llm_type": "interpretation",
+    "confidence": 0.95,
+    "keyword_hit": false
+   },
+   "check_applied": "interpretation",
+   "reason": "The passage indicates that performance slightly declines at round 4, contradicting the idea that more rounds always improve accuracy."
+  },
+  {
+   "id": "I07",
+   "route": {
+    "type": "interpretation",
+    "llm_type": "interpretation",
+    "confidence": 0.95,
+    "keyword_hit": false
+   },
+   "check_applied": "interpretation",
+   "reason": "The system explicitly mentions abstaining from using the NEI label and re-querying when evidence is insufficient, which aligns with the statement."
+  },
+  {
+   "id": "I08",
+   "route": {
+    "type": "interpretation",
+    "llm_type": "interpretation",
+    "confidence": 0.93,
+    "keyword_hit": false
+   },
+   "check_applied": "interpretation",
+   "reason": "The passage directly supports the statement that decomposing verification into specialized agents helps."
+  },
+  {
+   "id": "I09",
+   "route": {
+    "type": "interpretation",
+    "llm_type": "interpretation",
+    "confidence": 0.95,
+    "keyword_hit": false
+   },
+   "check_applied": "interpretation",
+   "reason": "Du et al. observed that models are less likely to change their opinions on facts they are confident in, suggesting that ease of persuasion correlates with confidence."
+  },
+  {
+   "id": "I10",
+   "route": {
+    "type": "interpretation",
+    "llm_type": "interpretation",
+    "confidence": 0.92,
+    "keyword_hit": false
+   },
+   "check_applied": "interpretation",
+   "reason": "The statement is supported by multiple passages that mention retrieval as a common component."
+  },
+  {
+   "id": "S01",
+   "route": {
+    "type": "signposting",
+    "llm_type": "signposting",
+    "confidence": 0.98,
+    "keyword_hit": false
+   },
+   "check_applied": "signposting"
+  },
+  {
+   "id": "S02",
+   "route": {
+    "type": "signposting",
+    "llm_type": "signposting",
+    "confidence": 0.98,
+    "keyword_hit": false
+   },
+   "check_applied": "signposting"
+  },
+  {
+   "id": "S03",
+   "route": {
+    "type": "signposting",
+    "llm_type": "signposting",
+    "confidence": 0.98,
+    "keyword_hit": false
+   },
+   "check_applied": "signposting"
+  },
+  {
+   "id": "S04",
+   "route": {
+    "type": "signposting",
+    "llm_type": "signposting",
+    "confidence": 0.98,
+    "keyword_hit": false
+   },
+   "check_applied": "signposting"
+  },
+  {
+   "id": "S05",
+   "route": {
+    "type": "signposting",
+    "llm_type": "signposting",
+    "confidence": 0.96,
+    "keyword_hit": false
+   },
+   "check_applied": "signposting"
+  },
+  {
+   "id": "S06",
+   "route": {
+    "type": "signposting",
+    "llm_type": "signposting",
+    "confidence": 0.98,
+    "keyword_hit": false
+   },
+   "check_applied": "signposting"
+  },
+  {
+   "id": "S07",
+   "route": {
+    "type": "signposting",
+    "llm_type": "signposting",
+    "confidence": 0.98,
+    "keyword_hit": false
+   },
+   "check_applied": "signposting"
+  },
+  {
+   "id": "S08",
+   "route": {
+    "type": "signposting",
+    "llm_type": "signposting",
+    "confidence": 0.98,
+    "keyword_hit": false
+   },
+   "check_applied": "signposting"
+  },
+  {
+   "id": "S09",
+   "route": {
+    "type": "signposting",
+    "llm_type": "signposting",
+    "confidence": 0.98,
+    "keyword_hit": false
+   },
+   "check_applied": "signposting"
+  },
+  {
+   "id": "S10",
+   "route": {
+    "type": "signposting",
+    "llm_type": "signposting",
+    "confidence": 0.97,
+    "keyword_hit": false
+   },
+   "check_applied": "signposting"
+  }
+ ]
+}
