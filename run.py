@@ -2,6 +2,7 @@
 
     python run.py full_system
     python run.py standard_checker
+    python run.py debate_style                   # or toolmad_style, claimver_style, gsar_style
     python run.py all
     python run.py full_system --ids C04 D17      # try a few claims, print only
 """
@@ -13,10 +14,18 @@ import time
 from pathlib import Path
 
 from src import full_system, llm, standard_checker
+from src.baselines import claimver_style, debate_style, gsar_style, toolmad_style
 from src.registry import load_claims
 
 RESULTS = Path(__file__).resolve().parent / "results"
-CHECKERS = {"full_system": full_system.check, "standard_checker": standard_checker.check}
+CHECKERS = {
+    "full_system": full_system.check,
+    "standard_checker": standard_checker.check,
+    "debate_style": debate_style.check,
+    "toolmad_style": toolmad_style.check,
+    "claimver_style": claimver_style.check,
+    "gsar_style": gsar_style.check,
+}
 FIELDS = ["id", "verdict", "predicted_type", "per_paper", "count_range",
           "correct_paper", "fix", "evidence"]
 EXPECTED_CLAIMS = 60

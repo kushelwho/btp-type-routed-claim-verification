@@ -7,6 +7,7 @@ This is the only program that reads the gold fields.
 
 import json
 from collections import Counter
+from math import comb
 from pathlib import Path
 
 from src.counting import verdict as counted_verdict
@@ -16,6 +17,17 @@ RESULTS = ROOT / "results"
 TESTSET = ROOT / "data" / "testset"
 
 STANDARD, FULL = "standard_checker", "full_system"
+# table columns, in this order, for the checkers that have a results file
+COLUMNS = {
+    STANDARD: "Standard checker",
+    "debate_style": "Debate-style (Du et al.)",
+    "toolmad_style": "Tool-MAD-style",
+    "claimver_style": "ClaimVerAgents-style",
+    "gsar_style": "GSAR-style",
+    FULL: "Full system",
+}
+TWO_VERDICTS = {"SUPPORTED", "REFUTED"}      # all that the checkers other than FULL can answer
+CLAIM_TYPES = ["cross-paper", "direct", "interpretation", "signposting"]
 FLAGS = {"REFUTED", "OVERSTATED", "MISATTRIBUTED"}
 AMBIGUOUS = "C17"
 WORKED_EXAMPLE = "C04"
@@ -104,7 +116,7 @@ def main_metrics(gold, results):
             (c for c in claims if c["error_type"] == "swapped citation"),
             lambda c: results[c["id"]]["correct_paper"] == c["correct_paper"]),
         "Exact verdict accuracy (/60)": share(
-            claims, lambda c: results[c["id"]]["verdict"] == c["gold_verdict"]),
+            claims, lambda c: exact(c, results)),
         f"Honest uncertainty: {AMBIGUOUS} `UNRESOLVED`?": honest_uncertainty(results[AMBIGUOUS]),
     }
 
@@ -115,6 +127,53 @@ def honest_uncertainty(result):
     if not result["per_paper"]:
         return "no (`UNRESOLVED`, but only because the claim could not be parsed)"
     return "yes"
+
+
+def exact(claim, results):
+    return results[claim["id"]]["verdict"] == claim["gold_verdict"]
+
+
+def exact_by_claim_type(gold, results):
+    return {kind: share((c for c in gold.values() if c["type"] == kind),
+                        lambda c: exact(c, results)) for kind in CLAIM_TYPES}
+
+
+def reachable_note(gold):
+    """How many gold verdicts a SUPPORTED/REFUTED checker could match at best."""
+    by_type = {kind: share((c for c in gold.values() if c["type"] == kind),
+                           lambda c: c["gold_verdict"] in TWO_VERDICTS) for kind in CLAIM_TYPES}
+    total = share(gold.values(), lambda c: c["gold_verdict"] in TWO_VERDICTS)
+    return (f"Every checker except the full system answers only SUPPORTED or REFUTED, so the most "
+            f"it can match is {total.hits}/{total.total}: "
+            + ", ".join(f"{kind} {r.hits}/{r.total}" for kind, r in by_type.items()) + ".")
+
+
+def mcnemar(full, other):
+    """(only full right, only other right, two-sided exact p) for paired True/False outcomes."""
+    full_only = sum(1 for f, o in zip(full, other) if f and not o)
+    other_only = sum(1 for f, o in zip(full, other) if o and not f)
+    n = full_only + other_only
+    tail = sum(comb(n, k) for k in range(min(full_only, other_only) + 1)) / 2 ** n
+    return full_only, other_only, min(1.0, 2 * tail)
+
+
+def mcnemar_rows(gold, checkers):
+    """Full system vs each other checker: on the exact verdict, and on flagging errors only."""
+    def verdict_right(results):
+        return [exact(c, results) for c in gold.values()]
+
+    def flag_right(results):
+        return [(results[c["id"]]["verdict"] in FLAGS) == c["is_error"]
+                for c in gold.values() if c["id"] != AMBIGUOUS]
+
+    rows = []
+    for name, checker in checkers.items():
+        if name != FULL:
+            for label, right in (("exact verdict (/60)", verdict_right),
+                                 ("flag / no flag (/59)", flag_right)):
+                a, b, p = mcnemar(right(checkers[FULL]["results"]), right(checker["results"]))
+                rows.append([COLUMNS[name], label, a, b, f"{p:.2g}" if p < 0.001 else f"{p:.3f}"])
+    return rows
 
 
 def recall_by_error_type(gold, results):
@@ -245,23 +304,24 @@ def table(header, rows):
 
 
 def comparison(first, per_checker, labels):
-    """One row per label, one column per checker ("not run" if missing)."""
-    columns = [per_checker.get(STANDARD), per_checker.get(FULL)]
-    return table([*first, "Standard checker", "Full system"],
-                 [[*label, *(c[label[0]] if c else "not run" for c in columns)] for label in labels])
+    """One row per label, one column per checker that has results."""
+    return table([*first, *(COLUMNS[name] for name in per_checker)],
+                 [[*label, *(c[label[0]] for c in per_checker.values())] for label in labels])
 
 
 def main():
     gold = load_gold()
-    checkers = {n: c for n in (STANDARD, FULL) if (c := load_checker(n, gold))}
+    checkers = {n: c for n in COLUMNS if (c := load_checker(n, gold))}
     if not checkers:
         raise SystemExit("no results yet: run `python run.py all` first")
 
-    main_, by_type, costs = {}, {}, {}
+    main_, by_type, exact_types, costs = {}, {}, {}, {}
     for name, checker in checkers.items():
-        main_[name] = main_metrics(gold, checker["results"])
-        by_type[name] = recall_by_error_type(gold, checker["results"])
         costs[name] = cost(checker)
+        main_[name] = {**main_metrics(gold, checker["results"]),
+                       "LLM calls per claim": costs[name]["LLM calls per claim"]}
+        by_type[name] = recall_by_error_type(gold, checker["results"])
+        exact_types[name] = exact_by_claim_type(gold, checker["results"])
     any_name = next(iter(checkers))
     type_sizes = {label: r.total for label, r in by_type[any_name].items()}
 
@@ -285,7 +345,17 @@ def main():
         out += ["", "## Table 3: Full-system diagnostics", "",
                 table(["Diagnostic", "Result"], diag.items())]
     out += ["", "## Table 4: Cost", "",
-            comparison([""], costs, [[m] for m in costs[any_name]])]
+            comparison([""], costs, [[m] for m in costs[any_name]]),
+            "", "## Table 5: Exact verdict accuracy by claim type", "",
+            comparison(["Claim type"], exact_types, [[t] for t in CLAIM_TYPES]),
+            "", reachable_note(gold)]
+    tests = mcnemar_rows(gold, checkers) if FULL in checkers else []
+    if tests:
+        out += ["", "## Table 6: Full system vs each other checker (exact McNemar test)", "",
+                table(["Compared with", "Right or wrong on", "Only full system right",
+                       "Only the other right", "p (two-sided)"], tests),
+                "", f"Flag / no flag: right means flagged if and only if the claim has an error; "
+                    f"{AMBIGUOUS} is left out. p-values are not corrected for multiple comparisons."]
     if FULL in checkers:
         analysis = error_analysis(gold, checkers[FULL])
         out += ["", "## Worked example", "", worked_example(gold, checkers),
@@ -296,7 +366,8 @@ def main():
     print(text)
     (RESULTS / "scores.md").write_text(text, encoding="utf-8")
     (RESULTS / "scores.json").write_text(json.dumps(
-        {"main": main_, "by_error_type": by_type, "diagnostics": diag, "cost": costs},
+        {"main": main_, "by_error_type": by_type, "exact_by_claim_type": exact_types,
+         "mcnemar": tests, "diagnostics": diag, "cost": costs},
         indent=1, ensure_ascii=False, default=Ratio.as_dict) + "\n", encoding="utf-8")
 
 
