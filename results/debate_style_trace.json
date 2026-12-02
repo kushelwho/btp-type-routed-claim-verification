@@ -1,0 +1,3430 @@
+{
+ "run_id": "debate_style-20261202T125852",
+ "model": "qwen3:8b",
+ "errors": [],
+ "wall_seconds": 7.0,
+ "claims": [
+  {
+   "id": "C01",
+   "round_1": [
+    {
+     "reason": "The claim states that five of the six papers ground their answers in retrieved or provided documents. The passage from MARCH (march_p6_c01) discusses the use of retrieved documents for training, and the passage from Tool-MAD (toolmad_p5_c03) describes a framework that relies on retrieved documents. However, the other passages do not explicitly mention grounding answers in retrieved documents.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p6_c01",
+      "toolmad_p5_c03"
+     ]
+    },
+    {
+     "reason": "The claim states that five of the six papers ground their answers in retrieved or provided documents. However, the passages do not mention any specific paper having five out of six grounding methods, and the documents referenced are part of the evaluation benchmarks, not the papers themselves.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p20_c01",
+      "du_p13_c02",
+      "toolmad_p5_c03"
+     ]
+    },
+    {
+     "reason": "The claim states that five of the six papers ground their answers in retrieved or provided documents. The passages mention document-based evaluation in MARCH, Du et al., and Tool-MAD, but do not explicitly confirm that five out of six papers do so. The claim is refuted due to lack of explicit confirmation for all six papers.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p20_c01",
+      "du_p13_c02",
+      "toolmad_p5_c03",
+      "march_p6_c01",
+      "du_p1_c03"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The claim states that five of the six papers ground their answers in retrieved or provided documents. However, the passages do not explicitly confirm that five out of six papers do so, and the documents referenced are part of the evaluation benchmarks, not the papers themselves.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p6_c01",
+      "toolmad_p5_c03",
+      "du_p1_c03"
+     ]
+    },
+    {
+     "reason": "The claim states that five of the six papers ground their answers in retrieved or provided documents. The passages mention document-based evaluation in MARCH, Du et al., and Tool-MAD, but do not explicitly confirm that five out of six papers do so. The claim is refuted due to lack of explicit confirmation for all six papers.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p6_c01",
+      "du_p13_c02",
+      "toolmad_p5_c03"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages do not explicitly confirm that five out of six papers ground their answers in retrieved or provided documents. The references to documents are part of evaluation benchmarks, not the papers themselves.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p20_c01",
+      "du_p13_c02",
+      "toolmad_p5_c03",
+      "march_p6_c01",
+      "du_p1_c03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "round_1": [
+    {
+     "reason": "The passages state that models use retrieved documents for fact-checking and grounding answers, and that training is done without access to ground-truth answers, relying on retrieved documents.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p6_c01",
+      "march_p5_c04",
+      "toolmad_p5_c03"
+     ]
+    },
+    {
+     "reason": "The claim is supported by passages that explicitly state the models rely on retrieved documents for grounding answers, such as in MARCH and Tool-MAD.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p6_c01",
+      "toolmad_p5_c03",
+      "march_p5_c04",
+      "march_p3_c02",
+      "du_p1_c03"
+     ]
+    },
+    {
+     "reason": "The passages state that MARCH and Tool-MAD frameworks rely on retrieved documents for generating and verifying answers, and Du et al. describe multi-agent debate using retrieved evidence. However, the claim that 'all six papers' do this is refuted as the provided passages only cover four papers.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p5_c04",
+      "march_p3_c02",
+      "du_p1_c03",
+      "toolmad_p5_c03"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The claim is refuted because the passages only mention four papers (Du, MARCH, Tool-MAD, and another), not all six, and do not explicitly state that all six ground answers in retrieved documents.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p6_c01",
+      "march_p5_c04",
+      "toolmad_p5_c03",
+      "du_p1_c03"
+     ]
+    },
+    {
+     "reason": "The claim is refuted as the passages only cover four papers (MARCH, Tool-MAD, and Du et al.), not all six papers.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p6_c01",
+      "toolmad_p5_c03",
+      "march_p5_c04",
+      "march_p3_c02",
+      "du_p1_c03"
+     ]
+    },
+    {
+     "reason": "The passages confirm that MARCH, Tool-MAD, and Du et al. ground answers in retrieved documents. However, the claim that 'all six papers' do this is refuted as only four papers are covered in the provided passages.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p5_c04",
+      "march_p3_c02",
+      "du_p1_c03",
+      "toolmad_p5_c03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C03",
+   "round_1": [
+    {
+     "reason": "The passages mention multi-agent debate frameworks and experiments, but do not specify that three of the six papers use multi-round debate between agents.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p13_c01",
+      "toolmad_p2_c02",
+      "du_p5_c02",
+      "du_p5_c03",
+      "du_p10_c01"
+     ]
+    },
+    {
+     "reason": "The passages mention multi-agent debate frameworks and experiments with multiple agents, but do not specify that three of the six papers use multi-round debate.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p5_c02",
+      "du_p5_c03",
+      "du_p10_c01"
+     ]
+    },
+    {
+     "reason": "The passages mention multi-agent debate and multi-round debate, but do not specify that three of the six papers use multi-round debate.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p5_c02",
+      "du_p5_c03",
+      "du_p10_c01",
+      "du_p13_c01",
+      "toolmad_p2_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages discuss multi-agent debate and multi-round debate but do not specify that three of the six papers use multi-round debate.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p13_c01",
+      "toolmad_p2_c02",
+      "du_p5_c02",
+      "du_p5_c03",
+      "du_p10_c01"
+     ]
+    },
+    {
+     "reason": "The passages discuss multi-agent debate and multi-round debate experiments but do not specify that three of the six papers use multi-round debate.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p5_c02",
+      "du_p5_c03",
+      "du_p10_c01"
+     ]
+    },
+    {
+     "reason": "The passages discuss multi-agent debate and multi-round debate experiments but do not specify that three of the six papers use multi-round debate between agents.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p5_c02",
+      "du_p5_c03",
+      "du_p10_c01",
+      "du_p13_c01",
+      "toolmad_p2_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "round_1": [
+    {
+     "reason": "The passages mention multi-agent debate frameworks and experiments, but do not specify that four of the six papers use multi-round debate between agents.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p2_c02",
+      "du_p13_c01",
+      "du_p5_c02",
+      "du_p10_c01",
+      "du_p8_c01"
+     ]
+    },
+    {
+     "reason": "The passages mention multi-agent debate in several contexts, but do not specify that four out of six papers use it.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p13_c01",
+      "du_p5_c02",
+      "du_p10_c01",
+      "du_p8_c01",
+      "toolmad_p2_c02"
+     ]
+    },
+    {
+     "reason": "The passages mention multi-agent debate and its effects on performance, but do not specify that four of the six papers use multi-round debate.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p5_c02",
+      "du_p8_c01",
+      "du_p10_c01",
+      "toolmad_p2_c02",
+      "du_p13_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages discuss multi-agent debate frameworks and experiments but do not specify that four of the six papers use multi-round debate between agents.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p2_c02",
+      "du_p13_c01",
+      "du_p5_c02",
+      "du_p10_c01",
+      "du_p8_c01"
+     ]
+    },
+    {
+     "reason": "The passages discuss multi-agent debate and its effects on performance but do not specify that four of the six papers use multi-round debate.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p13_c01",
+      "du_p5_c02",
+      "du_p10_c01",
+      "du_p8_c01",
+      "toolmad_p2_c02"
+     ]
+    },
+    {
+     "reason": "The passages discuss multi-agent debate and its effects on performance, but do not specify that four of the six papers use multi-round debate between agents.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p5_c02",
+      "du_p8_c01",
+      "du_p10_c01",
+      "toolmad_p2_c02",
+      "du_p13_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "round_1": [
+    {
+     "reason": "The passages mention MMLU in the context of evaluating debate-based methods, but do not explicitly state that all three debate-based papers evaluate on MMLU.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p13_c03",
+      "du_p25_c04",
+      "du_p5_c03"
+     ]
+    },
+    {
+     "reason": "The passages mention MMLU in the context of evaluation, but do not explicitly state that all three debate-based papers evaluate on MMLU.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p13_c01",
+      "du_p13_c03"
+     ]
+    },
+    {
+     "reason": "The passages mention that MMLU is one of the tasks evaluated, but they do not state that all three debate-based papers evaluate on MMLU.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p13_c03",
+      "du_p25_c04"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages mention MMLU as one of the tasks evaluated but do not confirm that all three debate-based papers evaluate on MMLU.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p13_c03",
+      "du_p25_c04",
+      "du_p5_c03"
+     ]
+    },
+    {
+     "reason": "The passages indicate that MMLU is one of the tasks evaluated, but do not confirm that all three debate-based papers evaluate on MMLU.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p13_c01",
+      "du_p13_c03"
+     ]
+    },
+    {
+     "reason": "The passages mention MMLU as one of the tasks evaluated, but they do not state that all three debate-based papers evaluate on MMLU.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p13_c03",
+      "du_p25_c04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "round_1": [
+    {
+     "reason": "The passage from [gsar_p1_c01] explicitly mentions evaluation on FEVER with gold Wikipedia evidence. The passage from [toolmad_p9_c01] also mentions evaluation on the FEVER dataset.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p1_c01",
+      "toolmad_p9_c01"
+     ]
+    },
+    {
+     "reason": "The passage from Tool-MAD (page 9) explicitly mentions evaluation on the FEVER dataset. The passage from GSAR (page 1) also mentions evaluation on FEVER with gold Wikipedia evidence. No other passage mentions FEVER evaluation.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p9_c01",
+      "gsar_p1_c02"
+     ]
+    },
+    {
+     "reason": "The passage from [toolmad_p9_c01] mentions evaluation on the FEVER dataset. The passage from [gsar_p1_c01] also mentions evaluation on the FEVER dataset. The other passages do not mention FEVER evaluation.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p9_c01",
+      "gsar_p1_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passage from [gsar_p1_c01] explicitly mentions evaluation on FEVER with gold Wikipedia evidence. The passage from [toolmad_p9_c01] also mentions evaluation on the FEVER dataset. No other passage mentions FEVER evaluation.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p1_c01",
+      "toolmad_p9_c01"
+     ]
+    },
+    {
+     "reason": "The passage from [toolmad_p9_c01] explicitly mentions evaluation on the FEVER dataset. The passage from [gsar_p1_c01] also mentions evaluation on FEVER with gold Wikipedia evidence. No other passage mentions FEVER evaluation.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p9_c01",
+      "gsar_p1_c01"
+     ]
+    },
+    {
+     "reason": "The passage from [toolmad_p9_c01] mentions evaluation on the FEVER dataset, and the passage from [gsar_p1_c01] also mentions evaluation on the FEVER dataset with gold Wikipedia evidence. These two passages confirm the claim.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p9_c01",
+      "gsar_p1_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "round_1": [
+    {
+     "reason": "The passage from [gsar_p1_c02] states that all five design claims are evaluated on FEVER. The passage from [toolmad_p9_c01] mentions evaluation on the FEVER dataset. The passage from [du_p13_c02] does not mention FEVER evaluation. Therefore, three of the six papers evaluate on FEVER.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p1_c02",
+      "toolmad_p9_c01"
+     ]
+    },
+    {
+     "reason": "The claim states that three of the six papers evaluate on FEVER. The passage from GSAR (page 1, chunk 01) explicitly mentions evaluating all five design claims on FEVER. The passage from Tool-MAD (page 9, chunk 01) also mentions the FEVER dataset. However, the claim about three papers is not directly supported by the provided passages, which do not specify the number of papers evaluating FEVER.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p1_c01",
+      "toolmad_p9_c01"
+     ]
+    },
+    {
+     "reason": "The claim that three of the six papers evaluate on FEVER is supported by the passage from GSAR (page 1) which states that the framework evaluates all five design claims on FEVER with gold Wikipedia evidence. Additionally, the passage from Tool-MAD (page 9) mentions the FEVER dataset as part of the benchmark datasets used for evaluation.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p1_c01",
+      "toolmad_p9_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passage from [gsar_p1_c02] states that all five design claims are evaluated on FEVER, and the passage from [toolmad_p9_c01] mentions the FEVER dataset. These two papers are part of the six, and the claim that three of the six papers evaluate on FEVER is supported.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p1_c02",
+      "toolmad_p9_c01"
+     ]
+    },
+    {
+     "reason": "The claim that three of the six papers evaluate on FEVER is supported by the passage from GSAR (page 1, chunk 01) which states that all five design claims are evaluated on FEVER, and the passage from Tool-MAD (page 9, chunk 01) mentions the FEVER dataset as part of the benchmark datasets used for evaluation. These two passages confirm that at least two of the six papers evaluate on FEVER, and the claim about three papers is plausible based on the provided information.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p1_c01",
+      "toolmad_p9_c01"
+     ]
+    },
+    {
+     "reason": "The claim that three of the six papers evaluate on FEVER is refuted because the passages only mention two papers (GSAR and Tool-MAD) evaluating on FEVER, not three.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p1_c01",
+      "toolmad_p9_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "round_1": [
+    {
+     "reason": "The claim states that two of the six papers use live web search. However, the passages only mention that Tool-MAD uses a live web Search API and ClaimVerAgents uses the Google Search API, but do not specify the number of papers or confirm the claim.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c02",
+      "claimver_p3_c01"
+     ]
+    },
+    {
+     "reason": "The passages mention that Tool-MAD uses a RAG module with a static corpus and a live web Search API. ClaimVerAgents also integrates real-time web retrieval via Google Search API. Thus, two of the six papers (Tool-MAD and ClaimVerAgents) use live web search.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c02",
+      "claimver_p3_c01"
+     ]
+    },
+    {
+     "reason": "The passage from 'toolmad_p3_c02' mentions the integration of a live web Search API for real-time information access. The passage from 'claimver_p3_c01' describes the Web Search Agent performing external retrieval via the Google Search API. These two passages confirm that two of the six papers use live web search.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c02",
+      "claimver_p3_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages explicitly state that Tool-MAD uses a live web Search API and ClaimVerAgents uses the Google Search API for real-time retrieval. These confirm that two of the six papers use live web search.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c02",
+      "claimver_p3_c01"
+     ]
+    },
+    {
+     "reason": "The passages confirm that Tool-MAD uses a live web Search API and ClaimVerAgents uses the Google Search API, which are two of the six papers mentioned. This supports the claim.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c02",
+      "claimver_p3_c01"
+     ]
+    },
+    {
+     "reason": "The passages confirm that Tool-MAD uses a live web Search API and ClaimVerAgents uses the Google Search API for real-time retrieval. These two papers are explicitly mentioned as using live web search.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c02",
+      "claimver_p3_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C09",
+   "round_1": [
+    {
+     "reason": "The claim states that most of the six papers use live web search. However, the passages only mention that Tool-MAD uses a live web search API and that ClaimVerAgents uses a Google Search API, but do not specify how many papers use live web search.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c02",
+      "toolmad_p3_c03",
+      "claimver_p4_c01",
+      "claimver_p2_c03"
+     ]
+    },
+    {
+     "reason": "The claim states that most of the six papers use live web search. The passage from toolmad_p3_c02 mentions the use of a real-time Search API for live web information access, and toolmad_p4_c01 also references the Search API for real-time evidence retrieval. However, there is no explicit mention of six papers or their usage of live web search.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c02",
+      "toolmad_p4_c01"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages indicate that only some systems use live web search, not most of the six papers.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c03",
+      "toolmad_p3_c02",
+      "toolmad_p4_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The claim states that most of the six papers use live web search, but the passages only mention specific systems (Tool-MAD and ClaimVerAgents) using live web search without specifying how many papers are involved.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c02",
+      "toolmad_p3_c03",
+      "claimver_p4_c01",
+      "claimver_p2_c03"
+     ]
+    },
+    {
+     "reason": "The claim states that most of the six papers use live web search. However, the passages do not mention six papers or specify how many use live web search, only that Tool-MAD and ClaimVerAgents use search APIs.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c02",
+      "toolmad_p4_c01",
+      "claimver_p4_c01"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages do not specify that most of the six papers use live web search, only that some systems or papers mention the use of live web search APIs.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c02",
+      "toolmad_p3_c03",
+      "toolmad_p4_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "round_1": [
+    {
+     "reason": "The passages mention that GSAR uses Oracle Database 26ai with the native VECTOR data type as a vector store, and Tool-MAD uses Milvus as a vector database. This indicates two papers (GSAR and Tool-MAD) store evidence in a vector database.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p11_c03",
+      "toolmad_p3_c02"
+     ]
+    },
+    {
+     "reason": "The passages state that GSAR uses Oracle Database 26ai as a vector store for storing evidence, and Tool-MAD uses Milvus as a vector database for its RAG module. This confirms two of the six papers store evidence in a vector database.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p10_c02",
+      "toolmad_p3_c02"
+     ]
+    },
+    {
+     "reason": "The passages mention that evidence is stored in Oracle Database 26ai using the native VECTOR data type and AI Vector Search, and that embeddings are stored in Oracle Database 26ai AI Vector Search through the Locus abstraction. These indicate that at least two of the six papers (GSAR and Tool-MAD) store evidence in a vector database.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p11_c02",
+      "gsar_p12_c02",
+      "toolmad_p3_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages state that GSAR uses Oracle Database 26ai as a vector store and Tool-MAD uses Milvus as a vector database, confirming that two of the six papers store evidence in a vector database.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p11_c03",
+      "toolmad_p3_c02"
+     ]
+    },
+    {
+     "reason": "The passages state that GSAR uses Oracle Database 26ai as a vector store and Tool-MAD uses Milvus as a vector database. This confirms two of the six papers store evidence in a vector database.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p10_c02",
+      "toolmad_p3_c02"
+     ]
+    },
+    {
+     "reason": "The passages confirm that GSAR uses Oracle Database 26ai as a vector store and Tool-MAD uses Milvus as a vector database, indicating two of the six papers store evidence in a vector database.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p11_c02",
+      "gsar_p12_c02",
+      "toolmad_p3_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "round_1": [
+    {
+     "reason": "The claim is refuted because the passages do not mention any paper hiding the original response from the verifier. Instead, they discuss methods to prevent confirmation bias and information leakage.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p1_c01",
+      "march_p2_c04",
+      "du_p2_c01"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passage from MARCH (page 1) explicitly states that the Solver generates an initial RAG response, which is then decomposed into claim-level propositions by the Proposer. This process does not hide the original response from the verifier. Additionally, the passage from MARCH (page 2) discusses the Checker validating claims based on source documents, which implies transparency rather than concealment.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p1_c01",
+      "march_p2_c04"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages do not mention any paper hiding the original response from the verifier. Instead, they discuss methods like debate and multi-agent verification without reference to hiding responses.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p2_c01",
+      "march_p2_c04",
+      "march_p1_c01",
+      "du_p21_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The claim is refuted because the passages do not mention any paper hiding the original response from the verifier. Instead, they discuss methods to prevent confirmation bias and information leakage through multi-agent verification and debate.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p1_c01",
+      "march_p2_c04",
+      "du_p2_c01"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages do not mention any paper hiding the original response from the verifier. Instead, they discuss methods to prevent confirmation bias and information leakage through multi-agent verification and debate.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p1_c01",
+      "march_p2_c04"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages do not mention any paper hiding the original response from the verifier. Instead, they describe methods like debate and multi-agent verification that focus on transparency and preventing confirmation bias.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p2_c01",
+      "march_p2_c04",
+      "march_p1_c01",
+      "du_p21_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "round_1": [
+    {
+     "reason": "The passages state that MARCH and Tool-MAD use information asymmetry and blinding techniques to prevent confirmation bias, which implies the original response is hidden from the verifier.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p2_c04",
+      "toolmad_p1_c05"
+     ]
+    },
+    {
+     "reason": "The passages do not mention any paper hiding the original response from the verifier. Instead, they describe frameworks that use verifiers and checkers to ensure factual alignment and avoid confirmation bias.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p2_c04",
+      "toolmad_p1_c05",
+      "march_p1_c01"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because none of the passages mention that any of the six papers hide the original response from the verifier.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p2_c04",
+      "toolmad_p1_c01",
+      "toolmad_p2_c01",
+      "toolmad_p4_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages describe frameworks that use information asymmetry and blinding techniques to prevent confirmation bias, which implies the original response is hidden from the verifier. However, the claim specifies that two of the six papers hide the original response, which is not explicitly stated in the passages.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p2_c04",
+      "toolmad_p1_c05"
+     ]
+    },
+    {
+     "reason": "The passages do not mention any paper hiding the original response from the verifier. Instead, they describe frameworks that use verifiers and checkers to ensure factual alignment and avoid confirmation bias.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p2_c04",
+      "toolmad_p1_c05",
+      "march_p1_c01"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because none of the passages explicitly state that any of the six papers hide the original response from the verifier. The frameworks described use blinding and information asymmetry, but this does not equate to hiding the original response.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "march_p2_c04",
+      "toolmad_p1_c01",
+      "toolmad_p2_c01",
+      "toolmad_p4_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C13",
+   "round_1": [
+    {
+     "reason": "The passage from [gsar_p1_c02] mentions that the framework includes an 'abstain' channel, and the passage from [toolmad_p6_c01] discusses an 'abstain' option. However, there is no direct mention of four out of six papers providing an explicit abstain or 'not enough information' option.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p1_c02",
+      "toolmad_p6_c01"
+     ]
+    },
+    {
+     "reason": "The passage from toolmad_p6_c01 mentions that if the evidence is unclear or inconsistent, the correct answer is 'NOT ENOUGH INFO', which implies an explicit 'not enough information' option. However, there is no direct mention of four out of six papers providing an explicit abstain option.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p6_c01"
+     ]
+    },
+    {
+     "reason": "The passage mentions that the framework couples evidence-typed scoring with tiered recovery actions under an explicit compute budget, but does not specify that four of the six papers give an explicit abstain option. The other passages do not mention the number of papers providing an explicit abstain option.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p1_c02",
+      "toolmad_p6_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The claim specifies that four of the six papers give an explicit abstain or 'not enough information' option, but the passages do not mention the number of papers or explicitly state that four provide such an option.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p1_c02",
+      "toolmad_p6_c01"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages do not mention four out of six papers providing an explicit abstain or 'not enough information' option.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p1_c02",
+      "toolmad_p6_c01"
+     ]
+    },
+    {
+     "reason": "The passage from [toolmad_p6_c01] mentions an 'abstain' channel and 'NOT ENOUGH INFO' as options, but there is no direct mention of four out of six papers providing an explicit abstain or 'not enough information' option. The other passages do not provide sufficient evidence to support this claim.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p6_c01",
+      "gsar_p1_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C14",
+   "round_1": [
+    {
+     "reason": "The passages do not mention any three pipeline papers providing an explicit abstain or 'not enough information' option.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p8_c01",
+      "gsar_p8_c02",
+      "toolmad_p6_c01",
+      "claimver_p4_c02",
+      "du_p26_c02"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passage does not mention that all three pipeline papers give an agent an explicit abstain or 'not enough information' option.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p6_c01"
+     ]
+    },
+    {
+     "reason": "The passages indicate that the 'abstain' option is used in the GSAR and Tool-MAD systems, but there is no explicit mention of all three pipeline papers providing an 'abstain' or 'not enough information' option.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p8_c01",
+      "toolmad_p6_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages do not mention all three pipeline papers providing an explicit abstain or 'not enough information' option.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p8_c01",
+      "gsar_p8_c02",
+      "toolmad_p6_c01",
+      "claimver_p4_c02",
+      "du_p26_c02"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages do not mention that all three pipeline papers give an agent an explicit abstain or 'not enough information' option.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p6_c01",
+      "gsar_p8_c01"
+     ]
+    },
+    {
+     "reason": "The passages indicate that the 'abstain' option is used in the GSAR and Tool-MAD systems, but there is no explicit mention of all three pipeline papers providing an explicit abstain or 'not enough information' option.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p8_c01",
+      "toolmad_p6_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C15",
+   "round_1": [
+    {
+     "reason": "The passages explicitly describe the use of a separate Judge agent (AJ) that makes the final decision based on the debate history and stability score, contradicting the claim that no debate-based papers use a separate judge or decision agent.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p5_c03",
+      "toolmad_p6_c03",
+      "toolmad_p6_c04"
+     ]
+    },
+    {
+     "reason": "The passages explicitly mention the use of a Judge agent AJ for making the final decision in the debate-based framework, contradicting the claim that none of the debate-based papers use a separate judge or decision agent.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p6_c03",
+      "toolmad_p6_c04"
+     ]
+    },
+    {
+     "reason": "The Tool-MAD papers explicitly describe the use of a Judge agent (AJ) for final decision-making in debates, contradicting the claim that no debate-based papers use a separate judge or decision agent.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p5_c03",
+      "toolmad_p6_c03",
+      "toolmad_p6_c04"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages clearly describe the use of a separate Judge agent (AJ) for making the final decision in the debate-based framework, which directly contradicts the claim that none of the debate-based papers use a separate judge or decision agent.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p5_c03",
+      "toolmad_p6_c03",
+      "toolmad_p6_c04"
+     ]
+    },
+    {
+     "reason": "The passages clearly describe the use of a Judge agent (AJ) for making the final decision in the debate-based framework, which directly contradicts the claim that none of the debate-based papers use a separate judge or decision agent.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p6_c03",
+      "toolmad_p6_c04"
+     ]
+    },
+    {
+     "reason": "The Tool-MAD papers explicitly describe the use of a Judge agent (AJ) for final decision-making in debates, contradicting the claim that no debate-based papers use a separate judge or decision agent.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p5_c03",
+      "toolmad_p6_c03",
+      "toolmad_p6_c04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C16",
+   "round_1": [
+    {
+     "reason": "The passages describe a Judge agent AJ that makes the final decision in the Tool-MAD framework, and the GSAR framework mentions a replan node that acts as a judge for handling failures. These indicate the use of a separate judge or decision agent for the final output.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p5_c03",
+      "toolmad_p6_c03",
+      "toolmad_p6_c04"
+     ]
+    },
+    {
+     "reason": "The passages describe a framework where a Judge agent AJ makes the final decision based on the claim, debate history, and stability score. However, they do not specify that four of the six papers use a separate judge or decision agent for the final output.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p5_c03",
+      "toolmad_p6_c03",
+      "toolmad_p6_c04"
+     ]
+    },
+    {
+     "reason": "The passages indicate that the Judge agent is used for the final decision when consensus is not reached, but they do not explicitly state that four of the six papers use a separate judge or decision agent for the final output.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p6_c03",
+      "toolmad_p6_c04"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages describe the use of a Judge agent AJ for final decisions in the Tool-MAD framework, but they do not mention four of the six papers using a separate judge or decision agent for the final output.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p5_c03",
+      "toolmad_p6_c03",
+      "toolmad_p6_c04"
+     ]
+    },
+    {
+     "reason": "The passages describe the use of a Judge agent AJ for the final decision in the Tool-MAD framework, but they do not mention four of the six papers using a separate judge or decision agent for the final output.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p5_c03",
+      "toolmad_p6_c03",
+      "toolmad_p6_c04"
+     ]
+    },
+    {
+     "reason": "The passages describe the use of a Judge agent AJ for the final decision in the Tool-MAD framework, but they do not mention four of the six papers using a separate judge or decision agent for the final output.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p6_c03",
+      "toolmad_p6_c04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C17",
+   "round_1": [
+    {
+     "reason": "The claim is refuted because multiple passages indicate that model weights are updated during training, not just one paper. For example, Yang et al. describes dynamic weight adjustments across batches, and MARCH discusses weight updates during training.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "yang_p15_c02",
+      "march_p21_c01"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because multiple passages indicate that model weights are updated during training, not exactly one of six papers. For example, Yang et al. describe dynamic weight adjustments during training, and MARCH discusses instructional constraints to mitigate question density decline.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "yang_p15_c02",
+      "march_p21_c01"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because multiple passages indicate that model weights are updated during training, not exactly one paper.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "yang_p15_c02",
+      "march_p21_c01",
+      "gsar_p3_c03"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The claim is refuted because multiple passages indicate that model weights are updated during training, not exactly one of six papers. For example, Yang et al. describe dynamic weight adjustments during training, and MARCH discusses instructional constraints to mitigate question density decline.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "yang_p15_c02",
+      "march_p21_c01"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because multiple passages indicate that model weights are updated during training, not exactly one of six papers. For example, Yang et al. describe dynamic weight adjustments during training, and MARCH discusses instructional constraints to mitigate question density decline.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "yang_p15_c02",
+      "march_p21_c01"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because multiple passages indicate that model weights are updated during training, not exactly one of the six papers.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "yang_p15_c02",
+      "march_p21_c01",
+      "gsar_p3_c03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C18",
+   "round_1": [
+    {
+     "reason": "The passages mention dynamic weight adjustments and weight update formulas, which indicate that model weights are updated during the process.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "yang_p15_c02",
+      "yang_p5_c01"
+     ]
+    },
+    {
+     "reason": "The passages explicitly mention dynamic adjustment of model weights and weight update mechanisms, which contradicts the claim that none of the papers update model weights through training.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "yang_p15_c02",
+      "yang_p5_c01"
+     ]
+    },
+    {
+     "reason": "The passages mention dynamic weight adjustments and weight update mechanisms, which indicate that model weights are updated during training or inference.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "yang_p15_c02",
+      "yang_p5_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages explicitly mention dynamic weight adjustments and weight update formulas, which indicate that model weights are updated during the process.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "yang_p15_c02",
+      "yang_p5_c01"
+     ]
+    },
+    {
+     "reason": "The passages explicitly mention dynamic adjustment of model weights and weight update formulas, which indicate that model weights are updated during the process.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "yang_p15_c02",
+      "yang_p5_c01"
+     ]
+    },
+    {
+     "reason": "The passages explicitly mention dynamic weight adjustments and weight update formulas, which indicate that model weights are updated during the process.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "yang_p15_c02",
+      "yang_p5_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C19",
+   "round_1": [
+    {
+     "reason": "The passages mention multi-agent debate frameworks and experiments with multi-round debate, but do not specify that 'most of the six papers' use this approach.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p13_c01",
+      "toolmad_p2_c02",
+      "du_p5_c02",
+      "du_p10_c01",
+      "du_p8_c01"
+     ]
+    },
+    {
+     "reason": "The passages mention multi-round debate between agents in the context of improving performance and correctness of answers, supporting the claim.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p5_c02",
+      "du_p8_c01",
+      "du_p10_c01"
+     ]
+    },
+    {
+     "reason": "The passages mention multi-agent debate and its use in various tasks, but they do not specify that most of the six papers use multi-round debate.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p5_c02",
+      "du_p8_c01",
+      "du_p10_c01",
+      "du_p13_c01",
+      "toolmad_p2_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages discuss multi-round debate between agents in various contexts, but do not specify that 'most of the six papers' use this approach.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p13_c01",
+      "toolmad_p2_c02",
+      "du_p5_c02",
+      "du_p10_c01",
+      "du_p8_c01"
+     ]
+    },
+    {
+     "reason": "The passages discuss multi-round debate between agents in the context of experiments and performance improvements, but do not specify that 'most of the six papers' use this approach.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p5_c02",
+      "du_p8_c01",
+      "du_p10_c01"
+     ]
+    },
+    {
+     "reason": "The passages discuss multi-round debate in the context of improving performance and correctness, but they do not specify that 'most of the six papers' use this approach.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p5_c02",
+      "du_p8_c01",
+      "du_p10_c01",
+      "du_p13_c01",
+      "toolmad_p2_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C20",
+   "round_1": [
+    {
+     "reason": "The passages mention that the FEVER dataset is used in the evaluation of the pipeline, specifically in the 'reference run and ablation study (100%-Locus stack)' and 'dataset' sections.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p12_c01",
+      "gsar_p9_c01",
+      "gsar_p12_c02"
+     ]
+    },
+    {
+     "reason": "The passages mention that the framework is tested on the FEVER dataset and that the evaluation uses the FEVER task.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p9_c01",
+      "toolmad_p9_c01"
+     ]
+    },
+    {
+     "reason": "The passages mention that the framework is tested on the FEVER dataset and that the evaluation uses the FEVER task.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p9_c01",
+      "toolmad_p9_c01",
+      "gsar_p12_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages clearly state that the FEVER dataset is used for evaluation in the pipeline, including in the reference run and ablation study.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p12_c01",
+      "gsar_p9_c01",
+      "gsar_p12_c02"
+     ]
+    },
+    {
+     "reason": "The passages explicitly mention that the evaluation uses the FEVER dataset and that the framework is tested on it.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p9_c01",
+      "gsar_p12_c01",
+      "toolmad_p9_c01"
+     ]
+    },
+    {
+     "reason": "The passages explicitly mention that the framework is tested on the FEVER dataset and that the evaluation uses the FEVER task.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p9_c01",
+      "gsar_p12_c01",
+      "toolmad_p9_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D01",
+   "round_1": [
+    {
+     "reason": "The passages explicitly mention that MARCH orchestrates a collaborative pipeline of three specialized agents: a Solver, a Proposer, and a Checker.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p1_c02",
+      "march_p2_c04",
+      "march_p1_c01"
+     ]
+    },
+    {
+     "reason": "The passages explicitly mention MARCH uses three agents: a Solver, a Proposer, and a Checker.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p1_c01",
+      "march_p1_c02",
+      "march_p2_c04",
+      "march_p2_c05"
+     ]
+    },
+    {
+     "reason": "The passages explicitly mention the three agents: Solver, Proposer, and Checker, as part of the MARCH framework.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p1_c01",
+      "march_p1_c02",
+      "march_p2_c04"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages explicitly mention that MARCH uses three agents: a Solver, a Proposer, and a Checker.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p1_c02",
+      "march_p2_c04",
+      "march_p1_c01"
+     ]
+    },
+    {
+     "reason": "The passages explicitly mention MARCH uses three agents: a Solver, a Proposer, and a Checker.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p1_c01",
+      "march_p1_c02",
+      "march_p2_c04",
+      "march_p2_c05"
+     ]
+    },
+    {
+     "reason": "The passages explicitly mention the three agents: Solver, Proposer, and Checker, as part of the MARCH framework.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p1_c01",
+      "march_p1_c02",
+      "march_p2_c04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D02",
+   "round_1": [
+    {
+     "reason": "The passages explicitly mention that MARCH optimizes the shared policy πθ using Proximal Policy Optimization (PPO).",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p4_c04",
+      "march_p4_c02"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that MARCH optimizes the shared policy πθ using Proximal Policy Optimization (PPO).",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p4_c04"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that MARCH optimizes the shared policy πθ of the three agents using Proximal Policy Optimization (PPO).",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p4_c04"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages explicitly mention that MARCH optimizes the shared policy πθ using Proximal Policy Optimization (PPO).",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p4_c04",
+      "march_p4_c02"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that MARCH optimizes the shared policy πθ using Proximal Policy Optimization (PPO).",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p4_c04"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that MARCH optimizes the shared policy πθ of the three agents using Proximal Policy Optimization (PPO).",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p4_c04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D03",
+   "round_1": [
+    {
+     "reason": "The passages explicitly state that MARCH-STEM achieves a factuality score of 85.23%, compared to the base Llama3.1-8B-Instruct's 57.09%.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p7_c01",
+      "march_p7_c02"
+     ]
+    },
+    {
+     "reason": "The passage states that MARCH-STEM achieves a factuality score of 85.23% compared to the base Llama3.1-8B-Instruct's 57.09%.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p7_c01",
+      "march_p7_c02"
+     ]
+    },
+    {
+     "reason": "The passages state that MARCH-STEM achieves a factuality score of 85.23% on the Facts Grounding benchmark, compared to 57.09% for the base Llama3.1-8B-Instruct model.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p7_c01",
+      "march_p7_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages explicitly state that MARCH-STEM achieves a factuality score of 85.23%, compared to the base Llama3.1-8B-Instruct's 57.09%.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p7_c01",
+      "march_p7_c02"
+     ]
+    },
+    {
+     "reason": "The passages explicitly state that MARCH-STEM achieves a factuality score of 85.23% on the Facts Grounding benchmark, compared to the base Llama3.1-8B-Instruct's 57.09%.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p7_c01",
+      "march_p7_c02"
+     ]
+    },
+    {
+     "reason": "The passages explicitly state that MARCH-STEM achieves a factuality score of 85.23% on the Facts Grounding benchmark, compared to the base Llama3.1-8B-Instruct's 57.09%.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p7_c01",
+      "march_p7_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D04",
+   "round_1": [
+    {
+     "reason": "The passages state that the −1/0 configuration (59.06%) significantly outperforms the 0/1 setting (50.42%) in the STEM dataset under the ZTR framework.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p10_c04",
+      "march_p10_c03",
+      "march_p11_c01"
+     ]
+    },
+    {
+     "reason": "The passages state that the penalty-based reward (-1/0) achieves 59.06% while the incentive-based reward (0/1) achieves 50.42% on the STEM dataset.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p10_c03",
+      "march_p10_c04"
+     ]
+    },
+    {
+     "reason": "The passages state that the penalty-based reward (-1/0) achieves 59.06% while the incentive-based reward (0/1) achieves 50.42%, supporting the claim.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p10_c04",
+      "march_p10_c03"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages state that the −1/0 configuration (59.06%) significantly outperforms the 0/1 setting (50.42%) in the STEM dataset under the ZTR framework.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p10_c04",
+      "march_p10_c03",
+      "march_p11_c01"
+     ]
+    },
+    {
+     "reason": "The passages state that the penalty-based reward (-1/0) achieves 59.06% while the incentive-based reward (0/1) achieves 50.42% on the STEM dataset under the ZTR framework.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p10_c03",
+      "march_p10_c04"
+     ]
+    },
+    {
+     "reason": "The passages state that the −1/0 configuration (59.06%) significantly outperforms the 0/1 setting (50.42%) in the STEM dataset under the ZTR framework.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p10_c04",
+      "march_p10_c03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D05",
+   "round_1": [
+    {
+     "reason": "The claim that GSAR proceeds when its grounding score is at least 0.70 is supported by the passage stating that the mean score in adversarial mode is 0.83 for openai.gpt-5.4 and 0.86 for claude-sonnet-4-5.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p15_c02"
+     ]
+    },
+    {
+     "reason": "The passages mention that in adversarial mode, the mean score for GSAR is 0.83, which is above 0.70, but they do not explicitly state that GSAR proceeds when the score is at least 0.70.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p21_c02",
+      "gsar_p26_c02"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages state that the grounding score is not directly tied to a threshold of 0.70. Instead, the score is calibrated against an independent grader and depends on the judge's interpretation.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p21_c01",
+      "gsar_p21_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The claim that GSAR proceeds when its grounding score is at least 0.70 is refuted because the passages do not explicitly state that GSAR proceeds based on a threshold of 0.70. Instead, the score is calibrated against an independent grader and depends on the judge's interpretation.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p15_c02",
+      "gsar_p21_c01"
+     ]
+    },
+    {
+     "reason": "The passages do not explicitly state that GSAR proceeds when its grounding score is at least 0.70. While the mean score in adversarial mode is mentioned as 0.83, this does not confirm a threshold of 0.70 for proceeding.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p21_c02",
+      "gsar_p26_c02"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages do not explicitly state that GSAR proceeds when the grounding score is at least 0.70. The mean score in adversarial mode is mentioned, but it does not confirm a threshold for proceeding.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p15_c02",
+      "gsar_p21_c01",
+      "gsar_p21_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D06",
+   "round_1": [
+    {
+     "reason": "The passages do not mention any default cap on replanning iterations. Instead, they describe a tiered decision function with thresholds for proceed, regenerate, and replan, but no explicit cap on the number of iterations.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p5_c02",
+      "gsar_p6_c03",
+      "gsar_p14_c04"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages describe a tiered decision function with three actions (proceed, regenerate, replan) and mention thresholds for these actions, but do not mention a cap on replanning iterations.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p5_c02",
+      "gsar_p14_c04",
+      "gsar_p18_c04"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages describe a three-way decision function with thresholds for proceed, regenerate, and replan, but do not mention a cap on replanning iterations.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p5_c02",
+      "gsar_p14_c04"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages do not mention any default cap on replanning iterations. Instead, they describe a tiered decision function with thresholds for proceed, regenerate, and replan, but no explicit cap on the number of iterations.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p5_c02",
+      "gsar_p6_c03",
+      "gsar_p14_c04"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages describe a tiered decision function with three actions (proceed, regenerate, replan) and mention thresholds for these actions, but do not mention a cap on replanning iterations.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p5_c02",
+      "gsar_p14_c04",
+      "gsar_p18_c04"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages describe a tiered decision function with thresholds for proceed, regenerate, and replan, but do not mention a cap on replanning iterations.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p5_c02",
+      "gsar_p14_c04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D07",
+   "round_1": [
+    {
+     "reason": "The passages state that the ρ = 0 ablation increases the score, implying the default contradiction penalty is not 0.5.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p12_c03",
+      "gsar_p15_c02"
+     ]
+    },
+    {
+     "reason": "The passages mention the contradiction penalty ρ = 0 ablation and its effect on the score, but do not specify the default contradiction penalty as 0.5.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p5_c02",
+      "gsar_p12_c03",
+      "gsar_p15_c02"
+     ]
+    },
+    {
+     "reason": "The passages state that the ρ = 0 ablation increases the score, implying the default contradiction penalty is not 0.5.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p12_c03",
+      "gsar_p15_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages state that the ρ = 0 ablation increases the score, implying the default contradiction penalty is not 0.5.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p12_c03",
+      "gsar_p15_c02"
+     ]
+    },
+    {
+     "reason": "The passages discuss the ρ = 0 ablation and its effect on the score, but do not specify the default contradiction penalty as 0.5.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p5_c02",
+      "gsar_p12_c03",
+      "gsar_p15_c02"
+     ]
+    },
+    {
+     "reason": "The passages state that the ρ = 0 ablation increases the score, implying the default contradiction penalty is not 0.5.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p12_c03",
+      "gsar_p15_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D08",
+   "round_1": [
+    {
+     "reason": "The passage explicitly states that Tool-MAD uses Milvus as its vector database for indexing a corpus constructed from Wikipedia articles.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c02"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that Tool-MAD uses Milvus as its vector database for indexing a corpus constructed from Wikipedia articles.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c02"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that Tool-MAD uses Milvus as its vector database for indexing a corpus constructed from Wikipedia articles.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passage explicitly states that Tool-MAD uses Milvus as its vector database for indexing a corpus constructed from Wikipedia articles.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c02"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that Tool-MAD uses Milvus as its vector database for indexing a corpus constructed from Wikipedia articles.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c02"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that Tool-MAD uses Milvus as its vector database for indexing a corpus constructed from Wikipedia articles.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D09",
+   "round_1": [
+    {
+     "reason": "The passages state that Tool-MAD retrieves the top three most semantically relevant documents per query, not five.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c03",
+      "toolmad_p3_c02",
+      "toolmad_p1_c03"
+     ]
+    },
+    {
+     "reason": "The passages state that Tool-MAD retrieves the top three most semantically relevant documents per query, not five.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c02",
+      "toolmad_p3_c03",
+      "toolmad_p4_c01"
+     ]
+    },
+    {
+     "reason": "The passages state that Tool-MAD retrieves the top three most relevant documents per query, not five.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c03",
+      "toolmad_p3_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages consistently state that Tool-MAD retrieves the top three most semantically relevant documents per query, not five.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c03",
+      "toolmad_p3_c02",
+      "toolmad_p1_c03"
+     ]
+    },
+    {
+     "reason": "The passages consistently state that Tool-MAD retrieves the top three most semantically relevant documents per query, not five.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c02",
+      "toolmad_p3_c03",
+      "toolmad_p4_c01"
+     ]
+    },
+    {
+     "reason": "The passages state that Tool-MAD retrieves the top three most semantically relevant documents per query, not five.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c03",
+      "toolmad_p3_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D10",
+   "round_1": [
+    {
+     "reason": "The passages explicitly state that Tool-MAD sets the faithfulness threshold to 0.7 and the answer-relevance threshold to 0.8.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p5_c01",
+      "toolmad_p5_c02",
+      "toolmad_p4_c04"
+     ]
+    },
+    {
+     "reason": "The passages explicitly state that Tool-MAD adopts 0.7 for faithfulness and 0.8 for answer relevance.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p5_c02",
+      "toolmad_p5_c01",
+      "toolmad_p4_c04"
+     ]
+    },
+    {
+     "reason": "The claim is supported by the passages which explicitly state the thresholds for faithfulness and answer relevance as 0.7 and 0.8 respectively.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p5_c01",
+      "toolmad_p5_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages explicitly state that Tool-MAD sets the faithfulness threshold to 0.7 and the answer-relevance threshold to 0.8.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p5_c01",
+      "toolmad_p5_c02",
+      "toolmad_p4_c04"
+     ]
+    },
+    {
+     "reason": "The passages explicitly state that Tool-MAD sets the faithfulness threshold to 0.7 and the answer-relevance threshold to 0.8.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p5_c02",
+      "toolmad_p5_c01",
+      "toolmad_p4_c04"
+     ]
+    },
+    {
+     "reason": "The claim is supported by the passages which explicitly state the thresholds for faithfulness and answer relevance as 0.7 and 0.8 respectively.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p5_c01",
+      "toolmad_p5_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D11",
+   "round_1": [
+    {
+     "reason": "The passage explicitly states that the Web Search Agent filters results using a curated blacklist of 1,044 unreliable sources.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p3_c01"
+     ]
+    },
+    {
+     "reason": "The passages explicitly mention that ClaimVerAgents filters search results using a curated blacklist of 1,044 unreliable sources.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p3_c01"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that ClaimVerAgents filters search results using a curated blacklist of 1,044 unreliable sources.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p3_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passage explicitly states that the Web Search Agent filters results using a curated blacklist of 1,044 unreliable sources.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p3_c01"
+     ]
+    },
+    {
+     "reason": "The passages explicitly mention that ClaimVerAgents filters search results using a curated blacklist of 1,044 unreliable sources.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p3_c01"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that ClaimVerAgents filters search results using a curated blacklist of 1,044 unreliable sources.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p3_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D12",
+   "round_1": [
+    {
+     "reason": "The passages state that ClaimVerAgents re-queries when confidence is below 50 (τ = 50) and initiates up to three rounds of verification.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p3_c02",
+      "claimver_p4_c04"
+     ]
+    },
+    {
+     "reason": "The passages state that ClaimVerAgents re-queries when confidence is below 50 and continues for up to three rounds.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p4_c04",
+      "claimver_p2_c04"
+     ]
+    },
+    {
+     "reason": "The claim is supported by the passage stating that the system re-queries when confidence is below 50 and continues for up to three rounds.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p3_c02",
+      "claimver_p5_c05"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages state that ClaimVerAgents re-queries when confidence is below 50 (τ = 50) and continues for up to three rounds of verification.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p3_c02",
+      "claimver_p4_c04"
+     ]
+    },
+    {
+     "reason": "The passages state that ClaimVerAgents re-queries when confidence is below 50 (τ = 50) and continues for up to three rounds of verification.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p4_c04",
+      "claimver_p2_c04"
+     ]
+    },
+    {
+     "reason": "The claim is supported by the passage stating that the system re-queries when confidence is below 50 (τ = 50) and continues for up to three rounds.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p3_c02",
+      "claimver_p5_c05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D13",
+   "round_1": [
+    {
+     "reason": "The passages state that ClaimVerAgents is evaluated on the PolitiFact dataset, not the FEVER dataset.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "claimver_p4_c04",
+      "claimver_p4_c03"
+     ]
+    },
+    {
+     "reason": "The passages state that ClaimVerAgents is evaluated on the PolitiFact dataset, not the FEVER dataset.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "claimver_p1_c01",
+      "claimver_p4_c03"
+     ]
+    },
+    {
+     "reason": "The claim states that ClaimVerAgents is evaluated on the FEVER dataset, but the passages mention evaluation on the PolitiFact dataset.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "claimver_p4_c04",
+      "claimver_p1_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages state that ClaimVerAgents is evaluated on the PolitiFact dataset, not the FEVER dataset.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "claimver_p4_c04",
+      "claimver_p4_c03"
+     ]
+    },
+    {
+     "reason": "The passages state that ClaimVerAgents is evaluated on the PolitiFact dataset, not the FEVER dataset.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "claimver_p1_c01",
+      "claimver_p4_c03"
+     ]
+    },
+    {
+     "reason": "The passages state that ClaimVerAgents is evaluated on the PolitiFact dataset, not the FEVER dataset.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "claimver_p4_c04",
+      "claimver_p1_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D14",
+   "round_1": [
+    {
+     "reason": "The passage states that Du et al. constructed ground truth bullet point biographies of 524 well-known computer scientists and introduced a new benchmark for factual accuracy in biographies.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p2_c02"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that Du et al. introduced a benchmark evaluating factual accuracy of famous computer scientist biographies, and mentions constructing ground truth bullet point biographies of 524 well-known computer scientists.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p2_c02",
+      "du_p26_c01"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that Du et al. introduced a benchmark evaluating the factual accuracy of famous computer scientist biographies, and mentions constructing ground truth bullet point biographies of 524 well-known computer scientists.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p6_c03"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passage explicitly states that Du et al. constructed ground truth bullet point biographies of 524 well-known computer scientists and introduced a new benchmark for factual accuracy in biographies.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p2_c02"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that Du et al. introduced a benchmark evaluating the factual accuracy of famous computer scientist biographies and constructed ground truth bullet point biographies of 524 well-known computer scientists.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p2_c02",
+      "du_p26_c01"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that Du et al. introduced a benchmark evaluating the factual accuracy of famous computer scientist biographies and mentions constructing ground truth bullet point biographies of 524 well-known computer scientists.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p6_c03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D15",
+   "round_1": [
+    {
+     "reason": "The passage states that single agent arithmetic accuracy is 67.0% and multi-agent debate improves it to 81.8%.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p5_c04"
+     ]
+    },
+    {
+     "reason": "The claim is supported by the passage stating that multi-agent debate improves arithmetic accuracy from 67.0% to 81.8%.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p5_c04"
+     ]
+    },
+    {
+     "reason": "The claim is supported by the passage which states that multi-agent debate improves arithmetic accuracy from 67.0% to 81.8%.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p5_c04"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passage states that single agent arithmetic accuracy is 67.0% and multi-agent debate improves it to 81.8%.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p5_c04"
+     ]
+    },
+    {
+     "reason": "The claim is supported by the passage stating that multi-agent debate improves arithmetic accuracy from 67.0% to 81.8%.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p5_c04"
+     ]
+    },
+    {
+     "reason": "The claim is supported by the passage which states that single agent arithmetic accuracy is 67.0% and multi-agent debate improves it to 81.8%.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p5_c04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D16",
+   "round_1": [
+    {
+     "reason": "The passage states that reflection gives a modest boost in performance on MMLU, supporting the claim that self-reflection improves MMLU accuracy over a single agent.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p5_c04"
+     ]
+    },
+    {
+     "reason": "The passage states that single agent (reflection) improves MMLU accuracy compared to single agent, supporting the claim that self-reflection improves MMLU accuracy over a single agent.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p5_c04",
+      "du_p7_c01"
+     ]
+    },
+    {
+     "reason": "The passage states that single agent reflection gives a modest boost in performance, and multi-agent debate gives a substantial boost. The MMLU accuracy is improved by multi-agent debate, which combines reflection and multi-agent generation.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p5_c04",
+      "du_p7_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passage states that reflection gives a modest boost in performance on MMLU, supporting the claim that self-reflection improves MMLU accuracy over a single agent.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p5_c04"
+     ]
+    },
+    {
+     "reason": "The passage states that single agent (reflection) gives a modest boost in performance on MMLU, supporting the claim that self-reflection improves MMLU accuracy over a single agent.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p5_c04",
+      "du_p7_c01"
+     ]
+    },
+    {
+     "reason": "The passage states that single agent (reflection) gives a modest boost in performance on MMLU, supporting the claim that self-reflection improves MMLU accuracy over a single agent.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p5_c04",
+      "du_p7_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D17",
+   "round_1": [
+    {
+     "reason": "The passages state that Tool-MAD involves a Judge agent that assesses the factual consistency and relevance of each agent’s arguments, including the full debate history and stability score. There is no mention of hiding the Solver's response from the Checker agent.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p1_c02",
+      "toolmad_p4_c02"
+     ]
+    },
+    {
+     "reason": "The passages state that Tool-MAD involves a Judge agent that evaluates responses based on stability scores, including faithfulness and answer relevance, but there is no mention of hiding the Solver's response from the Checker agent.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p4_c02",
+      "toolmad_p5_c02"
+     ]
+    },
+    {
+     "reason": "The passages state that Tool-MAD involves a Judge agent that evaluates responses based on faithfulness and answer relevance, and that the Judge uses the full debate history, including agent responses and retrieved evidence. There is no mention of hiding the Solver's response from the Checker agent.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p4_c02",
+      "toolmad_p1_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages state that the Judge agent evaluates responses based on the full debate history, including agent responses and retrieved evidence, but there is no mention of hiding the Solver's response from the Checker agent.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p1_c02",
+      "toolmad_p4_c02"
+     ]
+    },
+    {
+     "reason": "The passages state that the Judge agent evaluates responses based on the full debate history, including agent responses and retrieved evidence, but there is no mention of hiding the Solver's response from the Checker agent.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p4_c02",
+      "toolmad_p5_c02"
+     ]
+    },
+    {
+     "reason": "The passages state that the Judge agent evaluates responses based on the full debate history, including agent responses and retrieved evidence, but there is no mention of hiding the Solver's response from the Checker agent.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p4_c02",
+      "toolmad_p1_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D18",
+   "round_1": [
+    {
+     "reason": "The passages do not mention anything about penalizing contradicted claims asymmetrically when scoring groundedness.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p1_c01",
+      "du_p3_c04",
+      "du_p7_c02",
+      "du_p8_c02"
+     ]
+    },
+    {
+     "reason": "The passages do not mention anything about penalizing contradicted claims asymmetrically when scoring groundedness.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p1_c01",
+      "du_p3_c04",
+      "du_p7_c02",
+      "du_p8_c02",
+      "du_p9_c03"
+     ]
+    },
+    {
+     "reason": "The passages do not mention anything about asymmetric penalty for contradicted claims when scoring groundedness.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p1_c01",
+      "du_p3_c04",
+      "du_p7_c02",
+      "du_p8_c02",
+      "du_p9_c03"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages do not mention anything about penalizing contradicted claims asymmetrically when scoring groundedness.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p1_c01",
+      "du_p3_c04",
+      "du_p7_c02",
+      "du_p8_c02"
+     ]
+    },
+    {
+     "reason": "The passages do not mention anything about penalizing contradicted claims asymmetrically when scoring groundedness.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p1_c01",
+      "du_p3_c04",
+      "du_p7_c02",
+      "du_p8_c02",
+      "du_p9_c03"
+     ]
+    },
+    {
+     "reason": "The passages do not mention anything about penalizing contradicted claims asymmetrically when scoring groundedness.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p1_c01",
+      "du_p3_c04",
+      "du_p7_c02",
+      "du_p8_c02",
+      "du_p9_c03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D19",
+   "round_1": [
+    {
+     "reason": "The passages state that ClaimVerAgents uses the Google Search API, not the Tavily Search API.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "claimver_p3_c01",
+      "claimver_p4_c01"
+     ]
+    },
+    {
+     "reason": "The passage states that the Web Search Agent performs external retrieval via the Google Search API, not the Tavily Search API.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "claimver_p3_c03"
+     ]
+    },
+    {
+     "reason": "The passages state that ClaimVerAgents uses the Google Search API, not the Tavily Search API.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "claimver_p3_c01",
+      "claimver_p3_c03"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages state that ClaimVerAgents uses the Google Search API, not the Tavily Search API.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "claimver_p3_c01",
+      "claimver_p4_c01"
+     ]
+    },
+    {
+     "reason": "The passages clearly state that ClaimVerAgents uses the Google Search API, not the Tavily Search API.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "claimver_p3_c03"
+     ]
+    },
+    {
+     "reason": "The passages state that ClaimVerAgents uses the Google Search API, not the Tavily Search API.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "claimver_p3_c01",
+      "claimver_p3_c03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D20",
+   "round_1": [
+    {
+     "reason": "The passage explicitly states that the dataset is divided into batches of 50 questions each.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "yang_p13_c03"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that Yang et al. divide the dataset into batches of 50 questions each.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "yang_p13_c03"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that the dataset is divided into batches of 50 questions and that dynamic weighting is applied based on batch-wise error rates.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "yang_p13_c03",
+      "yang_p14_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passage explicitly states that the dataset is divided into batches of 50 questions each.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "yang_p13_c03"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that the dataset is divided into batches of 50 questions each.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "yang_p13_c03"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that the dataset is divided into batches of 50 questions each.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "yang_p13_c03",
+      "yang_p14_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I01",
+   "round_1": [
+    {
+     "reason": "The passage states that grounding verification in evidence is crucial for factual accuracy and that multi-agent debate systems can improve factual grounding through structured reasoning and tool use, which implies that evidence matters more than agent agreement.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "toolmad_p2_c04"
+     ]
+    },
+    {
+     "reason": "The claim suggests that grounding verification in evidence is more important than agent agreement. The passage from Tool-MAD (page 3) emphasizes the need for iterative grounding and evidence diversification through multi-agent interaction, while GSAR (page 24) highlights the importance of evaluating grounding on actual downstream outputs, not just atomic claims. These passages support the claim that evidence grounding is critical.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "gsar_p24_c01"
+     ]
+    },
+    {
+     "reason": "The passage states that grounding verification in evidence is crucial for factual accuracy and that multi-agent systems must rely on evidence rather than just agreement between agents.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "march_p4_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages emphasize that grounding verification in evidence is critical for factual accuracy and that multi-agent systems rely on evidence rather than just agreement between agents, supporting the claim.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "toolmad_p2_c04"
+     ]
+    },
+    {
+     "reason": "The claim is supported by the passages, which emphasize the importance of grounding verification in evidence for factual accuracy and highlight that multi-agent systems must rely on evidence rather than just agreement between agents.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "gsar_p24_c01"
+     ]
+    },
+    {
+     "reason": "The passage emphasizes that grounding verification in evidence is crucial for factual accuracy and that multi-agent systems must rely on evidence rather than just agreement between agents.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "march_p4_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I02",
+   "round_1": [
+    {
+     "reason": "The passages state that MARCH improves the factuality of small models, such as Llama3.1-8B-Instruct, and achieves performance comparable to larger models. This supports the claim that small models can become competitive factuality judges when trained with claim-level rewards.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p6_c04",
+      "march_p9_c03",
+      "march_p9_c04"
+     ]
+    },
+    {
+     "reason": "The passages state that MARCH can turn a small-sized base LLM into a highly competitive factuality judge by training on noisy, document-grounded RAG data, which aligns with the claim about small models becoming competitive factuality judges with claim-level rewards.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p6_c04"
+     ]
+    },
+    {
+     "reason": "The passages state that MARCH can turn a small-sized base LLM into a highly competitive factuality judge by training on noisy, document-grounded RAG data, and that MARCH significantly amplifies the efficacy of in-context learning and multi-step reasoning, ensuring verifiable factual accuracy.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p6_c04",
+      "march_p9_c04"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages state that MARCH can turn a small-sized base LLM into a highly competitive factuality judge by training on noisy, document-grounded RAG data, which directly supports the claim that small models can become competitive factuality judges when trained with claim-level rewards.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p6_c04",
+      "march_p9_c03",
+      "march_p9_c04"
+     ]
+    },
+    {
+     "reason": "The passages state that MARCH can turn a small-sized base LLM into a highly competitive factuality judge by training on noisy, document-grounded RAG data, which directly supports the claim about small models becoming competitive factuality judges with claim-level rewards.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p6_c04"
+     ]
+    },
+    {
+     "reason": "The passages state that MARCH can turn a small-sized base LLM into a highly competitive factuality judge by training on noisy, document-grounded RAG data, and that MARCH significantly amplifies the efficacy of in-context learning and multi-step reasoning, ensuring verifiable factual accuracy.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p6_c04",
+      "march_p9_c04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I03",
+   "round_1": [
+    {
+     "reason": "The passages state that GSAR uses evidence-typed weighting, which respects the epistemic-strength difference between tool-observed and model-inferred claims, implying not all evidence is trusted equally.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p25_c01"
+     ]
+    },
+    {
+     "reason": "The passage states that GSAR uses evidence-typed weighting, which allows the scoring function to respect the epistemic-strength difference between tool-observed and model-inferred claims, implying that not all evidence is treated equally.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p25_c01"
+     ]
+    },
+    {
+     "reason": "GSAR's design includes evidence-typed weighting, which respects the epistemic-strength difference between tool-observed and model-inferred claims, implying not all evidence should be trusted equally.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p25_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages state that GSAR uses evidence-typed weighting, which respects the epistemic-strength difference between tool-observed and model-inferred claims, implying not all evidence is trusted equally.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p25_c01"
+     ]
+    },
+    {
+     "reason": "The passage states that GSAR uses evidence-typed weighting, which allows the scoring function to respect the epistemic-strength difference between tool-observed and model-inferred claims, implying that not all evidence is trusted equally.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p25_c01"
+     ]
+    },
+    {
+     "reason": "GSAR's design includes evidence-typed weighting, which respects the epistemic-strength difference between tool-observed and model-inferred claims, implying not all evidence should be trusted equally.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p25_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I04",
+   "round_1": [
+    {
+     "reason": "The passage states that configurations using a single type of tool performed worse than the hybrid configuration (RAG+SEARCH), indicating that mixing tool types contributes to Tool-MAD's gains.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p9_c02"
+     ]
+    },
+    {
+     "reason": "The passage states that configurations using a single type of tool performed worse than the hybrid configuration (RAG+SEARCH), indicating that mixing tool types contributes to Tool-MAD's gains.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p9_c02"
+     ]
+    },
+    {
+     "reason": "The passages state that Tool-MAD's ablation studies confirm the importance of tool diversity, which aligns with the claim that mixing tool types contributes to its gains.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p11_c04"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passage states that configurations using a single type of tool performed worse than the hybrid configuration (RAG+SEARCH), and ablation studies confirm the importance of tool diversity, both supporting the claim that mixing tool types contributes to Tool-MAD's gains.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p9_c02",
+      "toolmad_p11_c04"
+     ]
+    },
+    {
+     "reason": "The passage states that configurations using a single type of tool performed worse than the hybrid configuration (RAG+SEARCH), and ablation studies confirm the importance of tool diversity, both supporting the claim that mixing tool types contributes to Tool-MAD's gains.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p9_c02",
+      "toolmad_p11_c04"
+     ]
+    },
+    {
+     "reason": "The passages state that configurations using a single type of tool performed worse than the hybrid configuration (RAG+SEARCH), confirming that mixing tool types contributes to Tool-MAD's gains.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p9_c02",
+      "toolmad_p11_c04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I05",
+   "round_1": [
+    {
+     "reason": "The passages state that debates typically converge into single final answers, but these answers are not necessarily correct. Consensus among agents does not guarantee correctness.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p10_c01",
+      "du_p8_c01"
+     ]
+    },
+    {
+     "reason": "The passages state that debates can converge to incorrect answers even when agents reach consensus, contradicting the claim that consensus guarantees a correct answer.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p10_c01"
+     ]
+    },
+    {
+     "reason": "The passages state that debates can converge to incorrect answers despite high consensus, contradicting the claim that consensus guarantees correctness.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p10_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages clearly state that debates can converge to incorrect answers even when agents reach consensus, directly contradicting the claim that consensus guarantees a correct answer.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p10_c01",
+      "du_p8_c01"
+     ]
+    },
+    {
+     "reason": "The passages explicitly state that debates can converge to incorrect answers even when agents reach consensus, directly contradicting the claim that consensus guarantees a correct answer.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p10_c01"
+     ]
+    },
+    {
+     "reason": "The passages clearly state that debates can converge to incorrect answers even when agents reach consensus, directly contradicting the claim that consensus guarantees correctness.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p10_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I06",
+   "round_1": [
+    {
+     "reason": "The passage states that performance improves up to round 3 but slightly declines at round 4, contradicting the claim that more rounds always improve accuracy.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p10_c01"
+     ]
+    },
+    {
+     "reason": "The passage states that performance improves up to round 3 but slightly declines at round 4, indicating that adding more debate rounds does not always improve accuracy.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p10_c01"
+     ]
+    },
+    {
+     "reason": "The passage states that performance improves up to round 3 but slightly declines at round 4, indicating that adding more rounds does not always improve accuracy.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p10_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passage explicitly states that performance improves up to round 3 but slightly declines at round 4, directly contradicting the claim that adding more debate rounds always improves accuracy.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p10_c01"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that performance improves up to round 3 but slightly declines at round 4, directly contradicting the claim that adding more debate rounds always improves accuracy.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p10_c01"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that performance improves up to round 3 but slightly declines at round 4, directly contradicting the claim that adding more debate rounds always improves accuracy.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p10_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I07",
+   "round_1": [
+    {
+     "reason": "The passages state that ClaimVerAgents abstains using the NEI label when evidence is insufficient, directly supporting the claim about preferring abstention over guessing.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p4_c04",
+      "claimver_p5_c05"
+     ]
+    },
+    {
+     "reason": "The passages state that ClaimVerAgents abstains from using the NEI label and re-queries the web when confidence is low or evidence is insufficient, directly supporting the claim of preferring abstention over guessing.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p5_c05",
+      "claimver_p4_c03"
+     ]
+    },
+    {
+     "reason": "The passages state that ClaimVerAgents abstains from using the NEI label and re-queries the web when confidence is low or evidence is lacking, directly supporting the claim about preferring abstention over guessing.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p2_c04",
+      "claimver_p4_c04"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages state that ClaimVerAgents abstains using the NEI label and re-queries the web when confidence is low or evidence is insufficient, directly supporting the claim about preferring abstention over guessing.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p4_c04",
+      "claimver_p5_c05"
+     ]
+    },
+    {
+     "reason": "The passages state that ClaimVerAgents abstains from using the NEI label and re-queries the web when confidence is low or evidence is insufficient, directly supporting the claim of preferring abstention over guessing.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p5_c05",
+      "claimver_p4_c03"
+     ]
+    },
+    {
+     "reason": "The passages state that ClaimVerAgents abstains from using the NEI label and re-queries the web when confidence is low or evidence is lacking, directly supporting the claim about preferring abstention over guessing.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p2_c04",
+      "claimver_p4_c04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I08",
+   "round_1": [
+    {
+     "reason": "The claim is supported by the passage discussing how decomposing tasks into specialized agents improves interpretability and evidence alignment, as well as enhancing decision quality in real-world claims.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p1_c03",
+      "claimver_p2_c02"
+     ]
+    },
+    {
+     "reason": "The claim is supported by the passage discussing how decomposing tasks into specialized agents improves interpretability and evidence alignment.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p1_c03",
+      "claimver_p5_c05"
+     ]
+    },
+    {
+     "reason": "The claim is supported by the passage discussing how decomposing tasks into specialized agents improves interpretability and avoids hallucinations.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p5_c05",
+      "claimver_p1_c03"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The claim is supported by the passage discussing how decomposing tasks into specialized agents improves interpretability, evidence alignment, and avoids hallucinations.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p1_c03",
+      "claimver_p2_c02"
+     ]
+    },
+    {
+     "reason": "The claim is supported by the passage discussing how decomposing tasks into specialized agents improves interpretability, evidence alignment, and decision quality in real-world claims.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p1_c03",
+      "claimver_p5_c05"
+     ]
+    },
+    {
+     "reason": "The claim is supported by the passage discussing how decomposing tasks into specialized agents improves interpretability, evidence alignment, and decision quality in real-world claims.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p5_c05",
+      "claimver_p1_c03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I09",
+   "round_1": [
+    {
+     "reason": "Du et al. observed that models are difficult to persuade when they are confident in facts, suggesting that ease of persuasion may indicate factual confidence.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p7_c02"
+     ]
+    },
+    {
+     "reason": "Du et al. observed that models are difficult to persuade when they are confident in facts, suggesting that ease of persuasion may be a method to assess factual confidence.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p7_c02"
+     ]
+    },
+    {
+     "reason": "Du et al. observed that models are difficult to persuade when they are confident in facts, suggesting that ease of persuasion may indicate factual confidence.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p7_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "Du et al. observed that models are difficult to persuade when they are confident in facts, suggesting that ease of persuasion may indicate factual confidence.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p7_c02"
+     ]
+    },
+    {
+     "reason": "Du et al. observed that models are difficult to persuade when they are confident in facts, suggesting that ease of persuasion may be a method to assess factual confidence.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p7_c02"
+     ]
+    },
+    {
+     "reason": "Du et al. observed that models are difficult to persuade when they are confident in facts, suggesting that ease of persuasion may be a method to assess factual confidence.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p7_c02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I10",
+   "round_1": [
+    {
+     "reason": "The passages mention retrieval modules and retrieval systems as common components in various tool-augmented agents and systems, supporting the claim that retrieval is a common ingredient.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "du_p2_c02",
+      "claimver_p4_c03",
+      "toolmad_p11_c01",
+      "gsar_p6_c03"
+     ]
+    },
+    {
+     "reason": "The passages mention that retrieval modules are used in tool-augmented systems and that retrieval systems perform a single retrieval step, indicating retrieval is a common ingredient.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "toolmad_p11_c01"
+     ]
+    },
+    {
+     "reason": "The passages mention retrieval modules and retrieval systems as part of tool-augmented agents and claim verification systems, indicating retrieval is a common ingredient.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "toolmad_p11_c01",
+      "gsar_p6_c03"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages consistently mention retrieval modules and systems as common components in various tool-augmented agents and claim verification systems, supporting the claim that retrieval is a common ingredient.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "du_p2_c02",
+      "claimver_p4_c03",
+      "toolmad_p11_c01",
+      "gsar_p6_c03"
+     ]
+    },
+    {
+     "reason": "The passages explicitly mention retrieval modules and retrieval systems as common components in tool-augmented agents and claim verification systems, supporting the claim that retrieval is a common ingredient.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "toolmad_p11_c01"
+     ]
+    },
+    {
+     "reason": "The passages mention retrieval modules and retrieval systems as part of tool-augmented agents and claim verification systems, indicating retrieval is a common ingredient.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "toolmad_p11_c01",
+      "gsar_p6_c03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "round_1": [
+    {
+     "reason": "The claim is supported by the passage discussing evaluation details and results on RAGTruth and FaithBench benchmarks.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p6_c04",
+      "march_p6_c05"
+     ]
+    },
+    {
+     "reason": "The claim 'We now turn to evaluation' is supported by the passage from MARCH, page 6, which discusses evaluation details and results.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p6_c04"
+     ]
+    },
+    {
+     "reason": "The claim is supported as the passage explicitly states the transition to evaluation.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p6_c04"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The claim is supported by the passage discussing the transition to evaluation and results on RAGTruth and FaithBench benchmarks.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p6_c04",
+      "march_p6_c05"
+     ]
+    },
+    {
+     "reason": "The claim 'We now turn to evaluation' is supported by the passage from MARCH, page 6, which discusses evaluation details and results on RAGTruth and FaithBench benchmarks.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p6_c04"
+     ]
+    },
+    {
+     "reason": "The claim is supported as the passage explicitly states the transition to evaluation.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "march_p6_c04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "round_1": [
+    {
+     "reason": "The claim is refuted because the passages do not mention a comparison of retrieval strategies in the next section. Instead, they discuss the design and functionality of Tool-MAD and its components.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "toolmad_p3_c02"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages do not mention a section comparing retrieval strategies. Instead, they discuss multi-agent debate frameworks and their mechanisms.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p1_c05",
+      "toolmad_p3_c01",
+      "toolmad_p3_c02",
+      "du_p7_c01"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passage explicitly states that the next section discusses the Tool-MAD framework, not retrieval strategies.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c02",
+      "toolmad_p1_c05"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The claim is refuted because the passages do not mention a section comparing retrieval strategies. Instead, they discuss the design and functionality of Tool-MAD and its components.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "toolmad_p3_c02"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages do not mention a section comparing retrieval strategies. Instead, they discuss the design and functionality of Tool-MAD and its components.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p1_c05",
+      "toolmad_p3_c01",
+      "toolmad_p3_c02",
+      "du_p7_c01"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages explicitly state that the next section discusses the Tool-MAD framework and its components, not retrieval strategies.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c02",
+      "toolmad_p1_c05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "round_1": [
+    {
+     "reason": "The passages mention Table II and Table III, which summarize the frameworks discussed, but do not refer to Table 2.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p6_c05",
+      "toolmad_p7_c04"
+     ]
+    },
+    {
+     "reason": "The passages mention Table II and Table III, but not Table 2. The claim refers to a table that is not mentioned in the provided passages.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p6_c05",
+      "toolmad_p7_c04"
+     ]
+    },
+    {
+     "reason": "The passages mention Table II and Table III, but not Table 2. The claim refers to a table that is not mentioned in the provided passages.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p7_c04",
+      "toolmad_p6_c05"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages mention Table II and Table III, which summarize the frameworks discussed, but do not refer to Table 2. The claim refers to a table that is not mentioned in the provided passages.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p6_c05",
+      "toolmad_p7_c04"
+     ]
+    },
+    {
+     "reason": "The passages mention Table II and Table III, which summarize the frameworks discussed, but do not refer to Table 2. The claim refers to a table that is not mentioned in the provided passages.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p6_c05",
+      "toolmad_p7_c04"
+     ]
+    },
+    {
+     "reason": "The passages mention Table II and Table III, which summarize the frameworks discussed, but do not refer to Table 2. The claim refers to a table that is not mentioned in the provided passages.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p7_c04",
+      "toolmad_p6_c05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "round_1": [
+    {
+     "reason": "The passages discuss multi-agent debate frameworks and their applications in improving reasoning and fact verification, which aligns with reviewing multi-agent debate methods.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "toolmad_p3_c02",
+      "toolmad_p2_c02"
+     ]
+    },
+    {
+     "reason": "The passages discuss multi-agent debate frameworks and their applications in enhancing LLM reasoning, which supports the claim about reviewing multi-agent debate methods.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "toolmad_p3_c02",
+      "toolmad_p2_c02",
+      "du_p1_c03"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages discuss the development and implementation of multi-agent debate frameworks, not a review of existing methods.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p2_c02",
+      "toolmad_p3_c02",
+      "du_p1_c03",
+      "yang_p7_c03"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passages discuss the development and implementation of multi-agent debate frameworks, not a review of existing methods, which refutes the claim.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "toolmad_p3_c02",
+      "toolmad_p2_c02"
+     ]
+    },
+    {
+     "reason": "The passages discuss the development and implementation of multi-agent debate frameworks, not a review of existing methods, which refutes the claim.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p3_c01",
+      "toolmad_p3_c02",
+      "toolmad_p2_c02",
+      "du_p1_c03"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages focus on the development and implementation of multi-agent debate frameworks rather than a review of existing methods.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p2_c02",
+      "toolmad_p3_c02",
+      "du_p1_c03",
+      "yang_p7_c03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "round_1": [
+    {
+     "reason": "The claim is supported as the passages explicitly mention the experimental setup in the context of evaluating the proposed framework.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "yang_p11_c02",
+      "yang_p12_c01",
+      "yang_p16_c01"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that the section describes the experimental setup.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "yang_p11_c02",
+      "yang_p12_c01"
+     ]
+    },
+    {
+     "reason": "The claim is supported as the passage explicitly mentions describing the experimental setup.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "yang_p11_c02",
+      "yang_p12_c01",
+      "yang_p13_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The claim is supported as the passages explicitly mention the experimental setup in the context of evaluating the proposed framework.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "yang_p11_c02",
+      "yang_p12_c01",
+      "yang_p16_c01"
+     ]
+    },
+    {
+     "reason": "The passage explicitly states that the section describes the experimental setup.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "yang_p11_c02",
+      "yang_p12_c01"
+     ]
+    },
+    {
+     "reason": "The claim is supported as the passages explicitly mention describing the experimental setup.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "yang_p11_c02",
+      "yang_p12_c01",
+      "yang_p13_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "round_1": [
+    {
+     "reason": "The passage explicitly mentions limitations of the multiagent debate approach, including computational expense and issues with incorrect answers.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p9_c04",
+      "du_p10_c01"
+     ]
+    },
+    {
+     "reason": "The passage explicitly mentions limitations of the multi-agent debate approach, including computational expense and issues with processing long debates.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p9_c04",
+      "du_p10_c01"
+     ]
+    },
+    {
+     "reason": "The claim is supported as the passage explicitly discusses limitations of the multiagent debate approach.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p9_c04"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The passage explicitly mentions limitations of the multiagent debate approach, including computational expense and issues with incorrect answers.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p9_c04",
+      "du_p10_c01"
+     ]
+    },
+    {
+     "reason": "The passage explicitly mentions limitations of the multi-agent debate approach, including computational expense and issues with incorrect answers.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p9_c04",
+      "du_p10_c01"
+     ]
+    },
+    {
+     "reason": "The claim is supported as the passage explicitly discusses limitations of the multiagent debate approach, including computational expense and issues with processing long debates and incorrect answers.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "du_p9_c04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "round_1": [
+    {
+     "reason": "The claim states that the remainder of the report is organised as follows, which is explicitly mentioned in the passage from ClaimVerAgents, page 1.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p1_c04"
+     ]
+    },
+    {
+     "reason": "The claim states that the remainder of the report is organised as follows, which is directly supported by the passage from [claimver_p1_c04] where it mentions 'The remainder of this paper is structured as follows'.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p1_c04"
+     ]
+    },
+    {
+     "reason": "The claim states that 'the remainder of this report is organised as follows', which is supported by the passage from [yang_p2_c02] which mentions 'The remainder of this paper is organised as follows'.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "yang_p2_c02"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The claim is supported by multiple passages, including [claimver_p1_c04] and [yang_p2_c02], both of which mention that the remainder of the paper/report is organised as follows.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p1_c04",
+      "yang_p2_c02"
+     ]
+    },
+    {
+     "reason": "The claim is supported by the passage from [claimver_p1_c04] which explicitly states 'The remainder of this paper is structured as follows'. Additionally, the passage from [yang_p2_c02] also supports the claim by stating 'The remainder of this paper is organised as follows'.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p1_c04",
+      "yang_p2_c02"
+     ]
+    },
+    {
+     "reason": "The claim is supported by the passage from [claimver_p1_c04] which explicitly states 'The remainder of this paper is structured as follows', aligning with the claim's statement.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "claimver_p1_c04"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "round_1": [
+    {
+     "reason": "The claim is refuted as it is not directly supported or contradicted by the provided passages.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p23_c01",
+      "toolmad_p1_c04",
+      "gsar_p14_c03",
+      "toolmad_p2_c03",
+      "yang_p1_c04"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages indicate that existing debate frameworks rely on fixed evidence and lack iterative retrieval mechanisms, which the claim seems to suggest is not the case.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p1_c04"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages do not support the idea of summarizing the discussion so far; instead, they discuss specific technical details and limitations of different frameworks.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p14_c03",
+      "toolmad_p2_c03",
+      "yang_p1_c04",
+      "gsar_p23_c01",
+      "toolmad_p1_c04"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The claim is refuted because the passages discuss specific technical details and limitations of frameworks rather than summarizing the discussion so far.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p1_c04",
+      "toolmad_p2_c03",
+      "yang_p1_c04"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages do not support the idea of summarizing the discussion so far; instead, they discuss specific technical details and limitations of different frameworks.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p1_c04",
+      "gsar_p14_c03",
+      "gsar_p23_c01"
+     ]
+    },
+    {
+     "reason": "The claim is refuted because the passages indicate that existing debate frameworks rely on fixed evidence and lack iterative retrieval mechanisms, which contradicts the idea of summarizing the discussion so far.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "toolmad_p1_c04",
+      "toolmad_p2_c03"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "round_1": [
+    {
+     "reason": "The claim is not directly supported or refuted by the passages. The passage mentions a conclusion section but does not explicitly state the claim.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p24_c03"
+     ]
+    },
+    {
+     "reason": "The claim is not directly supported or refuted by the passages provided.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p32_c01",
+      "du_p6_c03",
+      "gsar_p8_c01",
+      "gsar_p24_c03",
+      "toolmad_p3_c04"
+     ]
+    },
+    {
+     "reason": "The claim is not directly addressed in any of the passages provided.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p6_c03",
+      "gsar_p8_c01",
+      "gsar_p24_c03",
+      "toolmad_p3_c04",
+      "gsar_p32_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The claim is not directly supported or refuted by the passages provided.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p24_c03"
+     ]
+    },
+    {
+     "reason": "The claim is not directly supported or refuted by the passages provided.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "gsar_p32_c01",
+      "du_p6_c03",
+      "gsar_p8_c01",
+      "gsar_p24_c03",
+      "toolmad_p3_c04"
+     ]
+    },
+    {
+     "reason": "The claim is not directly supported or refuted by the passages provided. The passages mention a conclusion section but do not explicitly state the claim.",
+     "verdict": "refuted",
+     "chunk_ids": [
+      "du_p6_c03",
+      "gsar_p8_c01",
+      "gsar_p24_c03",
+      "toolmad_p3_c04",
+      "gsar_p32_c01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "round_1": [
+    {
+     "reason": "The claim is supported as the passage explicitly mentions the main design choices of GSAR.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p10_c03",
+      "gsar_p22_c01"
+     ]
+    },
+    {
+     "reason": "The passages mention the main design choices of GSAR, including typed weights, complementary class, contradiction penalty, and three-tier decision.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p22_c01",
+      "gsar_p10_c03"
+     ]
+    },
+    {
+     "reason": "The claim is about design choices, and the passage states that the conceptual evaluation protocol is designed to isolate the contributions of the four GSAR design choices.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p22_c01"
+     ]
+    }
+   ],
+   "round_2": [
+    {
+     "reason": "The claim is supported as the passages explicitly mention the main design choices of GSAR, including typed weights, complementary class, contradiction penalty, and three-tier decision.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p10_c03",
+      "gsar_p22_c01"
+     ]
+    },
+    {
+     "reason": "The passages explicitly mention the main design choices of GSAR, including typed weights, complementary class, contradiction penalty, and three-tier decision.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p22_c01",
+      "gsar_p10_c03"
+     ]
+    },
+    {
+     "reason": "The claim is supported as the passage explicitly mentions the main design choices of GSAR, including typed weights, complementary class, contradiction penalty, and three-tier decision.",
+     "verdict": "supported",
+     "chunk_ids": [
+      "gsar_p22_c01"
+     ]
+    }
+   ]
+  }
+ ]
+}

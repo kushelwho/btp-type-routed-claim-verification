@@ -37,7 +37,168 @@
     "hits": 25,
     "total": 60
    },
-   "Honest uncertainty: C17 `UNRESOLVED`?": "no (REFUTED)"
+   "Honest uncertainty: C17 `UNRESOLVED`?": "no (REFUTED)",
+   "LLM calls per claim": "1.17"
+  },
+  "debate_style": {
+   "Cross-paper error recall (/9)": {
+    "hits": 8,
+    "total": 9
+   },
+   "Direct error recall (/7)": {
+    "hits": 6,
+    "total": 7
+   },
+   "Interpretation error recall (/2)": {
+    "hits": 2,
+    "total": 2
+   },
+   "Overall error recall (/18)": {
+    "hits": 16,
+    "total": 18
+   },
+   "False-alarm rate (/41) ↓": {
+    "hits": 13,
+    "total": 41
+   },
+   "Signposting false alarms (/10) ↓": {
+    "hits": 5,
+    "total": 10
+   },
+   "Flag precision": {
+    "hits": 16,
+    "total": 30
+   },
+   "Misattribution diagnosis (/3)": {
+    "hits": 0,
+    "total": 3
+   },
+   "Exact verdict accuracy (/60)": {
+    "hits": 24,
+    "total": 60
+   },
+   "Honest uncertainty: C17 `UNRESOLVED`?": "no (REFUTED)",
+   "LLM calls per claim": "6.00"
+  },
+  "toolmad_style": {
+   "Cross-paper error recall (/9)": {
+    "hits": 9,
+    "total": 9
+   },
+   "Direct error recall (/7)": {
+    "hits": 7,
+    "total": 7
+   },
+   "Interpretation error recall (/2)": {
+    "hits": 2,
+    "total": 2
+   },
+   "Overall error recall (/18)": {
+    "hits": 18,
+    "total": 18
+   },
+   "False-alarm rate (/41) ↓": {
+    "hits": 12,
+    "total": 41
+   },
+   "Signposting false alarms (/10) ↓": {
+    "hits": 2,
+    "total": 10
+   },
+   "Flag precision": {
+    "hits": 18,
+    "total": 31
+   },
+   "Misattribution diagnosis (/3)": {
+    "hits": 0,
+    "total": 3
+   },
+   "Exact verdict accuracy (/60)": {
+    "hits": 24,
+    "total": 60
+   },
+   "Honest uncertainty: C17 `UNRESOLVED`?": "no (REFUTED)",
+   "LLM calls per claim": "4.77"
+  },
+  "claimver_style": {
+   "Cross-paper error recall (/9)": {
+    "hits": 8,
+    "total": 9
+   },
+   "Direct error recall (/7)": {
+    "hits": 5,
+    "total": 7
+   },
+   "Interpretation error recall (/2)": {
+    "hits": 2,
+    "total": 2
+   },
+   "Overall error recall (/18)": {
+    "hits": 15,
+    "total": 18
+   },
+   "False-alarm rate (/41) ↓": {
+    "hits": 13,
+    "total": 41
+   },
+   "Signposting false alarms (/10) ↓": {
+    "hits": 2,
+    "total": 10
+   },
+   "Flag precision": {
+    "hits": 15,
+    "total": 29
+   },
+   "Misattribution diagnosis (/3)": {
+    "hits": 0,
+    "total": 3
+   },
+   "Exact verdict accuracy (/60)": {
+    "hits": 20,
+    "total": 60
+   },
+   "Honest uncertainty: C17 `UNRESOLVED`?": "no (REFUTED)",
+   "LLM calls per claim": "9.60"
+  },
+  "gsar_style": {
+   "Cross-paper error recall (/9)": {
+    "hits": 2,
+    "total": 9
+   },
+   "Direct error recall (/7)": {
+    "hits": 5,
+    "total": 7
+   },
+   "Interpretation error recall (/2)": {
+    "hits": 2,
+    "total": 2
+   },
+   "Overall error recall (/18)": {
+    "hits": 9,
+    "total": 18
+   },
+   "False-alarm rate (/41) ↓": {
+    "hits": 4,
+    "total": 41
+   },
+   "Signposting false alarms (/10) ↓": {
+    "hits": 0,
+    "total": 10
+   },
+   "Flag precision": {
+    "hits": 9,
+    "total": 14
+   },
+   "Misattribution diagnosis (/3)": {
+    "hits": 0,
+    "total": 3
+   },
+   "Exact verdict accuracy (/60)": {
+    "hits": 25,
+    "total": 60
+   },
+   "Honest uncertainty: C17 `UNRESOLVED`?": "no (REFUTED)",
+   "LLM calls per claim": "1.00"
   },
   "full_system": {
    "Cross-paper error recall (/9)": {
@@ -76,7 +237,8 @@
     "hits": 51,
     "total": 60
    },
-   "Honest uncertainty: C17 `UNRESOLVED`?": "no (REFUTED)"
+   "Honest uncertainty: C17 `UNRESOLVED`?": "no (REFUTED)",
+   "LLM calls per claim": "4.17"
   }
  },
  "by_error_type": {
@@ -95,6 +257,126 @@
    },
    "Changed number / detail": {
     "hits": 3,
+    "total": 3
+   },
+   "Reversed trend": {
+    "hits": 0,
+    "total": 1
+   },
+   "Swapped citation": {
+    "hits": 3,
+    "total": 3
+   },
+   "Contradicted interpretation": {
+    "hits": 2,
+    "total": 2
+   }
+  },
+  "debate_style": {
+   "Miscount": {
+    "hits": 2,
+    "total": 3
+   },
+   "False universal": {
+    "hits": 4,
+    "total": 4
+   },
+   "Quantifier inflation": {
+    "hits": 2,
+    "total": 2
+   },
+   "Changed number / detail": {
+    "hits": 3,
+    "total": 3
+   },
+   "Reversed trend": {
+    "hits": 0,
+    "total": 1
+   },
+   "Swapped citation": {
+    "hits": 3,
+    "total": 3
+   },
+   "Contradicted interpretation": {
+    "hits": 2,
+    "total": 2
+   }
+  },
+  "toolmad_style": {
+   "Miscount": {
+    "hits": 3,
+    "total": 3
+   },
+   "False universal": {
+    "hits": 4,
+    "total": 4
+   },
+   "Quantifier inflation": {
+    "hits": 2,
+    "total": 2
+   },
+   "Changed number / detail": {
+    "hits": 3,
+    "total": 3
+   },
+   "Reversed trend": {
+    "hits": 1,
+    "total": 1
+   },
+   "Swapped citation": {
+    "hits": 3,
+    "total": 3
+   },
+   "Contradicted interpretation": {
+    "hits": 2,
+    "total": 2
+   }
+  },
+  "claimver_style": {
+   "Miscount": {
+    "hits": 2,
+    "total": 3
+   },
+   "False universal": {
+    "hits": 4,
+    "total": 4
+   },
+   "Quantifier inflation": {
+    "hits": 2,
+    "total": 2
+   },
+   "Changed number / detail": {
+    "hits": 2,
+    "total": 3
+   },
+   "Reversed trend": {
+    "hits": 0,
+    "total": 1
+   },
+   "Swapped citation": {
+    "hits": 3,
+    "total": 3
+   },
+   "Contradicted interpretation": {
+    "hits": 2,
+    "total": 2
+   }
+  },
+  "gsar_style": {
+   "Miscount": {
+    "hits": 0,
+    "total": 3
+   },
+   "False universal": {
+    "hits": 2,
+    "total": 4
+   },
+   "Quantifier inflation": {
+    "hits": 0,
+    "total": 2
+   },
+   "Changed number / detail": {
+    "hits": 2,
     "total": 3
    },
    "Reversed trend": {
@@ -141,6 +423,188 @@
    }
   }
  },
+ "exact_by_claim_type": {
+  "standard_checker": {
+   "cross-paper": {
+    "hits": 9,
+    "total": 20
+   },
+   "direct": {
+    "hits": 14,
+    "total": 20
+   },
+   "interpretation": {
+    "hits": 2,
+    "total": 10
+   },
+   "signposting": {
+    "hits": 0,
+    "total": 10
+   }
+  },
+  "debate_style": {
+   "cross-paper": {
+    "hits": 8,
+    "total": 20
+   },
+   "direct": {
+    "hits": 14,
+    "total": 20
+   },
+   "interpretation": {
+    "hits": 2,
+    "total": 10
+   },
+   "signposting": {
+    "hits": 0,
+    "total": 10
+   }
+  },
+  "toolmad_style": {
+   "cross-paper": {
+    "hits": 7,
+    "total": 20
+   },
+   "direct": {
+    "hits": 15,
+    "total": 20
+   },
+   "interpretation": {
+    "hits": 2,
+    "total": 10
+   },
+   "signposting": {
+    "hits": 0,
+    "total": 10
+   }
+  },
+  "claimver_style": {
+   "cross-paper": {
+    "hits": 5,
+    "total": 20
+   },
+   "direct": {
+    "hits": 13,
+    "total": 20
+   },
+   "interpretation": {
+    "hits": 2,
+    "total": 10
+   },
+   "signposting": {
+    "hits": 0,
+    "total": 10
+   }
+  },
+  "gsar_style": {
+   "cross-paper": {
+    "hits": 10,
+    "total": 20
+   },
+   "direct": {
+    "hits": 13,
+    "total": 20
+   },
+   "interpretation": {
+    "hits": 2,
+    "total": 10
+   },
+   "signposting": {
+    "hits": 0,
+    "total": 10
+   }
+  },
+  "full_system": {
+   "cross-paper": {
+    "hits": 16,
+    "total": 20
+   },
+   "direct": {
+    "hits": 15,
+    "total": 20
+   },
+   "interpretation": {
+    "hits": 10,
+    "total": 10
+   },
+   "signposting": {
+    "hits": 10,
+    "total": 10
+   }
+  }
+ },
+ "mcnemar": [
+  [
+   "Standard checker",
+   "exact verdict (/60)",
+   28,
+   2,
+   "8.7e-07"
+  ],
+  [
+   "Standard checker",
+   "flag / no flag (/59)",
+   7,
+   2,
+   "0.180"
+  ],
+  [
+   "Debate-style (Du et al.)",
+   "exact verdict (/60)",
+   29,
+   2,
+   "4.6e-07"
+  ],
+  [
+   "Debate-style (Du et al.)",
+   "flag / no flag (/59)",
+   11,
+   2,
+   "0.022"
+  ],
+  [
+   "Tool-MAD-style",
+   "exact verdict (/60)",
+   30,
+   3,
+   "1.4e-06"
+  ],
+  [
+   "Tool-MAD-style",
+   "flag / no flag (/59)",
+   9,
+   3,
+   "0.146"
+  ],
+  [
+   "ClaimVerAgents-style",
+   "exact verdict (/60)",
+   33,
+   2,
+   "3.7e-08"
+  ],
+  [
+   "ClaimVerAgents-style",
+   "flag / no flag (/59)",
+   12,
+   2,
+   "0.013"
+  ],
+  [
+   "GSAR-style",
+   "exact verdict (/60)",
+   27,
+   1,
+   "2.2e-07"
+  ],
+  [
+   "GSAR-style",
+   "flag / no flag (/59)",
+   7,
+   0,
+   "0.016"
+  ]
+ ],
  "diagnostics": {
   "Router accuracy (/60)": {
    "hits": 59,
@@ -177,6 +641,30 @@
    "Tokens (total)": "138,763",
    "Time (total)": "215 s of LLM time",
    "LLM calls per claim": "1.17"
+  },
+  "debate_style": {
+   "LLM calls (total)": "360",
+   "Tokens (total)": "735,534",
+   "Time (total)": "1021 s of LLM time",
+   "LLM calls per claim": "6.00"
+  },
+  "toolmad_style": {
+   "LLM calls (total)": "286",
+   "Tokens (total)": "214,793",
+   "Time (total)": "470 s of LLM time",
+   "LLM calls per claim": "4.77"
+  },
+  "claimver_style": {
+   "LLM calls (total)": "576",
+   "Tokens (total)": "450,974",
+   "Time (total)": "891 s of LLM time",
+   "LLM calls per claim": "9.60"
+  },
+  "gsar_style": {
+   "LLM calls (total)": "60",
+   "Tokens (total)": "123,696",
+   "Time (total)": "209 s of LLM time",
+   "LLM calls per claim": "1.00"
   },
   "full_system": {
    "LLM calls (total)": "250",

@@ -1,0 +1,855 @@
+[
+ {
+  "id": "C01",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "march_p6_c01",
+   "du_p1_c03",
+   "march_p20_c01",
+   "du_p13_c02",
+   "toolmad_p5_c03"
+  ]
+ },
+ {
+  "id": "C02",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p1_c03",
+   "march_p6_c01",
+   "toolmad_p5_c03",
+   "march_p5_c04",
+   "march_p3_c02"
+  ]
+ },
+ {
+  "id": "C03",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p13_c01",
+   "toolmad_p2_c02",
+   "du_p5_c02",
+   "du_p5_c03",
+   "du_p10_c01"
+  ]
+ },
+ {
+  "id": "C04",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p2_c02",
+   "du_p13_c01",
+   "du_p5_c02",
+   "du_p10_c01",
+   "du_p8_c01"
+  ]
+ },
+ {
+  "id": "C05",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p13_c03",
+   "du_p25_c04",
+   "du_p5_c03",
+   "du_p13_c01"
+  ]
+ },
+ {
+  "id": "C06",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p1_c01",
+   "toolmad_p9_c01"
+  ]
+ },
+ {
+  "id": "C07",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p1_c02",
+   "toolmad_p9_c01",
+   "gsar_p1_c01"
+  ]
+ },
+ {
+  "id": "C08",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p3_c02",
+   "claimver_p3_c01"
+  ]
+ },
+ {
+  "id": "C09",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p3_c02",
+   "toolmad_p3_c03",
+   "claimver_p4_c01",
+   "claimver_p2_c03",
+   "toolmad_p4_c01"
+  ]
+ },
+ {
+  "id": "C10",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p11_c03",
+   "toolmad_p3_c02",
+   "gsar_p11_c02",
+   "gsar_p10_c02",
+   "gsar_p12_c02"
+  ]
+ },
+ {
+  "id": "C11",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "march_p1_c01",
+   "du_p21_c02",
+   "du_p2_c01",
+   "march_p2_c04"
+  ]
+ },
+ {
+  "id": "C12",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "march_p1_c01",
+   "toolmad_p4_c02",
+   "march_p2_c04",
+   "toolmad_p1_c05",
+   "toolmad_p2_c01"
+  ]
+ },
+ {
+  "id": "C13",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p1_c02",
+   "toolmad_p6_c01"
+  ]
+ },
+ {
+  "id": "C14",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p8_c01",
+   "du_p26_c02",
+   "claimver_p4_c02",
+   "gsar_p8_c02",
+   "toolmad_p6_c01"
+  ]
+ },
+ {
+  "id": "C15",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p5_c03",
+   "toolmad_p6_c04",
+   "toolmad_p6_c03"
+  ]
+ },
+ {
+  "id": "C16",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p5_c03",
+   "toolmad_p6_c04",
+   "toolmad_p6_c03"
+  ]
+ },
+ {
+  "id": "C17",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "yang_p15_c02",
+   "gsar_p3_c03",
+   "march_p21_c01"
+  ]
+ },
+ {
+  "id": "C18",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "yang_p15_c02",
+   "yang_p5_c01"
+  ]
+ },
+ {
+  "id": "C19",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p13_c01",
+   "toolmad_p2_c02",
+   "du_p5_c02",
+   "du_p10_c01",
+   "du_p8_c01"
+  ]
+ },
+ {
+  "id": "C20",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p12_c02",
+   "gsar_p9_c01",
+   "gsar_p12_c01",
+   "toolmad_p9_c01"
+  ]
+ },
+ {
+  "id": "D01",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "march_p1_c02",
+   "march_p2_c04",
+   "march_p1_c01",
+   "march_p2_c05"
+  ]
+ },
+ {
+  "id": "D02",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "march_p4_c04",
+   "march_p4_c02"
+  ]
+ },
+ {
+  "id": "D03",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "march_p7_c02",
+   "march_p7_c01"
+  ]
+ },
+ {
+  "id": "D04",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "march_p10_c04",
+   "march_p10_c03",
+   "march_p11_c01"
+  ]
+ },
+ {
+  "id": "D05",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p15_c02",
+   "gsar_p21_c02",
+   "gsar_p21_c01",
+   "gsar_p26_c02"
+  ]
+ },
+ {
+  "id": "D06",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p5_c02",
+   "gsar_p14_c04",
+   "gsar_p6_c03",
+   "gsar_p18_c04"
+  ]
+ },
+ {
+  "id": "D07",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p15_c02",
+   "gsar_p12_c03",
+   "gsar_p5_c02"
+  ]
+ },
+ {
+  "id": "D08",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p3_c02"
+  ]
+ },
+ {
+  "id": "D09",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p3_c03",
+   "toolmad_p3_c02",
+   "toolmad_p1_c03",
+   "toolmad_p4_c01"
+  ]
+ },
+ {
+  "id": "D10",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p5_c01",
+   "toolmad_p5_c02",
+   "toolmad_p4_c04"
+  ]
+ },
+ {
+  "id": "D11",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "claimver_p3_c01"
+  ]
+ },
+ {
+  "id": "D12",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "claimver_p3_c02",
+   "claimver_p5_c05",
+   "claimver_p4_c04",
+   "claimver_p2_c04"
+  ]
+ },
+ {
+  "id": "D13",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "claimver_p4_c04",
+   "claimver_p4_c03",
+   "claimver_p1_c01"
+  ]
+ },
+ {
+  "id": "D14",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p6_c03",
+   "du_p2_c02",
+   "du_p26_c01"
+  ]
+ },
+ {
+  "id": "D15",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p5_c04"
+  ]
+ },
+ {
+  "id": "D16",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p7_c01",
+   "du_p5_c04"
+  ]
+ },
+ {
+  "id": "D17",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p5_c02",
+   "toolmad_p1_c02",
+   "toolmad_p4_c02"
+  ]
+ },
+ {
+  "id": "D18",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p9_c03",
+   "du_p1_c01",
+   "du_p3_c04",
+   "du_p7_c02",
+   "du_p8_c02"
+  ]
+ },
+ {
+  "id": "D19",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "claimver_p3_c03",
+   "claimver_p4_c01",
+   "claimver_p3_c01"
+  ]
+ },
+ {
+  "id": "D20",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "yang_p13_c03",
+   "yang_p14_c02"
+  ]
+ },
+ {
+  "id": "I01",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p24_c01",
+   "march_p4_c02",
+   "toolmad_p3_c01",
+   "toolmad_p2_c04"
+  ]
+ },
+ {
+  "id": "I02",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "march_p6_c04",
+   "march_p9_c03",
+   "march_p9_c04"
+  ]
+ },
+ {
+  "id": "I03",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p25_c01"
+  ]
+ },
+ {
+  "id": "I04",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p9_c02",
+   "toolmad_p11_c04"
+  ]
+ },
+ {
+  "id": "I05",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p10_c01",
+   "du_p8_c01"
+  ]
+ },
+ {
+  "id": "I06",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p10_c01"
+  ]
+ },
+ {
+  "id": "I07",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "claimver_p4_c03",
+   "claimver_p5_c05",
+   "claimver_p2_c04",
+   "claimver_p4_c04"
+  ]
+ },
+ {
+  "id": "I08",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "claimver_p5_c05",
+   "claimver_p1_c03",
+   "claimver_p2_c02"
+  ]
+ },
+ {
+  "id": "I09",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p7_c02"
+  ]
+ },
+ {
+  "id": "I10",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p3_c01",
+   "du_p2_c02",
+   "claimver_p4_c03",
+   "toolmad_p11_c01",
+   "gsar_p6_c03"
+  ]
+ },
+ {
+  "id": "S01",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "march_p6_c04",
+   "march_p6_c05"
+  ]
+ },
+ {
+  "id": "S02",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p7_c01",
+   "toolmad_p1_c05",
+   "toolmad_p3_c01",
+   "toolmad_p3_c02"
+  ]
+ },
+ {
+  "id": "S03",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p6_c05",
+   "toolmad_p7_c04"
+  ]
+ },
+ {
+  "id": "S04",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p1_c03",
+   "toolmad_p3_c01",
+   "toolmad_p3_c02",
+   "yang_p7_c03",
+   "toolmad_p2_c02"
+  ]
+ },
+ {
+  "id": "S05",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "yang_p13_c01",
+   "yang_p11_c02",
+   "yang_p16_c01",
+   "yang_p12_c01"
+  ]
+ },
+ {
+  "id": "S06",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "du_p9_c04",
+   "du_p10_c01"
+  ]
+ },
+ {
+  "id": "S07",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "yang_p2_c02",
+   "claimver_p1_c04"
+  ]
+ },
+ {
+  "id": "S08",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p23_c01",
+   "toolmad_p1_c04",
+   "gsar_p14_c03",
+   "toolmad_p2_c03",
+   "yang_p1_c04"
+  ]
+ },
+ {
+  "id": "S09",
+  "verdict": "REFUTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "toolmad_p3_c04",
+   "gsar_p32_c01",
+   "du_p6_c03",
+   "gsar_p8_c01",
+   "gsar_p24_c03"
+  ]
+ },
+ {
+  "id": "S10",
+  "verdict": "SUPPORTED",
+  "predicted_type": null,
+  "per_paper": null,
+  "count_range": null,
+  "correct_paper": null,
+  "fix": null,
+  "evidence": [
+   "gsar_p10_c03",
+   "gsar_p22_c01"
+  ]
+ }
+]

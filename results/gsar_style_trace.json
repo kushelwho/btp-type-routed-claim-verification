@@ -1,0 +1,428 @@
+{
+ "run_id": "gsar_style-20261202T130245",
+ "model": "qwen3:8b",
+ "errors": [],
+ "wall_seconds": 198.2,
+ "claims": [
+  {
+   "id": "C01",
+   "label": "grounded",
+   "evidence_type": "inference",
+   "score": 1.0,
+   "reason": "The passages mention that multiple datasets and tasks involve retrieving and using documents for fact checking and reasoning, supporting the claim that five of the six papers ground their answers in retrieved or provided documents."
+  },
+  {
+   "id": "C02",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passages explicitly mention that models use retrieved documents for reasoning and fact-checking, supporting the claim that answers are grounded in documents."
+  },
+  {
+   "id": "C03",
+   "label": "ungrounded",
+   "evidence_type": "inference",
+   "score": 0.0,
+   "reason": "The passages mention multi-agent debate frameworks and experiments, but do not specify how many papers use multi-round debate."
+  },
+  {
+   "id": "C04",
+   "label": "grounded",
+   "evidence_type": "inference",
+   "score": 1.0,
+   "reason": "The passages mention multi-round debate between agents in the context of improving performance and consensus."
+  },
+  {
+   "id": "C05",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passages mention MMLU as part of the evaluation tasks for debate-based methods."
+  },
+  {
+   "id": "C06",
+   "label": "grounded",
+   "evidence_type": "tool_match",
+   "score": 1.0,
+   "reason": "The passages mention that gsar is evaluated on FEVER and Tool-MAD is evaluated on FEVER, indicating two papers evaluate on FEVER."
+  },
+  {
+   "id": "C07",
+   "label": "grounded",
+   "evidence_type": "tool_match",
+   "score": 1.0,
+   "reason": "The passages mention that GSAR evaluates all five design claims on FEVER, and Tool-MAD evaluates performance across the FEVER dataset, while Du et al. mentions the FEVER dataset in the context of their evaluation."
+  },
+  {
+   "id": "C08",
+   "label": "grounded",
+   "evidence_type": "tool_match",
+   "score": 1.0,
+   "reason": "The passages mention that Tool-MAD uses a live web Search API and ClaimVerAgents uses Google Search API, indicating two papers use live web search."
+  },
+  {
+   "id": "C09",
+   "label": "grounded",
+   "evidence_type": "tool_match",
+   "score": 1.0,
+   "reason": "The passages mention the use of live web search in Tool-MAD and ClaimVerAgents, supporting the claim that most of the six papers use live web search."
+  },
+  {
+   "id": "C10",
+   "label": "grounded",
+   "evidence_type": "tool_match",
+   "score": 1.0,
+   "reason": "The passages mention two different vector databases used for storing evidence: Oracle Database 26ai and Milvus."
+  },
+  {
+   "id": "C11",
+   "label": "ungrounded",
+   "evidence_type": "inference",
+   "score": 0.0,
+   "reason": "The claim is not directly supported or contradicted by the passages."
+  },
+  {
+   "id": "C12",
+   "label": "grounded",
+   "evidence_type": "inference",
+   "score": 1.0,
+   "reason": "The passages mention that MARCH and Tool-MAD use information asymmetry and blinding to prevent confirmation bias, which implies that the original response is hidden from the verifier."
+  },
+  {
+   "id": "C13",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The claim is supported by the mention of an 'abstain channel' and 'abstain reason' in the GSAR passage."
+  },
+  {
+   "id": "C14",
+   "label": "grounded",
+   "evidence_type": "tool_match",
+   "score": 1.0,
+   "reason": "The passages mention the 'abstain' channel and 'NEI' (Not Enough Information) as options, supporting the claim about explicit abstain or 'not enough information' options."
+  },
+  {
+   "id": "C15",
+   "label": "contradicted",
+   "evidence_type": "direct_quote",
+   "score": 0.0,
+   "reason": "The passages describe a Judge agent that makes the final decision in the debate process."
+  },
+  {
+   "id": "C16",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passages mention a Judge agent AJ making the final decision, supporting the claim that a separate judge or decision agent is used for the final output."
+  },
+  {
+   "id": "C17",
+   "label": "ungrounded",
+   "evidence_type": "inference",
+   "score": 0.0,
+   "reason": "The claim is ungrounded as the passages do not provide information about how many papers update model weights through training."
+  },
+  {
+   "id": "C18",
+   "label": "contradicted",
+   "evidence_type": "direct_quote",
+   "score": 0.0,
+   "reason": "The passages mention model weight updates during inference, not training."
+  },
+  {
+   "id": "C19",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passages mention multi-agent debate frameworks and experiments with multi-round debate between agents."
+  },
+  {
+   "id": "C20",
+   "label": "grounded",
+   "evidence_type": "tool_match",
+   "score": 1.0,
+   "reason": "The passages mention that the pipeline is run on the FEVER dataset."
+  },
+  {
+   "id": "D01",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passages explicitly mention the three agents used in MARCH: Solver, Proposer, and Checker."
+  },
+  {
+   "id": "D02",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passages explicitly mention the use of Proximal Policy Optimization (PPO) for optimizing the shared policy of the three agents in MARCH."
+  },
+  {
+   "id": "D03",
+   "label": "grounded",
+   "evidence_type": "tool_match",
+   "score": 1.0,
+   "reason": "The passages directly state that MARCH-STEM achieves a factuality score of 85.23%, compared to the base Llama3.1-8B-Instruct's 57.09%."
+  },
+  {
+   "id": "D04",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passages directly state that the −1/0 configuration (59.06%) significantly outperforms the 0/1 setting (50.42%) in the STEM dataset."
+  },
+  {
+   "id": "D05",
+   "label": "grounded",
+   "evidence_type": "tool_match",
+   "score": 1.0,
+   "reason": "The claim is supported by the passage stating that GSAR's mean score is 0.83 under adversarial mode."
+  },
+  {
+   "id": "D06",
+   "label": "ungrounded",
+   "evidence_type": "inference",
+   "score": 0.0,
+   "reason": "The passages do not mention any default cap on replanning iterations."
+  },
+  {
+   "id": "D07",
+   "label": "ungrounded",
+   "evidence_type": "inference",
+   "score": 0.0,
+   "reason": "The passages do not mention the default contradiction penalty being 0.5."
+  },
+  {
+   "id": "D08",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passage explicitly states that Milvus is used as the vector database in Tool-MAD."
+  },
+  {
+   "id": "D09",
+   "label": "contradicted",
+   "evidence_type": "direct_quote",
+   "score": 0.0,
+   "reason": "The passages state that Tool-MAD retrieves the top three most relevant documents per query, not five."
+  },
+  {
+   "id": "D10",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passages explicitly state the thresholds for faithfulness and answer relevance."
+  },
+  {
+   "id": "D11",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passage explicitly mentions the use of a curated blacklist of 1,044 unreliable sources for filtering search results."
+  },
+  {
+   "id": "D12",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passages mention that the system re-queries when confidence is below 50 and for up to three rounds."
+  },
+  {
+   "id": "D13",
+   "label": "contradicted",
+   "evidence_type": "direct_quote",
+   "score": 0.0,
+   "reason": "The passages mention the PolitiFact dataset, not the FEVER dataset."
+  },
+  {
+   "id": "D14",
+   "label": "grounded",
+   "evidence_type": "tool_match",
+   "score": 1.0,
+   "reason": "The passage explicitly mentions the creation of a benchmark and dataset evaluating factual accuracy of famous computer scientist biographies, and the number 524 is directly referenced."
+  },
+  {
+   "id": "D15",
+   "label": "grounded",
+   "evidence_type": "tool_match",
+   "score": 1.0,
+   "reason": "The passage directly states that multi-agent debate improves arithmetic accuracy from 67.0% to 81.8%."
+  },
+  {
+   "id": "D16",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passage states that reflection gives a modest boost in performance on MMLU."
+  },
+  {
+   "id": "D17",
+   "label": "ungrounded",
+   "evidence_type": "inference",
+   "score": 0.0,
+   "reason": "The passages do not mention anything about Tool-MAD hiding the Solver's response from its Checker agent."
+  },
+  {
+   "id": "D18",
+   "label": "ungrounded",
+   "evidence_type": "inference",
+   "score": 0.0,
+   "reason": "The passages do not mention anything about penalizing contradicted claims asymmetrically when scoring groundedness."
+  },
+  {
+   "id": "D19",
+   "label": "contradicted",
+   "evidence_type": "direct_quote",
+   "score": 0.0,
+   "reason": "The passages mention the use of the Google Search API, not the Tavily Search API."
+  },
+  {
+   "id": "D20",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passage explicitly mentions dividing the dataset into batches of 50 questions."
+  },
+  {
+   "id": "I01",
+   "label": "grounded",
+   "evidence_type": "inference",
+   "score": 1.0,
+   "reason": "The passage indicates that grounding verification in evidence is crucial for factual accuracy, while agreement between agents is not the primary focus."
+  },
+  {
+   "id": "I02",
+   "label": "grounded",
+   "evidence_type": "inference",
+   "score": 1.0,
+   "reason": "The passages state that MARCH improves the factuality of small models and demonstrates competitive performance against leading models."
+  },
+  {
+   "id": "I03",
+   "label": "grounded",
+   "evidence_type": "inference",
+   "score": 1.0,
+   "reason": "The passages discuss how GSAR differentiates between evidence types and weights them differently, implying not all evidence is treated equally."
+  },
+  {
+   "id": "I04",
+   "label": "grounded",
+   "evidence_type": "tool_match",
+   "score": 1.0,
+   "reason": "The passages mention that the hybrid configuration (RAG+SEARCH) outperforms single-tool configurations, indicating that mixing tool types contributes to performance gains."
+  },
+  {
+   "id": "I05",
+   "label": "contradicted",
+   "evidence_type": "direct_quote",
+   "score": 0.0,
+   "reason": "The passages indicate that consensus among agents does not guarantee a correct answer, as incorrect answers can still be confidently affirmed."
+  },
+  {
+   "id": "I06",
+   "label": "contradicted",
+   "evidence_type": "tool_match",
+   "score": 0.0,
+   "reason": "The passage indicates that performance improves up to round 3 but slightly declines at round 4, contradicting the claim that more rounds always improve accuracy."
+  },
+  {
+   "id": "I07",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passages state that ClaimVerAgents abstains using the NEI label when evidence is insufficient, directly supporting the claim."
+  },
+  {
+   "id": "I08",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passages state that decomposing tasks into specialized agents improves interpretability and helps avoid hallucinations."
+  },
+  {
+   "id": "I09",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passage directly mentions that models are difficult to persuade when they are confident in facts, implying that ease of persuasion signals confidence."
+  },
+  {
+   "id": "I10",
+   "label": "grounded",
+   "evidence_type": "tool_match",
+   "score": 1.0,
+   "reason": "The passages mention retrieval modules and retrieval systems as common components in various systems."
+  },
+  {
+   "id": "S01",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The claim is directly supported by the passage discussing evaluation details and benchmarks."
+  },
+  {
+   "id": "S02",
+   "label": "grounded",
+   "evidence_type": "tool_match",
+   "score": 1.0,
+   "reason": "The claim is about comparing retrieval strategies, which is mentioned in the passage as part of the Tool-MAD framework."
+  },
+  {
+   "id": "S03",
+   "label": "grounded",
+   "evidence_type": "tool_match",
+   "score": 1.0,
+   "reason": "The passages mention Table II and Table III, which summarize the frameworks discussed, supporting the claim that Table 2 summarizes the frameworks."
+  },
+  {
+   "id": "S04",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passages discuss multi-agent debate methods and their applications in improving reasoning and factual accuracy."
+  },
+  {
+   "id": "S05",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passages describe the experimental setup in detail."
+  },
+  {
+   "id": "S06",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passages mention limitations of the multiagent debate approach, including computational expense and potential incorrect answers."
+  },
+  {
+   "id": "S07",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The claim is directly supported by the passage."
+  },
+  {
+   "id": "S08",
+   "label": "complementary",
+   "evidence_type": "inference",
+   "score": 1.0,
+   "reason": "The claim is summarized in the passage, which discusses the limitations and considerations of the GSAR framework."
+  },
+  {
+   "id": "S09",
+   "label": "complementary",
+   "evidence_type": "inference",
+   "score": 1.0,
+   "reason": "The claim is mentioned in the conclusion section of the passage."
+  },
+  {
+   "id": "S10",
+   "label": "grounded",
+   "evidence_type": "direct_quote",
+   "score": 1.0,
+   "reason": "The passages mention the four GSAR design choices in the conceptual evaluation protocol."
+  }
+ ]
+}

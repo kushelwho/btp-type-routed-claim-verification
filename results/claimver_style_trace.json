@@ -1,0 +1,3808 @@
+{
+ "run_id": "claimver_style-20261202T125908",
+ "model": "qwen3:8b",
+ "errors": [],
+ "wall_seconds": 215.9,
+ "claims": [
+  {
+   "id": "C01",
+   "rounds": [
+    {
+     "query": "Five of the six papers ground their answers in retrieved or provided documents.",
+     "decision": {
+      "reason": "None of the evidence directly supports or refutes the claim about five of the six papers grounding their answers in retrieved or provided documents.",
+      "decision": "not_enough_info",
+      "confidence": 50
+     },
+     "labels": {
+      "march_p6_c01": {
+       "rationale": "The passage discusses the use of retrieved documents in training but does not mention how many papers ground their answers in retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p1_c03": {
+       "rationale": "The passage does not mention anything about the number of papers or their reliance on retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "march_p20_c01": {
+       "rationale": "The passage lists several benchmarks but does not mention how many papers ground their answers in documents.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p13_c02": {
+       "rationale": "The passage does not mention anything about the papers grounding their answers in retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p5_c03": {
+       "rationale": "The passage describes a framework where debaters use retrieved documents to support or refute claims, but it does not mention anything about five of six papers grounding their answers in documents.",
+       "label": "unrelated",
+       "confidence": 50
+      }
+     }
+    },
+    {
+     "query": "How many of the six papers base their answers on retrieved or provided documents?",
+     "decision": {
+      "reason": "None of the evidence directly supports or refutes the claim about five of the six papers grounding their answers in retrieved or provided documents.",
+      "decision": "not_enough_info",
+      "confidence": 100
+     },
+     "labels": {
+      "march_p6_c01": {
+       "rationale": "The passage discusses the use of retrieved documents in training but does not mention how many papers ground their answers in retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "march_p5_c04": {
+       "rationale": "The passage does not mention anything about the number of papers or how they ground their answers in documents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p1_c03": {
+       "rationale": "The passage does not mention anything about the number of papers or their reliance on retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p1_c03": {
+       "rationale": "The passage mentions several papers but does not specify how many ground their answers in retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "march_p6_c04": {
+       "rationale": "The passage does not mention anything about the number of papers grounding answers in documents.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    },
+    {
+     "query": "How many of the six papers rely on retrieved or provided documents for their answers?",
+     "decision": {
+      "reason": "None of the evidence directly supports or refutes the claim about five of the six papers grounding their answers in retrieved or provided documents.",
+      "decision": "not_enough_info",
+      "confidence": 100
+     },
+     "labels": {
+      "march_p6_c01": {
+       "rationale": "The passage discusses the use of retrieved documents in training but does not mention how many papers ground their answers in retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p1_c05": {
+       "rationale": "The passage does not mention anything about five of the six papers grounding their answers in retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 0
+      },
+      "toolmad_p1_c03": {
+       "rationale": "The passage mentions several papers but does not specify how many ground their answers in retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "toolmad_p8_c04": {
+       "rationale": "The passage does not mention anything about the number of papers or their reliance on retrieved documents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p3_c02": {
+       "rationale": "The passage discusses the use of external retrieval tools and documents but does not mention the number of papers or their reliance on retrieved documents.",
+       "label": "unrelated",
+       "confidence": 80
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "rounds": [
+    {
+     "query": "All six papers ground their answers in retrieved or provided documents.",
+     "decision": {
+      "reason": "None of the evidence directly confirms or denies that all six papers ground their answers in retrieved or provided documents.",
+      "decision": "not_enough_info",
+      "confidence": 100
+     },
+     "labels": {
+      "du_p1_c03": {
+       "rationale": "The passage does not mention anything about the six papers or their reliance on retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "march_p6_c01": {
+       "rationale": "The passage discusses the use of retrieved documents for training but does not mention anything about the six papers or their grounding in documents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p5_c03": {
+       "rationale": "The passage describes a framework where debaters generate arguments based on retrieved evidence and the Judge agent uses accumulated dialogue and evidence to produce a verdict, but it does not explicitly confirm that all six papers ground their answers in retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 40
+      },
+      "march_p5_c04": {
+       "rationale": "The passage mentions training using only queries and retrieved documents without access to ground-truth answers, but it does not explicitly mention all six papers or their grounding in documents.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "march_p3_c02": {
+       "rationale": "The passage discusses a method for grounding answers in retrieved documents through a multi-agent pipeline but does not mention anything about six papers or their grounding methods.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    },
+    {
+     "query": "How do the six papers support their answers using retrieved or provided documents?",
+     "decision": {
+      "reason": "None of the evidence directly confirms or denies that all six papers ground their answers in retrieved or provided documents.",
+      "decision": "not_enough_info",
+      "confidence": 85
+     },
+     "labels": {
+      "du_p1_c03": {
+       "rationale": "The passage does not mention anything about the six papers or their reliance on retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p1_c05": {
+       "rationale": "The passage discusses Tool-MAD's use of retrieved evidence and mentions evaluation metrics related to faithfulness and relevance, but does not mention other papers or their grounding in documents.",
+       "label": "unrelated",
+       "confidence": 80
+      },
+      "toolmad_p5_c03": {
+       "rationale": "The passage describes a framework where debaters generate arguments based on retrieved evidence and the Judge agent uses accumulated dialogue and evidence to produce a verdict, but it does not explicitly confirm that all six papers ground their answers in retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 40
+      },
+      "march_p5_c04": {
+       "rationale": "The passage mentions training using only queries and retrieved documents without access to ground-truth answers, but it does not explicitly mention all six papers or their grounding in documents.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "du_p10_c01": {
+       "rationale": "The passage does not mention anything about the six papers or their reliance on retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    },
+    {
+     "query": "How do the six papers justify their answers based on retrieved or provided documents?",
+     "decision": {
+      "reason": "None of the provided evidence directly confirms or denies that all six papers ground their answers in retrieved or provided documents.",
+      "decision": "not_enough_info",
+      "confidence": 60
+     },
+     "labels": {
+      "toolmad_p5_c03": {
+       "rationale": "The passage describes a framework where debaters generate arguments based on retrieved evidence and the Judge agent uses accumulated dialogue and evidence to produce a verdict, but it does not explicitly confirm that all six papers ground their answers in retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 40
+      },
+      "march_p5_c04": {
+       "rationale": "The passage mentions training using only queries and retrieved documents without access to ground-truth answers, but it does not explicitly mention all six papers or their grounding in documents.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "toolmad_p6_c01": {
+       "rationale": "The passage does not provide information about whether all six papers ground their answers in retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "toolmad_p1_c05": {
+       "rationale": "The passage discusses Tool-MAD's use of retrieved evidence and mentions evaluation metrics related to faithfulness and relevance, but does not mention other papers or their grounding in documents.",
+       "label": "unrelated",
+       "confidence": 80
+      },
+      "du_p1_c03": {
+       "rationale": "The passage does not mention anything about the six papers or their reliance on retrieved or provided documents.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C03",
+   "rounds": [
+    {
+     "query": "multi-round debate between agents AND (three of six papers)",
+     "decision": {
+      "reason": "The evidence does not specify how many papers use multi-round debate between agents.",
+      "decision": "not_enough_info",
+      "confidence": 50
+     },
+     "labels": {
+      "toolmad_p2_c02": {
+       "rationale": "The passage mentions multi-round debate but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p13_c01": {
+       "rationale": "The passage does not mention the number of papers using multi-round debate between agents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p7_c03": {
+       "rationale": "The passage mentions multiagent debate but does not specify the number of papers using multi-round debate.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p1_c03": {
+       "rationale": "The passage mentions multi-round debate but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p2_c03": {
+       "rationale": "The passage mentions evaluating performance through multiagent debate but does not specify the number of papers using multi-round debate.",
+       "label": "unrelated",
+       "confidence": 50
+      }
+     }
+    },
+    {
+     "query": "multi-round debate between agents AND (number of papers = 3) OR (three papers use multi-round debate)",
+     "decision": {
+      "reason": "None of the evidence directly confirms or denies the claim about three of the six papers using multi-round debate between agents.",
+      "decision": "not_enough_info",
+      "confidence": 70
+     },
+     "labels": {
+      "du_p10_c01": {
+       "rationale": "The passage does not mention the number of papers or specify how many use multi-round debate between agents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p8_c01": {
+       "rationale": "The passage does not mention the number of papers using multi-round debate between agents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p7_c03": {
+       "rationale": "The passage mentions multiagent debate but does not specify the number of papers using multi-round debate.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "toolmad_p2_c02": {
+       "rationale": "The passage mentions multi-round debate but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "toolmad_p5_c02": {
+       "rationale": "The passage mentions a multi-round debate procedure between agents but does not specify the number of papers involved.",
+       "label": "unrelated",
+       "confidence": 70
+      }
+     }
+    },
+    {
+     "query": "multi-round debate between agents AND (three papers) AND (six papers)",
+     "decision": {
+      "reason": "The evidence does not specify how many papers use multi-round debate between agents.",
+      "decision": "not_enough_info",
+      "confidence": 50
+     },
+     "labels": {
+      "toolmad_p2_c02": {
+       "rationale": "The passage mentions multi-round debate but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p13_c01": {
+       "rationale": "The passage does not mention the number of papers using multi-round debate between agents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p7_c03": {
+       "rationale": "The passage mentions multiagent debate but does not specify the number of papers using multi-round debate.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p1_c03": {
+       "rationale": "The passage mentions multi-round debate but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p2_c03": {
+       "rationale": "The passage mentions evaluating performance through multiagent debate but does not specify the number of papers using multi-round debate.",
+       "label": "unrelated",
+       "confidence": 50
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "rounds": [
+    {
+     "query": "Four of the six papers use multi-round debate between agents",
+     "decision": {
+      "reason": "The evidence does not specify how many papers use multi-round debate between agents.",
+      "decision": "not_enough_info",
+      "confidence": 50
+     },
+     "labels": {
+      "toolmad_p2_c02": {
+       "rationale": "The passage mentions multi-round debate but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p13_c01": {
+       "rationale": "The passage does not mention the number of papers using multi-round debate between agents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p5_c02": {
+       "rationale": "The passage mentions multi-agent debate but does not specify the number of papers using it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p10_c01": {
+       "rationale": "The passage does not mention the number of papers or their use of multi-round debate.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p8_c01": {
+       "rationale": "The passage does not mention the number of papers using multi-round debate between agents.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    },
+    {
+     "query": "multi-round debate between agents in research papers",
+     "decision": {
+      "reason": "None of the evidence directly confirms or denies that four of the six papers use multi-round debate between agents.",
+      "decision": "not_enough_info",
+      "confidence": 70
+     },
+     "labels": {
+      "toolmad_p2_c02": {
+       "rationale": "The passage mentions multi-round debate but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "claimver_p1_c03": {
+       "rationale": "The passage does not mention anything about four of the six papers using multi-round debate between agents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p4_c01": {
+       "rationale": "The passage describes a multi-round debate between two agents (RAG and Search) as part of the Tool-MAD framework, but it does not mention the number of papers using this approach.",
+       "label": "unrelated",
+       "confidence": 80
+      },
+      "du_p7_c04": {
+       "rationale": "The passage discusses the performance of debate rounds but does not mention the number of papers using multi-round debate.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p11_c01": {
+       "rationale": "The passage discusses multi-round query rewriting between agents but does not mention the number of papers using multi-round debate.",
+       "label": "unrelated",
+       "confidence": 80
+      }
+     }
+    },
+    {
+     "query": "multi-round debate between agents in six research papers",
+     "decision": {
+      "reason": "None of the evidence directly confirms or denies that four of the six papers use multi-round debate between agents.",
+      "decision": "not_enough_info",
+      "confidence": 70
+     },
+     "labels": {
+      "toolmad_p2_c02": {
+       "rationale": "The passage mentions multi-round debate but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p13_c01": {
+       "rationale": "The passage does not mention the number of papers using multi-round debate between agents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p1_c03": {
+       "rationale": "The passage mentions that the debate approach outperforms single model baselines on six tasks and that multiple rounds of debate are important, but it does not specify how many of the six papers use multi-round debate.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "du_p2_c03": {
+       "rationale": "The passage mentions evaluating performance across six tasks but does not specify how many papers use multi-round debate.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "claimver_p1_c03": {
+       "rationale": "The passage does not mention anything about four of the six papers using multi-round debate between agents.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "rounds": [
+    {
+     "query": "All three debate-based papers evaluate on MMLU",
+     "decision": {
+      "reason": "The evidence does not confirm that all three debate-based papers evaluate on MMLU.",
+      "decision": "not_enough_info",
+      "confidence": 60
+     },
+     "labels": {
+      "du_p25_c04": {
+       "rationale": "The passage discusses a debate example related to MMLU but does not mention anything about evaluating three debate-based papers on MMLU.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "du_p13_c03": {
+       "rationale": "The passage mentions MMLU evaluation but does not specify whether all three debate-based papers evaluate on MMLU.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "du_p5_c03": {
+       "rationale": "The passage does not mention MMLU or any evaluation on MMLU.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p13_c01": {
+       "rationale": "The passage mentions MMLU as one of the datasets used for debate evaluations but does not state that all three debate-based papers evaluate on MMLU.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "du_p8_c01": {
+       "rationale": "The passage mentions experiments on MMLU but does not explicitly state that all three debate-based papers evaluate on MMLU.",
+       "label": "unrelated",
+       "confidence": 50
+      }
+     }
+    },
+    {
+     "query": "debate-based papers that use MMLU for evaluation",
+     "decision": {
+      "reason": "The evidence does not confirm that all three debate-based papers evaluate on MMLU.",
+      "decision": "not_enough_info",
+      "confidence": 70
+     },
+     "labels": {
+      "du_p13_c03": {
+       "rationale": "The passage mentions MMLU evaluation but does not specify whether all three debate-based papers evaluate on MMLU.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "du_p13_c01": {
+       "rationale": "The passage mentions MMLU as one of the datasets used for debate evaluations but does not state that all three debate-based papers evaluate on MMLU.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "yang_p17_c03": {
+       "rationale": "The passage does not mention anything about debate-based papers or their evaluation on MMLU.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p8_c01": {
+       "rationale": "The passage mentions experiments on MMLU but does not explicitly state that all three debate-based papers evaluate on MMLU.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p25_c04": {
+       "rationale": "The passage discusses a debate example related to MMLU but does not mention anything about evaluating three debate-based papers on MMLU.",
+       "label": "unrelated",
+       "confidence": 90
+      }
+     }
+    },
+    {
+     "query": "debate-based papers that evaluate on MMLU",
+     "decision": {
+      "reason": "The evidence does not confirm that all three debate-based papers evaluate on MMLU.",
+      "decision": "not_enough_info",
+      "confidence": 60
+     },
+     "labels": {
+      "du_p13_c03": {
+       "rationale": "The passage mentions MMLU evaluation but does not specify whether all three debate-based papers evaluate on MMLU.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "du_p25_c04": {
+       "rationale": "The passage discusses a debate example related to MMLU but does not mention anything about evaluating three debate-based papers on MMLU.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "du_p13_c01": {
+       "rationale": "The passage mentions MMLU as one of the datasets used for debate evaluations but does not state that all three debate-based papers evaluate on MMLU.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "du_p8_c01": {
+       "rationale": "The passage mentions experiments on MMLU but does not explicitly state that all three debate-based papers evaluate on MMLU.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "yang_p17_c02": {
+       "rationale": "The passage discusses comparisons between mmluMIT and mmluD, and mentions the mmlu dataset, but does not mention any debate-based papers.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "rounds": [
+    {
+     "query": "Two of the six papers evaluate on FEVER",
+     "decision": {
+      "reason": "The evidence is conflicting, with one source supporting and another contradicting the claim about two papers evaluating on FEVER.",
+      "decision": "not_enough_info",
+      "confidence": 50
+     },
+     "labels": {
+      "gsar_p1_c02": {
+       "rationale": "The passage mentions evaluating all five design claims on FEVER, implying multiple papers or evaluations were involved.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "gsar_p1_c01": {
+       "rationale": "The passage mentions evaluating all five design claims on FEVER, implying more than two papers are involved.",
+       "label": "contradicts",
+       "confidence": 90
+      },
+      "du_p5_c02": {
+       "rationale": "The passage does not mention FEVER or any papers evaluating on FEVER.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p9_c01": {
+       "rationale": "The passage mentions an ablation study comparing agents on the FEVER dataset, but does not specify how many papers evaluate on FEVER.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p13_c02": {
+       "rationale": "The passage does not mention FEVER or any papers evaluating on FEVER.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    },
+    {
+     "query": "papers that evaluate on FEVER dataset",
+     "decision": {
+      "reason": "The evidence mentions the FEVER dataset being used in evaluations but does not specify how many papers evaluate on FEVER.",
+      "decision": "not_enough_info",
+      "confidence": 50
+     },
+     "labels": {
+      "toolmad_p9_c01": {
+       "rationale": "The passage mentions an ablation study comparing agents on the FEVER dataset, but does not specify how many papers evaluate on FEVER.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "gsar_p9_c02": {
+       "rationale": "The passage mentions the use of the FEVER dataset but does not specify how many papers evaluate on it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "gsar_p9_c01": {
+       "rationale": "The passage mentions the use of the FEVER dataset in the evaluation but does not specify how many papers evaluate on FEVER.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p7_c03": {
+       "rationale": "The passage mentions FEVER as one of the datasets evaluated, but does not specify how many papers evaluate on FEVER.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p10_c02": {
+       "rationale": "The passage mentions FEVER as one of the datasets evaluated, but does not specify the number of papers evaluating FEVER.",
+       "label": "unrelated",
+       "confidence": 50
+      }
+     }
+    },
+    {
+     "query": "papers that use the FEVER dataset in their evaluation and mention the number of papers",
+     "decision": {
+      "reason": "None of the evidence directly confirms or denies that two of the six papers evaluate on FEVER.",
+      "decision": "not_enough_info",
+      "confidence": 50
+     },
+     "labels": {
+      "gsar_p9_c02": {
+       "rationale": "The passage mentions the use of the FEVER dataset but does not specify how many papers evaluate on it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "gsar_p9_c01": {
+       "rationale": "The passage mentions the use of the FEVER dataset in the evaluation but does not specify how many papers evaluate on FEVER.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p10_c01": {
+       "rationale": "The passage discusses experiments on the FEVER dataset but does not mention the number of papers evaluating on FEVER.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "toolmad_p9_c01": {
+       "rationale": "The passage mentions an ablation study comparing agents on the FEVER dataset, but does not specify how many papers evaluate on FEVER.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p8_c01": {
+       "rationale": "The passage does not mention any evaluation on FEVER or any papers evaluating on FEVER.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "rounds": [
+    {
+     "query": "Three of the six papers evaluate on FEVER",
+     "decision": {
+      "reason": "The evidence shows that at least some papers evaluate on FEVER, but there is no clear indication that exactly three of six papers do so.",
+      "decision": "not_enough_info",
+      "confidence": 60
+     },
+     "labels": {
+      "gsar_p1_c02": {
+       "rationale": "The passage mentions evaluating all five design claims on FEVER, implying that at least some of the papers evaluate on FEVER.",
+       "label": "supports",
+       "confidence": 80
+      },
+      "toolmad_p9_c01": {
+       "rationale": "The passage mentions an ablation study comparing agents on the FEVER dataset, but does not specify how many papers are evaluated on FEVER.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p13_c02": {
+       "rationale": "The passage does not mention FEVER or any papers evaluating on FEVER.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p9_c02": {
+       "rationale": "The passage mentions the use of the FEVER dataset but does not specify how many papers evaluate on it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "gsar_p1_c01": {
+       "rationale": "The passage mentions evaluating all five design claims on FEVER, not three of six papers.",
+       "label": "contradicts",
+       "confidence": 100
+      }
+     }
+    },
+    {
+     "query": "papers that evaluate on FEVER",
+     "decision": {
+      "reason": "The evidence suggests that some papers evaluate on FEVER, but it does not confirm that exactly three of the six papers do so.",
+      "decision": "not_enough_info",
+      "confidence": 60
+     },
+     "labels": {
+      "du_p25_c04": {
+       "rationale": "The passage does not mention anything about papers evaluating on FEVER.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p9_c01": {
+       "rationale": "The passage mentions an ablation study comparing agents on the FEVER dataset, but does not specify how many papers are evaluated on FEVER.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "toolmad_p7_c02": {
+       "rationale": "The passage mentions four datasets including FEVER, but does not specify how many papers evaluate on FEVER.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "gsar_p19_c04": {
+       "rationale": "The passage mentions multiple methods evaluated on FEVER, but does not specify how many papers are involved.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "gsar_p1_c02": {
+       "rationale": "The passage mentions evaluating all five design claims on FEVER, implying that at least some of the papers evaluate on FEVER.",
+       "label": "supports",
+       "confidence": 80
+      }
+     }
+    },
+    {
+     "query": "papers that evaluate FEVER and mention the number of papers in the set",
+     "decision": {
+      "reason": "The evidence does not provide a clear count of how many papers evaluate on FEVER.",
+      "decision": "not_enough_info",
+      "confidence": 70
+     },
+     "labels": {
+      "toolmad_p10_c01": {
+       "rationale": "The passage discusses experiments on the FEVER dataset but does not mention the number of papers evaluating on FEVER.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "du_p2_c03": {
+       "rationale": "The passage does not mention anything about FEVER or the number of papers evaluating on FEVER.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p9_c01": {
+       "rationale": "The passage mentions an ablation study comparing agents on the FEVER dataset, but does not specify how many papers are evaluated on FEVER.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p25_c04": {
+       "rationale": "The passage does not mention anything about papers evaluating on FEVER.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p9_c02": {
+       "rationale": "The passage mentions the use of the FEVER dataset but does not specify how many papers evaluate on it.",
+       "label": "unrelated",
+       "confidence": 50
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "rounds": [
+    {
+     "query": "Two of the six papers use live web search",
+     "decision": {
+      "reason": "The evidence mentions the use of live web search in Tool-MAD and ClaimVerAgents but does not specify how many of the six papers use it.",
+      "decision": "not_enough_info",
+      "confidence": 60
+     },
+     "labels": {
+      "toolmad_p3_c02": {
+       "rationale": "The passage mentions the integration of a live web Search API as part of Tool-MAD's external tools, but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p4_c01": {
+       "rationale": "The passage mentions a Search-based agent (AS) that accesses live web documents via a search API, implying the use of live web search.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "claimver_p4_c01": {
+       "rationale": "The passage does not provide information about the number of papers using live web search.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "claimver_p3_c03": {
+       "rationale": "The passage discusses the use of real-time web retrieval in ClaimVerAgents but does not mention anything about six papers or live web search usage by papers.",
+       "label": "unrelated",
+       "confidence": 30
+      },
+      "claimver_p3_c01": {
+       "rationale": "The passage mentions the use of Google Search API for web search but does not specify the number of papers using live web search.",
+       "label": "unrelated",
+       "confidence": 50
+      }
+     }
+    },
+    {
+     "query": "live web search usage in six papers",
+     "decision": {
+      "reason": "The evidence mentions the use of live web search in some systems but does not specify how many of the six papers use it.",
+      "decision": "not_enough_info",
+      "confidence": 50
+     },
+     "labels": {
+      "toolmad_p3_c02": {
+       "rationale": "The passage mentions the integration of a live web Search API as part of Tool-MAD's external tools, but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p4_c01": {
+       "rationale": "The passage mentions a Search-based agent (AS) that accesses live web documents via a search API, implying the use of live web search.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "claimver_p3_c01": {
+       "rationale": "The passage mentions the use of Google Search API for web search but does not specify the number of papers using live web search.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "claimver_p3_c03": {
+       "rationale": "The passage discusses the use of real-time web retrieval in ClaimVerAgents but does not mention anything about six papers or live web search usage by papers.",
+       "label": "unrelated",
+       "confidence": 30
+      },
+      "claimver_p4_c01": {
+       "rationale": "The passage does not provide information about the number of papers using live web search.",
+       "label": "unrelated",
+       "confidence": 50
+      }
+     }
+    },
+    {
+     "query": "number of papers using live web search among six",
+     "decision": {
+      "reason": "The evidence indicates that at least one paper uses live web search, but there is no clear information about how many of the six papers use it.",
+      "decision": "not_enough_info",
+      "confidence": 60
+     },
+     "labels": {
+      "toolmad_p3_c02": {
+       "rationale": "The passage mentions the integration of a live web Search API as part of Tool-MAD's external tools, but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "claimver_p3_c01": {
+       "rationale": "The passage mentions the use of Google Search API for web search but does not specify the number of papers using live web search.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "claimver_p3_c03": {
+       "rationale": "The passage discusses the use of real-time web retrieval in ClaimVerAgents but does not mention anything about six papers or live web search usage by papers.",
+       "label": "unrelated",
+       "confidence": 30
+      },
+      "toolmad_p4_c01": {
+       "rationale": "The passage mentions a Search-based agent (AS) that accesses live web documents via a search API, implying the use of live web search.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "toolmad_p9_c02": {
+       "rationale": "The passage mentions the use of a web-based search API (SEARCH) but does not specify how many papers use live web search.",
+       "label": "unrelated",
+       "confidence": 50
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C09",
+   "rounds": [
+    {
+     "query": "Most of the six papers use live web search",
+     "decision": {
+      "reason": "The evidence does not specify how many of the six papers use live web search.",
+      "decision": "not_enough_info",
+      "confidence": 50
+     },
+     "labels": {
+      "toolmad_p3_c02": {
+       "rationale": "The passage mentions the use of a live web search API but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "toolmad_p3_c03": {
+       "rationale": "The passage mentions the use of a real-time Search API for accessing up-to-date information, but does not specify how many papers use live web search.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "claimver_p4_c01": {
+       "rationale": "The passage does not provide information about the use of live web search in the six papers.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "claimver_p2_c03": {
+       "rationale": "The passage mentions the use of live web search in one paper (WEBGLM) but does not specify how many of the six papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "toolmad_p4_c01": {
+       "rationale": "The passage mentions a Search-based agent (AS) that accesses live web documents via a search API, but it does not provide information about the number of papers or their use of live web search.",
+       "label": "unrelated",
+       "confidence": 50
+      }
+     }
+    },
+    {
+     "query": "How many of the six papers use live web search?",
+     "decision": {
+      "reason": "The evidence mentions live web search in some contexts but does not specify how many of the six papers use it.",
+      "decision": "not_enough_info",
+      "confidence": 50
+     },
+     "labels": {
+      "toolmad_p3_c02": {
+       "rationale": "The passage mentions the use of a live web search API but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "claimver_p4_c01": {
+       "rationale": "The passage does not provide information about the use of live web search in the six papers.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "toolmad_p4_c01": {
+       "rationale": "The passage mentions a Search-based agent (AS) that accesses live web documents via a search API, but it does not provide information about the number of papers or their use of live web search.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "claimver_p2_c03": {
+       "rationale": "The passage mentions the use of live web search in one paper (WEBGLM) but does not specify how many of the six papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "claimver_p3_c03": {
+       "rationale": "The passage discusses the use of real-time web retrieval in ClaimVerAgents but does not mention anything about six papers using live web search.",
+       "label": "unrelated",
+       "confidence": 30
+      }
+     }
+    },
+    {
+     "query": "live web search usage in six papers",
+     "decision": {
+      "reason": "The evidence does not specify how many of the six papers use live web search.",
+      "decision": "not_enough_info",
+      "confidence": 50
+     },
+     "labels": {
+      "toolmad_p3_c02": {
+       "rationale": "The passage mentions the use of a live web search API but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "toolmad_p4_c01": {
+       "rationale": "The passage mentions a Search-based agent (AS) that accesses live web documents via a search API, but it does not provide information about the number of papers or their use of live web search.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "claimver_p3_c01": {
+       "rationale": "The passage mentions the use of web search but does not specify the number of papers or whether most of them use live web search.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "claimver_p3_c03": {
+       "rationale": "The passage discusses the use of real-time web retrieval in ClaimVerAgents but does not mention anything about six papers using live web search.",
+       "label": "unrelated",
+       "confidence": 30
+      },
+      "claimver_p4_c01": {
+       "rationale": "The passage does not provide information about the use of live web search in the six papers.",
+       "label": "unrelated",
+       "confidence": 50
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "rounds": [
+    {
+     "query": "Two of the six papers store evidence in a vector database",
+     "decision": {
+      "reason": "The evidence mentions the use of vector databases in multiple papers but does not specify how many papers store evidence in a vector database.",
+      "decision": "not_enough_info",
+      "confidence": 60
+     },
+     "labels": {
+      "gsar_p11_c03": {
+       "rationale": "The passage mentions the use of a vector store but does not specify how many papers store evidence in a vector database.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "toolmad_p3_c02": {
+       "rationale": "The passage mentions the use of a vector database (Milvus) for storing evidence, but does not specify how many papers are involved.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "gsar_p11_c02": {
+       "rationale": "The passage mentions multiple vector stores but does not specify how many papers store evidence in a vector database.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "gsar_p10_c02": {
+       "rationale": "The passage describes storing evidence in a vector database but does not mention the number of papers involved.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "gsar_p12_c02": {
+       "rationale": "The passage mentions the use of Oracle Database 26ai AI Vector Search for storing evidence, but does not specify how many papers are involved.",
+       "label": "unrelated",
+       "confidence": 70
+      }
+     }
+    },
+    {
+     "query": "vector database usage in academic papers",
+     "decision": {
+      "reason": "The evidence mentions the use of vector databases but does not specify how many papers store evidence in such a database.",
+      "decision": "not_enough_info",
+      "confidence": 70
+     },
+     "labels": {
+      "gsar_p11_c03": {
+       "rationale": "The passage mentions the use of a vector store but does not specify how many papers store evidence in a vector database.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "gsar_p11_c02": {
+       "rationale": "The passage mentions multiple vector stores but does not specify how many papers store evidence in a vector database.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "gsar_p10_c02": {
+       "rationale": "The passage describes storing evidence in a vector database but does not mention the number of papers involved.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p3_c02": {
+       "rationale": "The passage mentions the use of a vector database (Milvus) for storing evidence, but does not specify how many papers are involved.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "gsar_p12_c02": {
+       "rationale": "The passage mentions the use of Oracle Database 26ai AI Vector Search for storing evidence, but does not specify how many papers are involved.",
+       "label": "unrelated",
+       "confidence": 70
+      }
+     }
+    },
+    {
+     "query": "number of papers using vector databases for evidence storage",
+     "decision": {
+      "reason": "None of the evidence directly confirms or denies that two of the six papers store evidence in a vector database.",
+      "decision": "not_enough_info",
+      "confidence": 70
+     },
+     "labels": {
+      "gsar_p10_c02": {
+       "rationale": "The passage describes storing evidence in a vector database but does not mention the number of papers involved.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "gsar_p11_c03": {
+       "rationale": "The passage mentions the use of a vector store but does not specify how many papers store evidence in a vector database.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "gsar_p12_c01": {
+       "rationale": "The passage mentions using a vector store and indexing evidence sentences, but does not specify how many papers store evidence in a vector database.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "toolmad_p3_c02": {
+       "rationale": "The passage mentions the use of a vector database (Milvus) for storing evidence, but does not specify how many papers are involved.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "gsar_p10_c01": {
+       "rationale": "The passage does not mention anything about papers storing evidence in a vector database.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "rounds": [
+    {
+     "query": "Only one of the six papers hides the original response from the verifier",
+     "decision": {
+      "reason": "None of the provided evidence mentions anything about six papers or one of them hiding the original response from the verifier.",
+      "decision": "not_enough_info",
+      "confidence": 100
+     },
+     "labels": {
+      "march_p1_c01": {
+       "rationale": "The passage does not mention anything about six papers or hiding responses from verifiers.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p21_c02": {
+       "rationale": "The passage discusses agents solving a math problem and does not mention anything about papers hiding responses from a verifier.",
+       "label": "unrelated",
+       "confidence": 0
+      },
+      "du_p21_c04": {
+       "rationale": "The passage discusses a math problem and solutions from agents but does not mention anything about papers hiding responses from verifiers.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "march_p2_c04": {
+       "rationale": "The passage discusses information asymmetry and the Checker's blindness to the Solver's original response, but does not mention the number of papers or which one hides the response.",
+       "label": "unrelated",
+       "confidence": 80
+      },
+      "du_p2_c01": {
+       "rationale": "The passage does not mention anything about hiding responses from verifiers or the number of papers involved.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    },
+    {
+     "query": "six papers hiding original response from verifier",
+     "decision": {
+      "reason": "None of the provided evidence directly supports or refutes the claim about six papers hiding original responses from verifiers.",
+      "decision": "not_enough_info",
+      "confidence": 70
+     },
+     "labels": {
+      "march_p1_c01": {
+       "rationale": "The passage does not mention anything about six papers or hiding responses from verifiers.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "march_p2_c04": {
+       "rationale": "The passage discusses information asymmetry and the Checker's blindness to the Solver's original response, but does not mention the number of papers or which one hides the response.",
+       "label": "unrelated",
+       "confidence": 80
+      },
+      "toolmad_p4_c03": {
+       "rationale": "The passage discusses faithfulness scores and answer relevance but does not mention anything about papers hiding responses from verifiers.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p4_c02": {
+       "rationale": "The passage discusses the debate process and the role of the Judge Agent, but does not mention anything about six papers or hiding responses from a verifier.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "yang_p13_c01": {
+       "rationale": "The passage does not mention anything about papers hiding original responses from verifiers.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    },
+    {
+     "query": "papers that conceal the original response from the verifier among six studies",
+     "decision": {
+      "reason": "None of the provided evidence directly supports or refutes the claim about six papers hiding original responses from verifiers.",
+      "decision": "not_enough_info",
+      "confidence": 70
+     },
+     "labels": {
+      "march_p1_c01": {
+       "rationale": "The passage does not mention anything about six papers or hiding responses from verifiers.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "march_p2_c04": {
+       "rationale": "The passage discusses information asymmetry and the Checker's blindness to the Solver's original response, but does not mention the number of papers or which one hides the response.",
+       "label": "unrelated",
+       "confidence": 80
+      },
+      "toolmad_p4_c03": {
+       "rationale": "The passage discusses faithfulness scores and answer relevance but does not mention anything about papers hiding responses from verifiers.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p4_c02": {
+       "rationale": "The passage discusses the debate process and the role of the Judge Agent, but does not mention anything about six papers or hiding responses from a verifier.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "yang_p13_c01": {
+       "rationale": "The passage does not mention anything about papers hiding original responses from verifiers.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "rounds": [
+    {
+     "query": "Two of the six papers hide the original response from the verifier",
+     "decision": {
+      "reason": "The evidence suggests that one paper (MARCH) involves hiding the original response from the verifier, while others do not mention such behavior.",
+      "decision": "not_enough_info",
+      "confidence": 50
+     },
+     "labels": {
+      "march_p1_c01": {
+       "rationale": "The passage does not mention anything about papers hiding original responses from verifiers.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "toolmad_p4_c02": {
+       "rationale": "The passage does not mention anything about papers hiding original responses from a verifier.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "march_p2_c04": {
+       "rationale": "The passage mentions that the Checker validates claims by being blinded to the Solver’s original response, implying some level of information hiding.",
+       "label": "supports",
+       "confidence": 75
+      },
+      "toolmad_p2_c01": {
+       "rationale": "The passage does not mention anything about papers hiding responses from verifiers.",
+       "label": "unrelated",
+       "confidence": 30
+      },
+      "toolmad_p1_c05": {
+       "rationale": "The passage does not mention anything about papers hiding original responses from verifiers.",
+       "label": "unrelated",
+       "confidence": 30
+      }
+     }
+    },
+    {
+     "query": "papers that conceal the original response from the verifier",
+     "decision": {
+      "reason": "The evidence from MARCH supports the claim that the Checker is blinded to the Solver’s original response, implying that the original response is hidden from the verifier.",
+      "decision": "real",
+      "confidence": 90
+     },
+     "labels": {
+      "march_p1_c01": {
+       "rationale": "The passage does not mention anything about papers hiding original responses from verifiers.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "march_p2_c04": {
+       "rationale": "The passage mentions that the Checker validates claims by being blinded to the Solver’s original response, implying some level of information hiding.",
+       "label": "supports",
+       "confidence": 75
+      },
+      "toolmad_p4_c03": {
+       "rationale": "The passage discusses faithfulness scores and answer relevance but does not mention anything about papers hiding responses from verifiers.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p4_c02": {
+       "rationale": "The passage does not mention anything about papers hiding original responses from a verifier.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "march_p1_c02": {
+       "rationale": "The passage describes the Checker in MARCH as being deprived of the Solver’s original output during verification, implying that the original response is hidden from the verifier.",
+       "label": "supports",
+       "confidence": 90
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C13",
+   "rounds": [
+    {
+     "query": "Four of the six papers give an agent an explicit abstain or 'not enough information' option",
+     "decision": {
+      "reason": "Only one piece of evidence supports the claim, while others are unrelated or insufficient.",
+      "decision": "not_enough_info",
+      "confidence": 40
+     },
+     "labels": {
+      "gsar_p8_c01": {
+       "rationale": "The passage mentions an 'abstain channel' but does not provide information about the number of papers or whether four of six papers give an agent an explicit abstain option.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "du_p26_c02": {
+       "rationale": "The passage provides no information about papers or options for abstaining or 'not enough information'.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p1_c02": {
+       "rationale": "The passage does not mention any papers providing an explicit abstain or 'not enough information' option to agents.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "claimver_p4_c02": {
+       "rationale": "The passage mentions that agents can abstain via NEI when evidence is insufficient, which aligns with the claim about explicit abstain options.",
+       "label": "supports",
+       "confidence": 80
+      },
+      "toolmad_p6_c01": {
+       "rationale": "The passage does not provide information about the number of papers that give an agent an explicit abstain or 'not enough information' option.",
+       "label": "unrelated",
+       "confidence": 0
+      }
+     }
+    },
+    {
+     "query": "agent abstain option or not enough information in six research papers",
+     "decision": {
+      "reason": "Only one source supports the claim, while others are unrelated or insufficient.",
+      "decision": "not_enough_info",
+      "confidence": 40
+     },
+     "labels": {
+      "claimver_p4_c02": {
+       "rationale": "The passage mentions that agents can abstain via NEI when evidence is insufficient, which aligns with the claim about explicit abstain options.",
+       "label": "supports",
+       "confidence": 80
+      },
+      "toolmad_p6_c01": {
+       "rationale": "The passage does not provide information about the number of papers that give an agent an explicit abstain or 'not enough information' option.",
+       "label": "unrelated",
+       "confidence": 0
+      },
+      "claimver_p3_c02": {
+       "rationale": "The passage mentions the 'Not Enough Information' (NEI) option as part of the decision-making process but does not specify how many papers provide this option.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "gsar_p8_c02": {
+       "rationale": "The passage discusses the abstain channel and its treatment in the system, but does not mention any papers or their content regarding an explicit abstain option.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "gsar_p8_c01": {
+       "rationale": "The passage mentions an 'abstain channel' but does not provide information about the number of papers or whether four of six papers give an agent an explicit abstain option.",
+       "label": "unrelated",
+       "confidence": 70
+      }
+     }
+    },
+    {
+     "query": "agent abstain or not enough information option in research papers",
+     "decision": {
+      "reason": "Only one piece of evidence supports the claim, while others are unrelated or insufficient.",
+      "decision": "not_enough_info",
+      "confidence": 40
+     },
+     "labels": {
+      "claimver_p4_c02": {
+       "rationale": "The passage mentions that agents can abstain via NEI when evidence is insufficient, which aligns with the claim about explicit abstain options.",
+       "label": "supports",
+       "confidence": 80
+      },
+      "toolmad_p6_c01": {
+       "rationale": "The passage does not provide information about the number of papers that give an agent an explicit abstain or 'not enough information' option.",
+       "label": "unrelated",
+       "confidence": 0
+      },
+      "claimver_p3_c02": {
+       "rationale": "The passage mentions the 'Not Enough Information' (NEI) option as part of the decision-making process but does not specify how many papers provide this option.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "gsar_p8_c02": {
+       "rationale": "The passage discusses the abstain channel and its treatment in the system, but does not mention any papers or their content regarding an explicit abstain option.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "claimver_p4_c01": {
+       "rationale": "The passage does not provide specific information about the number of papers that give an explicit abstain or 'not enough information' option.",
+       "label": "unrelated",
+       "confidence": 50
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C14",
+   "rounds": [
+    {
+     "query": "All three pipeline papers give an agent an explicit abstain or 'not enough information' option",
+     "decision": {
+      "reason": "Only one piece of evidence supports the claim, while others are unrelated or insufficient.",
+      "decision": "not_enough_info",
+      "confidence": 40
+     },
+     "labels": {
+      "gsar_p8_c01": {
+       "rationale": "The passage mentions an 'abstain channel' but does not discuss whether three pipeline papers provide an explicit abstain or 'not enough information' option.",
+       "label": "unrelated",
+       "confidence": 80
+      },
+      "du_p26_c02": {
+       "rationale": "The passage provides information about Stephen R. Bourne's contributions but does not mention anything about pipeline papers or abstain options.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "claimver_p4_c02": {
+       "rationale": "The passage mentions that agents abstain via NEI when evidence is insufficient, which aligns with the claim about pipeline papers providing an explicit abstain option.",
+       "label": "supports",
+       "confidence": 75
+      },
+      "gsar_p8_c02": {
+       "rationale": "The passage discusses an 'abstain' channel and its treatment in the system, but does not mention other pipeline papers.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "toolmad_p6_c01": {
+       "rationale": "The passage does not provide information about whether the pipeline papers give an explicit abstain or 'not enough information' option.",
+       "label": "unrelated",
+       "confidence": 0
+      }
+     }
+    },
+    {
+     "query": "do the three pipeline papers explicitly provide an agent with an abstain or 'not enough information' option",
+     "decision": {
+      "reason": "Only one piece of evidence supports the claim, while others are unrelated or insufficient.",
+      "decision": "fake",
+      "confidence": 75
+     },
+     "labels": {
+      "march_p18_c02": {
+       "rationale": "The passage does not mention anything about pipeline papers or agents having an explicit abstain option.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "claimver_p4_c02": {
+       "rationale": "The passage mentions that agents abstain via NEI when evidence is insufficient, which aligns with the claim about pipeline papers providing an explicit abstain option.",
+       "label": "supports",
+       "confidence": 75
+      },
+      "toolmad_p11_c01": {
+       "rationale": "The passage does not mention any explicit 'abstain' or 'not enough information' option provided to agents in the three pipeline papers.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p8_c02": {
+       "rationale": "The passage discusses an 'abstain' channel and its treatment in the system, but does not mention other pipeline papers.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "march_p11_c05": {
+       "rationale": "The passage does not mention anything about pipeline papers or agents having an explicit abstain or 'not enough information' option.",
+       "label": "unrelated",
+       "confidence": 30
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C15",
+   "rounds": [
+    {
+     "query": "debate-based papers without separate judge or decision agent for final output",
+     "decision": {
+      "reason": "Multiple pieces of evidence explicitly mention the use of a separate judge or decision agent in debate-based frameworks.",
+      "decision": "fake",
+      "confidence": 100
+     },
+     "labels": {
+      "toolmad_p5_c03": {
+       "rationale": "The passage explicitly mentions a Judge agent that produces a final verdict when consensus is not achieved.",
+       "label": "contradicts",
+       "confidence": 100
+      },
+      "toolmad_p6_c01": {
+       "rationale": "The passage mentions a judge for the fact-checking debate and a separate decision agent for the final output, which directly contradicts the claim.",
+       "label": "contradicts",
+       "confidence": 100
+      },
+      "toolmad_p6_c04": {
+       "rationale": "The passage explicitly describes a Judge agent making the final decision in a debate-based framework.",
+       "label": "contradicts",
+       "confidence": 100
+      },
+      "toolmad_p6_c03": {
+       "rationale": "The passage explicitly describes the use of a Judge agent for final decision-making in the debate process.",
+       "label": "contradicts",
+       "confidence": 100
+      },
+      "gsar_p8_c02": {
+       "rationale": "The passage describes a separate judge component with specific roles and interactions, which directly contradicts the claim that no debate-based papers use a separate judge or decision agent.",
+       "label": "contradicts",
+       "confidence": 95
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C16",
+   "rounds": [
+    {
+     "query": "Four of the six papers use a separate judge or decision agent for the final output",
+     "decision": {
+      "reason": "Only one piece of evidence supports the claim, while others are unrelated or insufficient.",
+      "decision": "not_enough_info",
+      "confidence": 50
+     },
+     "labels": {
+      "gsar_p8_c02": {
+       "rationale": "The passage discusses a separate judge mechanism but does not mention anything about four out of six papers.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p5_c03": {
+       "rationale": "The passage describes a framework where a Judge agent produces a final verdict if consensus is not achieved, implying the use of a separate judge for the final output.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "toolmad_p6_c01": {
+       "rationale": "The passage does not provide information about the number of papers or their use of a separate judge or decision agent.",
+       "label": "unrelated",
+       "confidence": 0
+      },
+      "toolmad_p6_c04": {
+       "rationale": "The passage describes a Judge agent making the final decision in a debate framework but does not mention how many papers use a separate judge or decision agent for the final output.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p6_c03": {
+       "rationale": "The passage mentions a Judge agent AJ that makes the final decision, but it does not specify how many papers use a separate judge or decision agent.",
+       "label": "unrelated",
+       "confidence": 70
+      }
+     }
+    },
+    {
+     "query": "final decision made by a separate judge or decision agent",
+     "decision": {
+      "reason": "Only one piece of evidence supports the claim, while others are unrelated or insufficient.",
+      "decision": "not_enough_info",
+      "confidence": 40
+     },
+     "labels": {
+      "toolmad_p4_c02": {
+       "rationale": "The passage describes a Judge Agent that makes the final decision if consensus is not reached, which aligns with the claim about a separate judge or decision agent.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "toolmad_p6_c04": {
+       "rationale": "The passage describes a Judge agent making the final decision in a debate framework but does not mention how many papers use a separate judge or decision agent for the final output.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p6_c03": {
+       "rationale": "The passage mentions a Judge agent AJ that makes the final decision, but it does not specify how many papers use a separate judge or decision agent.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "claimver_p3_c02": {
+       "rationale": "The passage describes a Decision Agent that assigns a final verdict, but does not specify whether four of the six papers use a separate judge or decision agent for the final output.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "claimver_p3_c01": {
+       "rationale": "The passage describes a Decision Agent responsible for the final verdict, but does not mention any separate judge or decision agent for the final output.",
+       "label": "unrelated",
+       "confidence": 75
+      }
+     }
+    },
+    {
+     "query": "final decision made by an independent judge or decision agent",
+     "decision": {
+      "reason": "Only one piece of evidence supports the claim, while others are unrelated or insufficient.",
+      "decision": "not_enough_info",
+      "confidence": 40
+     },
+     "labels": {
+      "toolmad_p4_c02": {
+       "rationale": "The passage describes a Judge Agent that makes the final decision if consensus is not reached, which aligns with the claim about a separate judge or decision agent.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "toolmad_p6_c04": {
+       "rationale": "The passage describes a Judge agent making the final decision in a debate framework but does not mention how many papers use a separate judge or decision agent for the final output.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p6_c03": {
+       "rationale": "The passage mentions a Judge agent AJ that makes the final decision, but it does not specify how many papers use a separate judge or decision agent.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p1_c05": {
+       "rationale": "The passage does not mention anything about the number of papers using a separate judge or decision agent for the final output.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "claimver_p3_c02": {
+       "rationale": "The passage describes a Decision Agent that assigns a final verdict, but does not specify whether four of the six papers use a separate judge or decision agent for the final output.",
+       "label": "unrelated",
+       "confidence": 70
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C17",
+   "rounds": [
+    {
+     "query": "Exactly one of the six papers updates model weights through training",
+     "decision": {
+      "reason": "None of the provided evidence mentions anything about the number of papers or whether exactly one of six papers updates model weights through training.",
+      "decision": "not_enough_info",
+      "confidence": 100
+     },
+     "labels": {
+      "yang_p15_c02": {
+       "rationale": "The passage discusses dynamic weight adjustments and weight update formulas but does not mention the number of papers or whether exactly one of six papers updates model weights through training.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "gsar_p3_c03": {
+       "rationale": "The passage does not mention any of the six papers updating model weights through training.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p12_c03": {
+       "rationale": "The passage does not mention anything about updating model weights through training.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "march_p21_c01": {
+       "rationale": "The passage does not mention anything about updating model weights through training or the number of papers involved.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "yang_p3_c02": {
+       "rationale": "The passage does not mention anything about updating model weights through training or refer to any specific paper regarding this claim.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    },
+    {
+     "query": "How many of the six papers update model weights during training",
+     "decision": {
+      "reason": "None of the provided evidence directly supports or refutes the claim about exactly one of the six papers updating model weights through training.",
+      "decision": "not_enough_info",
+      "confidence": 85
+     },
+     "labels": {
+      "yang_p3_c02": {
+       "rationale": "The passage does not mention anything about updating model weights through training or refer to any specific paper regarding this claim.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "yang_p14_c01": {
+       "rationale": "The passage discusses weighting models based on reliability but does not mention updating model weights through training.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "yang_p14_c02": {
+       "rationale": "The passage discusses dynamic weighting based on batch-wise error rates but does not mention any of the six papers updating model weights through training.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "du_p1_c03": {
+       "rationale": "The passage does not mention anything about updating model weights through training.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "yang_p15_c02": {
+       "rationale": "The passage discusses dynamic weight adjustments and weight update formulas but does not mention the number of papers or whether exactly one of six papers updates model weights through training.",
+       "label": "unrelated",
+       "confidence": 90
+      }
+     }
+    },
+    {
+     "query": "Which of the six papers describe the process of updating model weights during training",
+     "decision": {
+      "reason": "None of the evidence directly confirms or denies the claim about exactly one of the six papers updating model weights through training.",
+      "decision": "not_enough_info",
+      "confidence": 70
+     },
+     "labels": {
+      "yang_p13_c03": {
+       "rationale": "The passage discusses dynamic weighting during inference, not training, and does not mention any of the six papers.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "yang_p14_c01": {
+       "rationale": "The passage discusses weighting models based on reliability but does not mention updating model weights through training.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "gsar_p25_c03": {
+       "rationale": "The passage discusses multiple ways to integrate gsar into model weights during training, but it does not mention any specific paper or provide information about how many papers update model weights through training.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "yang_p11_c01": {
+       "rationale": "The passage discusses updating model parameters through gradient descent and adaptive penalty functions but does not mention anything about the number of papers or whether exactly one updates model weights through training.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "yang_p14_c02": {
+       "rationale": "The passage discusses dynamic weighting based on batch-wise error rates but does not mention any of the six papers updating model weights through training.",
+       "label": "unrelated",
+       "confidence": 90
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C18",
+   "rounds": [
+    {
+     "query": "model weights update during training AND NOT (fine-tuning OR parameter update OR gradient descent OR backpropagation)",
+     "decision": {
+      "reason": "Multiple pieces of evidence directly contradict the claim that none of the six papers update model weights through training.",
+      "decision": "fake",
+      "confidence": 100
+     },
+     "labels": {
+      "yang_p11_c01": {
+       "rationale": "The passage explicitly describes updating model parameters through gradient descent during training.",
+       "label": "contradicts",
+       "confidence": 100
+      },
+      "yang_p10_c02": {
+       "rationale": "The passage discusses gradient-based optimization and updating model parameters through gradient descent, which contradicts the claim that none of the six papers update model weights through training.",
+       "label": "contradicts",
+       "confidence": 100
+      },
+      "yang_p14_c01": {
+       "rationale": "The passage describes a method where model contributions are weighted dynamically during the debate process, which directly contradicts the claim that none of the six papers update model weights through training.",
+       "label": "contradicts",
+       "confidence": 100
+      },
+      "yang_p18_c01": {
+       "rationale": "The passage does not mention anything about updating model weights through training.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "march_p10_c04": {
+       "rationale": "The passage discusses training settings and performance metrics but does not mention anything about updating model weights during training.",
+       "label": "unrelated",
+       "confidence": 90
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C19",
+   "rounds": [
+    {
+     "query": "Most of the six papers use multi-round debate between agents",
+     "decision": {
+      "reason": "The evidence does not mention the number of papers or their use of multi-round debate.",
+      "decision": "not_enough_info",
+      "confidence": 80
+     },
+     "labels": {
+      "du_p13_c01": {
+       "rationale": "The passage discusses the use of debate prompts and provides examples of debates in various tasks, but it does not mention the number of papers or their use of multi-round debate.",
+       "label": "unrelated",
+       "confidence": 80
+      },
+      "toolmad_p2_c02": {
+       "rationale": "The passage mentions multi-round debate but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p5_c02": {
+       "rationale": "The passage mentions multi-agent debate but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p10_c01": {
+       "rationale": "The passage discusses multiagent debate and its outcomes but does not mention the number of papers or their use of multi-round debate.",
+       "label": "unrelated",
+       "confidence": 80
+      },
+      "du_p8_c01": {
+       "rationale": "The passage discusses multi-round debate between agents and its impact on performance, but does not mention the number of papers or their use of multi-round debate.",
+       "label": "unrelated",
+       "confidence": 80
+      }
+     }
+    },
+    {
+     "query": "multi-round debate between agents in research papers",
+     "decision": {
+      "reason": "Only one piece of evidence supports the claim, while others are unrelated or insufficient.",
+      "decision": "not_enough_info",
+      "confidence": 50
+     },
+     "labels": {
+      "toolmad_p2_c02": {
+       "rationale": "The passage mentions multi-round debate but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "claimver_p1_c03": {
+       "rationale": "The passage does not mention anything about multi-round debate between agents in the six papers.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p4_c01": {
+       "rationale": "The passage describes a multi-round debate between two agents (RAG and Search) as part of the Tool-MAD framework.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "du_p7_c04": {
+       "rationale": "The passage discusses multi-round debate between agents but does not mention the number of papers or their use of multi-round debate.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "toolmad_p11_c01": {
+       "rationale": "The passage discusses multi-round query rewriting between agents but does not mention the number of papers or their use of multi-round debate.",
+       "label": "unrelated",
+       "confidence": 80
+      }
+     }
+    },
+    {
+     "query": "multi-round debate between agents in six research papers",
+     "decision": {
+      "reason": "None of the evidence directly confirms or denies that most of the six papers use multi-round debate between agents.",
+      "decision": "not_enough_info",
+      "confidence": 70
+     },
+     "labels": {
+      "toolmad_p2_c02": {
+       "rationale": "The passage mentions multi-round debate but does not specify how many papers use it.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p13_c01": {
+       "rationale": "The passage discusses the use of debate prompts and provides examples of debates in various tasks, but it does not mention the number of papers or their use of multi-round debate.",
+       "label": "unrelated",
+       "confidence": 80
+      },
+      "du_p1_c03": {
+       "rationale": "The passage mentions that multi-round debate is important for achieving best performance, but does not specify how many of the six papers use multi-round debate.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p2_c03": {
+       "rationale": "The passage mentions evaluating the performance of the debate procedure in language generation across six tasks, but does not specify whether most of the six papers use multi-round debate.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "claimver_p1_c03": {
+       "rationale": "The passage does not mention anything about multi-round debate between agents in the six papers.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "C20",
+   "rounds": [
+    {
+     "query": "pipeline papers evaluate on FEVER",
+     "decision": {
+      "reason": "Multiple evidence sources confirm the pipeline evaluates on FEVER.",
+      "decision": "real",
+      "confidence": 95
+     },
+     "labels": {
+      "gsar_p12_c02": {
+       "rationale": "The passage mentions a FEVER run and evaluation metrics related to the FEVER dataset.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "gsar_p24_c01": {
+       "rationale": "The passage does not mention FEVER or any evaluation on FEVER.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p9_c01": {
+       "rationale": "The passage mentions that the reproducible demonstration uses the FEVER dataset.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "gsar_p12_c01": {
+       "rationale": "The passage mentions running the pipeline on FEVER examples from the HuggingFace dataset.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "gsar_p18_c02": {
+       "rationale": "The passage mentions evaluating on FEVER subset and running the pipeline independently.",
+       "label": "supports",
+       "confidence": 90
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D01",
+   "rounds": [
+    {
+     "query": "MARCH uses three agents: a Solver, a Proposer and a Checker",
+     "decision": {
+      "reason": "The claim is explicitly supported by multiple passages from the MARCH documentation, which all state that MARCH uses three agents: a Solver, a Proposer, and a Checker.",
+      "decision": "real",
+      "confidence": 100
+     },
+     "labels": {
+      "march_p1_c02": {
+       "rationale": "The passage explicitly states that MARCH orchestrates a collaborative pipeline of three specialized agents: a Solver, a Proposer, and a Checker.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "march_p2_c04": {
+       "rationale": "The passage explicitly mentions the three agents used in MARCH: Solver, Proposer, and Checker.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "march_p4_c04": {
+       "rationale": "The passage explicitly mentions the three agents: Solver, Proposer, and Checker.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "march_p1_c01": {
+       "rationale": "The passage explicitly mentions the three agents used in MARCH: Solver, Proposer, and Checker.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "march_p3_c03": {
+       "rationale": "The passage explicitly mentions the three agents: Solver, Proposer, and Checker.",
+       "label": "supports",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D02",
+   "rounds": [
+    {
+     "query": "MARCH optimises its shared policy with PPO",
+     "decision": {
+      "reason": "The evidence explicitly states that MARCH uses PPO for optimizing its shared policy.",
+      "decision": "real",
+      "confidence": 100
+     },
+     "labels": {
+      "march_p11_c04": {
+       "rationale": "The passage mentions the use of dual-trajectory PPO in MARCH's framework.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "march_p4_c04": {
+       "rationale": "The passage explicitly mentions the use of Proximal Policy Optimization (PPO) for optimizing the shared policy.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "march_p10_c05": {
+       "rationale": "The passage mentions PPO training dynamics and visualizations, which are related to policy optimization.",
+       "label": "supports",
+       "confidence": 75
+      },
+      "march_p4_c02": {
+       "rationale": "The passage does not mention PPO or policy optimization with PPO.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "march_p9_c04": {
+       "rationale": "The passage does not mention PPO or policy optimization.",
+       "label": "unrelated",
+       "confidence": 70
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D03",
+   "rounds": [
+    {
+     "query": "MARCH improves Llama-3.1-8B-Instruct FACTS Grounding score from 57.09% to 85.23%",
+     "decision": {
+      "reason": "Two pieces of evidence directly support the claim, while one contradicts it, but the supporting evidence is clear and specific.",
+      "decision": "real",
+      "confidence": 95
+     },
+     "labels": {
+      "march_p7_c02": {
+       "rationale": "The passage states MARCH-STEM achieves a Factuality Score of 85.23%, implying an improvement from the base Llama3.1-8B-Instruct's 57.09%.",
+       "label": "supports",
+       "confidence": 95
+      },
+      "march_p7_c01": {
+       "rationale": "The passage directly states the FACTS Grounding score improvement from 57.09% to 85.23% for MARCH-STEM.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "march_p10_c05": {
+       "rationale": "The passage provides data on the FACTS Grounding score for Llama-3.1-8B, but does not mention an increase to 85.23%.",
+       "label": "contradicts",
+       "confidence": 90
+      },
+      "march_p7_c03": {
+       "rationale": "The passage does not mention Llama-3.1-8B-Instruct or any specific FACTS Grounding score changes.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "march_p6_c03": {
+       "rationale": "The passage does not mention any specific scores or improvements related to Llama-3.1-8B-Instruct's FACTS Grounding score.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D04",
+   "rounds": [
+    {
+     "query": "penalty-based reward vs incentive-based reward performance comparison in MARCH 59.06% vs 50.42%",
+     "decision": {
+      "reason": "Multiple pieces of evidence directly support the claim that penalty-based reward (-1/0) outperforms incentive-based reward (0/1) with specific percentages provided.",
+      "decision": "real",
+      "confidence": 100
+     },
+     "labels": {
+      "march_p10_c04": {
+       "rationale": "The passage directly compares the performance of the penalty-based (-1/0) and incentive-based (0/1) settings, showing the former outperforms the latter.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "march_p10_c03": {
+       "rationale": "The passage directly compares the performance of penalty-based (-1/0) and incentive-based (0/1) rewards within the ZTR framework.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "march_p11_c01": {
+       "rationale": "The passage provides specific percentages for penalty-based reward (-1/0) and incentive-based reward (0/1) in the Ablation Study on Different Base LLM, supporting the claim.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "march_p10_c05": {
+       "rationale": "The passage provides data comparing the performance of penalty-based reward (-1/0) and incentive-based reward (0/1) in MARCH.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "march_p10_c02": {
+       "rationale": "The passage does not mention penalty-based or incentive-based rewards or their performance comparison.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D05",
+   "rounds": [
+    {
+     "query": "GSAR proceeds when its grounding score is at least 0.70",
+     "decision": {
+      "reason": "The evidence shows that GSAR's mean score in adversarial mode is 0.83, which is higher than the claimed 0.70 threshold.",
+      "decision": "real",
+      "confidence": 85
+     },
+     "labels": {
+      "gsar_p15_c02": {
+       "rationale": "The passage mentions the mean score of 0.83 for GSAR in adversarial mode, which is higher than the claimed 0.70 threshold.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "gsar_p21_c02": {
+       "rationale": "The passage discusses scoring and calibration but does not mention the threshold for GSAR proceeding.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "gsar_p21_c01": {
+       "rationale": "The passage does not mention a threshold of 0.70 for GSAR's grounding score.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p26_c02": {
+       "rationale": "The passage discusses the GSAR formula and grounding evaluation but does not mention a specific threshold like 0.70.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "gsar_p16_c01": {
+       "rationale": "The passage does not mention the threshold for GSAR proceeding.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D06",
+   "rounds": [
+    {
+     "query": "GSAR caps replanning at two iterations by default",
+     "decision": {
+      "reason": "None of the provided evidence mentions a default cap of two replanning iterations in GSAR.",
+      "decision": "fake",
+      "confidence": 100
+     },
+     "labels": {
+      "gsar_p5_c02": {
+       "rationale": "The passage does not mention any default cap on replanning iterations.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p14_c04": {
+       "rationale": "The passage does not mention anything about the number of replanning iterations.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "gsar_p6_c03": {
+       "rationale": "The passage does not mention anything about capping replanning at two iterations.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p18_c04": {
+       "rationale": "The passage does not mention anything about the default number of replanning iterations in GSAR.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p26_c02": {
+       "rationale": "The passage does not mention anything about the number of replanning iterations.",
+       "label": "unrelated",
+       "confidence": 50
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D07",
+   "rounds": [
+    {
+     "query": "GSAR default contradiction penalty 0.5",
+     "decision": {
+      "reason": "The evidence does not specify the default contradiction penalty value as 0.5.",
+      "decision": "not_enough_info",
+      "confidence": 100
+     },
+     "labels": {
+      "gsar_p16_c01": {
+       "rationale": "The passage does not mention the default contradiction penalty value.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p15_c02": {
+       "rationale": "The passage mentions the contradiction penalty being removed (ρ=0 ablation) but does not specify the default value of the contradiction penalty.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "gsar_p12_c03": {
+       "rationale": "The passage mentions ρ = 0 ablation but does not specify the default contradiction penalty value.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "gsar_p31_c02": {
+       "rationale": "The passage does not mention the default contradiction penalty value.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p5_c02": {
+       "rationale": "The passage defines the contradiction penalty as ρ ∈ [0, 1] but does not specify its default value as 0.5.",
+       "label": "unrelated",
+       "confidence": 80
+      }
+     }
+    },
+    {
+     "query": "GSAR default contradiction penalty value",
+     "decision": {
+      "reason": "The evidence does not mention the default contradiction penalty value of GSAR.",
+      "decision": "not_enough_info",
+      "confidence": 100
+     },
+     "labels": {
+      "gsar_p12_c03": {
+       "rationale": "The passage mentions ρ = 0 ablation but does not specify the default contradiction penalty value.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "gsar_p16_c01": {
+       "rationale": "The passage does not mention the default contradiction penalty value.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p15_c02": {
+       "rationale": "The passage mentions the contradiction penalty being removed (ρ=0 ablation) but does not specify the default value of the contradiction penalty.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "gsar_p31_c02": {
+       "rationale": "The passage does not mention the default contradiction penalty value.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p17_c01": {
+       "rationale": "The passage does not mention the default contradiction penalty value of GSAR.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    },
+    {
+     "query": "GSAR model contradiction penalty default value",
+     "decision": {
+      "reason": "The evidence does not specify the default contradiction penalty value of GSAR.",
+      "decision": "not_enough_info",
+      "confidence": 100
+     },
+     "labels": {
+      "gsar_p12_c03": {
+       "rationale": "The passage mentions ρ = 0 ablation but does not specify the default contradiction penalty value.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "gsar_p16_c01": {
+       "rationale": "The passage does not mention the default contradiction penalty value.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p15_c02": {
+       "rationale": "The passage mentions the contradiction penalty being removed (ρ=0 ablation) but does not specify the default value of the contradiction penalty.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "gsar_p31_c02": {
+       "rationale": "The passage does not mention the default contradiction penalty value.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p18_c04": {
+       "rationale": "The passage does not mention the default contradiction penalty value of GSAR.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D08",
+   "rounds": [
+    {
+     "query": "Tool-MAD uses Milvus as its vector database",
+     "decision": {
+      "reason": "The claim is supported by explicit mention in the evidence.",
+      "decision": "real",
+      "confidence": 100
+     },
+     "labels": {
+      "toolmad_p3_c02": {
+       "rationale": "The passage explicitly states that Milvus is used as a vector database in Tool-MAD.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "toolmad_p8_c01": {
+       "rationale": "The passage does not mention the use of Milvus as the vector database for Tool-MAD.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p7_c04": {
+       "rationale": "The passage does not mention the use of Milvus as the vector database for Tool-MAD.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p8_c03": {
+       "rationale": "The passage does not mention the use of Milvus as the vector database for Tool-MAD.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p8_c04": {
+       "rationale": "The passage does not mention the use of Milvus as the vector database.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D09",
+   "rounds": [
+    {
+     "query": "Tool-MAD retrieves the top five documents per query",
+     "decision": {
+      "reason": "The evidence clearly states that Tool-MAD retrieves the top three most relevant documents per query, not five.",
+      "decision": "fake",
+      "confidence": 100
+     },
+     "labels": {
+      "toolmad_p3_c03": {
+       "rationale": "The passage states that Tool-MAD retrieves the top three most relevant documents per query.",
+       "label": "contradicts",
+       "confidence": 100
+      },
+      "toolmad_p3_c02": {
+       "rationale": "The passage states that the top three most semantically relevant documents are returned per query, not five.",
+       "label": "contradicts",
+       "confidence": 100
+      },
+      "toolmad_p1_c03": {
+       "rationale": "The passage does not mention retrieving the top five documents per query.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "toolmad_p8_c03": {
+       "rationale": "The passage does not mention anything about retrieving the top five documents per query.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p4_c01": {
+       "rationale": "The passage does not mention retrieving the top five documents per query.",
+       "label": "unrelated",
+       "confidence": 60
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D10",
+   "rounds": [
+    {
+     "query": "Tool-MAD sets the faithfulness threshold to 0.7 and the answer-relevance threshold to 0.8",
+     "decision": {
+      "reason": "Multiple pieces of evidence explicitly state that Tool-MAD sets the faithfulness threshold to 0.7 and the answer-relevance threshold to 0.8.",
+      "decision": "real",
+      "confidence": 100
+     },
+     "labels": {
+      "toolmad_p5_c01": {
+       "rationale": "The passage explicitly states the thresholds for faithfulness and answer relevance.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "toolmad_p10_c03": {
+       "rationale": "The passage mentions thresholds for faithfulness and answer relevance but does not specify the exact values of 0.7 and 0.8.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "toolmad_p5_c02": {
+       "rationale": "The passage explicitly states the thresholds set by Tool-MAD for faithfulness and answer relevance.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "toolmad_p4_c04": {
+       "rationale": "The passage explicitly states the thresholds set by Tool-MAD for faithfulness and answer relevance.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "toolmad_p10_c02": {
+       "rationale": "The passage does not mention any thresholds for faithfulness or answer-relevance.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D11",
+   "rounds": [
+    {
+     "query": "ClaimVerAgents filters search results with a blacklist of 1,044 unreliable sources",
+     "decision": {
+      "reason": "The claim is supported by explicit mentions of a blacklist of 1,044 unreliable sources in the evidence.",
+      "decision": "real",
+      "confidence": 100
+     },
+     "labels": {
+      "claimver_p3_c01": {
+       "rationale": "The passage explicitly mentions the use of a blacklist of 1,044 unreliable sources to filter search results.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "claimver_p5_c04": {
+       "rationale": "The passage mentions the use of a curated blacklist to filter search results, supporting the claim about filtering with a blacklist.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "claimver_p3_c03": {
+       "rationale": "The passage states that ClaimVerAgents integrates real-time web retrieval with multi-agent reasoning and does not rely on static datasets or additional static datasets that may suffer from bias and class imbalance. However, it does not mention anything about filtering search results with a blacklist of unreliable sources.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "claimver_p1_c01": {
+       "rationale": "The passage does not mention anything about a blacklist of unreliable sources.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "claimver_p4_c04": {
+       "rationale": "The passage does not mention anything about filtering search results with a blacklist of unreliable sources.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D12",
+   "rounds": [
+    {
+     "query": "ClaimVerAgents re-queries when confidence falls below 50, for up to three rounds",
+     "decision": {
+      "reason": "The claim is supported by explicit evidence in the text.",
+      "decision": "real",
+      "confidence": 100
+     },
+     "labels": {
+      "claimver_p3_c02": {
+       "rationale": "The passage explicitly states that the system re-queries when confidence falls below 50 and continues for up to three rounds.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "claimver_p5_c05": {
+       "rationale": "The passage mentions that ClaimVerAgents re-queries the web when confidence is low or evidence is lacking, but it does not specify a confidence threshold of 50 or a limit of three rounds.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "claimver_p3_c03": {
+       "rationale": "The passage does not mention anything about re-querying when confidence falls below 50.",
+       "label": "unrelated",
+       "confidence": 0
+      },
+      "claimver_p4_c04": {
+       "rationale": "The passage mentions that the system abstains using the NEI label and triggers re-querying when uncertainty is detected, but does not specify a confidence threshold of 50 or a limit of three rounds.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "claimver_p2_c04": {
+       "rationale": "The passage mentions multi-round evidence retrieval triggered when confidence is low or the verdict is inconclusive, but does not specify a threshold of 50 or a limit of three rounds.",
+       "label": "unrelated",
+       "confidence": 60
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D13",
+   "rounds": [
+    {
+     "query": "ClaimVerAgents FEVER dataset evaluation",
+     "decision": {
+      "reason": "The evidence explicitly states that ClaimVerAgents was evaluated on the PolitiFact dataset, not the FEVER dataset.",
+      "decision": "fake",
+      "confidence": 100
+     },
+     "labels": {
+      "claimver_p3_c03": {
+       "rationale": "The passage states that ClaimVerAgents was evaluated using the PolitiFact dataset, not the FEVER dataset.",
+       "label": "contradicts",
+       "confidence": 100
+      },
+      "claimver_p1_c01": {
+       "rationale": "The passage mentions evaluation on the PolitiFact dataset, not the FEVER dataset.",
+       "label": "contradicts",
+       "confidence": 100
+      },
+      "claimver_p4_c03": {
+       "rationale": "The passage does not mention the FEVER dataset.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "claimver_p4_c04": {
+       "rationale": "The passage mentions the PolitiFact dataset, not the FEVER dataset.",
+       "label": "contradicts",
+       "confidence": 100
+      },
+      "claimver_p3_c02": {
+       "rationale": "The passage states that ClaimVerAgents was evaluated using the PolitiFact dataset, not the FEVER dataset.",
+       "label": "contradicts",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D14",
+   "rounds": [
+    {
+     "query": "Du et al. introduce a biography benchmark covering 524 computer scientists",
+     "decision": {
+      "reason": "The claim is supported by direct evidence from the text.",
+      "decision": "real",
+      "confidence": 100
+     },
+     "labels": {
+      "du_p6_c03": {
+       "rationale": "The passage explicitly mentions the creation of a biography benchmark with 524 computer scientists.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "du_p26_c02": {
+       "rationale": "The passage discusses biographies of computer scientists but does not mention a benchmark or the number of scientists covered.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "du_p26_c03": {
+       "rationale": "The passage does not mention anything about a biography benchmark or the number of computer scientists it covers.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p2_c02": {
+       "rationale": "The passage mentions a new benchmark for factual accuracy in computer scientist biographies but does not specify the number of scientists covered.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "du_p26_c01": {
+       "rationale": "The passage discusses Stephen R. Bourne's contributions but does not mention anything about a biography benchmark or the number of computer scientists it covers.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D15",
+   "rounds": [
+    {
+     "query": "Du et al. debate improves arithmetic accuracy from 67.0% to 81.8%",
+     "decision": {
+      "reason": "The claim is directly supported by the evidence from Du et al. which states that multi-agent debate improves arithmetic accuracy from 67.0% to 81.8%.",
+      "decision": "real",
+      "confidence": 100
+     },
+     "labels": {
+      "du_p5_c04": {
+       "rationale": "The passage directly states that multi-agent debate improves reasoning abilities and provides specific percentages for arithmetic accuracy.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "du_p13_c01": {
+       "rationale": "The passage mentions that debate improved performance in arithmetic tasks but does not specify the exact accuracy percentages mentioned in the claim.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "du_p6_c01": {
+       "rationale": "The passage mentions multi-agent debate improves reasoning abilities but does not specify arithmetic accuracy improvements.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "du_p7_c03": {
+       "rationale": "The passage mentions that performance monotonically increases with the number of agents and debate length on arithmetic tasks, but does not specify the exact accuracy improvement from 67.0% to 81.8%.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "du_p1_c03": {
+       "rationale": "The passage mentions improvements in accuracy through multi-agent debate but does not specify the exact arithmetic accuracy percentages mentioned in the claim.",
+       "label": "unrelated",
+       "confidence": 50
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D16",
+   "rounds": [
+    {
+     "query": "self-reflection improves MMLU accuracy over a single agent Du et al.",
+     "decision": {
+      "reason": "The evidence shows that self-reflection improves MMLU accuracy over a single agent.",
+      "decision": "real",
+      "confidence": 90
+     },
+     "labels": {
+      "du_p7_c01": {
+       "rationale": "The passage states that single agent (reflection) achieves 68.3 ± 2.9 accuracy, which is higher than the single agent baseline of 66.0 ± 2.2, indicating self-reflection improves MMLU accuracy.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "du_p1_c03": {
+       "rationale": "The passage states that multi-agent debate outperforms single model baselines such as reflection.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "du_p5_c04": {
+       "rationale": "The passage states that reflection gives a modest boost in performance, supporting the claim that self-reflection improves MMLU accuracy over a single agent.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "du_p9_c03": {
+       "rationale": "The passage mentions self-reflection as a technique used to improve factuality but does not specify its impact on MMLU accuracy.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "du_p8_c02": {
+       "rationale": "The passage discusses improvements in MMLU performance through agents and summarization but does not mention self-reflection.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D17",
+   "rounds": [
+    {
+     "query": "Tool-MAD hides the Solver's response from its Checker agent",
+     "decision": {
+      "reason": "The evidence does not mention anything about hiding the Solver's response from the Checker agent.",
+      "decision": "fake",
+      "confidence": 100
+     },
+     "labels": {
+      "toolmad_p8_c01": {
+       "rationale": "The passage does not mention anything about hiding the Solver's response from the Checker agent.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p2_c01": {
+       "rationale": "The passage does not mention anything about hiding the Solver's response from the Checker agent.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p4_c02": {
+       "rationale": "The passage does not mention anything about the Solver's response being hidden from the Checker agent.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p5_c02": {
+       "rationale": "The passage does not mention anything about hiding the Solver's response from the Checker agent.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p1_c02": {
+       "rationale": "The passage does not mention anything about hiding the Solver's response from the Checker agent.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D18",
+   "rounds": [
+    {
+     "query": "Du et al. penalise contradicted claims asymmetrically when scoring groundedness",
+     "decision": {
+      "reason": "The evidence does not mention anything about penalizing contradicted claims asymmetrically when scoring groundedness.",
+      "decision": "not_enough_info",
+      "confidence": 100
+     },
+     "labels": {
+      "du_p9_c03": {
+       "rationale": "The passage does not mention anything about penalizing contradicted claims or scoring groundedness.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p1_c01": {
+       "rationale": "The passage does not mention anything about penalizing contradicted claims asymmetrically when scoring groundedness.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p3_c04": {
+       "rationale": "The passage discusses debate and cross-examination procedures but does not mention anything about penalizing contradicted claims asymmetrically.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p7_c02": {
+       "rationale": "The passage does not mention anything about penalizing contradicted claims asymmetrically when scoring groundedness.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p8_c02": {
+       "rationale": "The passage discusses summarization techniques and performance improvements in multiagent debate but does not mention anything about penalizing contradicted claims asymmetrically.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    },
+    {
+     "query": "asymmetric penalty for contradicted claims in groundedness scoring by Du et al.",
+     "decision": {
+      "reason": "The evidence does not mention anything about penalizing contradicted claims asymmetrically when scoring groundedness.",
+      "decision": "fake",
+      "confidence": 100
+     },
+     "labels": {
+      "du_p9_c03": {
+       "rationale": "The passage does not mention anything about penalizing contradicted claims or scoring groundedness.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p1_c01": {
+       "rationale": "The passage does not mention anything about penalizing contradicted claims asymmetrically when scoring groundedness.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p4_c01": {
+       "rationale": "The passage does not mention anything about penalizing contradicted claims asymmetrically.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p8_c01": {
+       "rationale": "The passage does not mention anything about penalizing contradicted claims asymmetrically.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p3_c04": {
+       "rationale": "The passage discusses debate and cross-examination procedures but does not mention anything about penalizing contradicted claims asymmetrically.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D19",
+   "rounds": [
+    {
+     "query": "ClaimVerAgents retrieves evidence with the Tavily Search API",
+     "decision": {
+      "reason": "The evidence explicitly states that ClaimVerAgents uses the Google Search API, not the Tavily Search API.",
+      "decision": "fake",
+      "confidence": 100
+     },
+     "labels": {
+      "claimver_p3_c03": {
+       "rationale": "The passage states that ClaimVerAgents uses the Google Search API for web retrieval, not the Tavily Search API.",
+       "label": "contradicts",
+       "confidence": 100
+      },
+      "claimver_p4_c01": {
+       "rationale": "The passage states that the component performs external retrieval via the Google Search API, which contradicts the claim that it uses the Tavily Search API.",
+       "label": "contradicts",
+       "confidence": 100
+      },
+      "claimver_p1_c01": {
+       "rationale": "The passage does not mention the use of Tavily Search API for evidence retrieval.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "claimver_p3_c01": {
+       "rationale": "The passage mentions using the Google Search API, not the Tavily Search API.",
+       "label": "contradicts",
+       "confidence": 100
+      },
+      "claimver_p2_c04": {
+       "rationale": "The passage does not mention the use of Tavily Search API for evidence retrieval.",
+       "label": "unrelated",
+       "confidence": 70
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "D20",
+   "rounds": [
+    {
+     "query": "Yang et al. process questions in batches of 50",
+     "decision": {
+      "reason": "The claim is supported by explicit mention of processing questions in batches of 50 in the evidence.",
+      "decision": "real",
+      "confidence": 100
+     },
+     "labels": {
+      "yang_p13_c03": {
+       "rationale": "The passage explicitly mentions dividing the dataset into batches of 50 questions.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "yang_p14_c02": {
+       "rationale": "The passage does not mention anything about processing questions in batches of 50.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "yang_p13_c01": {
+       "rationale": "The passage does not mention anything about processing questions in batches of 50.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "yang_p14_c01": {
+       "rationale": "The passage mentions analyzing trends across batches but does not specify the batch size.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "yang_p8_c03": {
+       "rationale": "The passage does not mention anything about processing questions in batches of 50.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "I01",
+   "rounds": [
+    {
+     "query": "grounding verification in evidence matters more than agreement between agents",
+     "decision": {
+      "reason": "Multiple sources emphasize the importance of grounding verification in evidence over agent agreement.",
+      "decision": "real",
+      "confidence": 95
+     },
+     "labels": {
+      "gsar_p24_c01": {
+       "rationale": "The passage emphasizes the importance of evaluating grounding layers on actual downstream outputs rather than atomic claims, suggesting that grounding verification is critical.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "march_p4_c02": {
+       "rationale": "The passage emphasizes the importance of grounding claims in verifiable evidence to enhance factual accuracy, which aligns with the idea that grounding verification matters more than agent agreement.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "toolmad_p2_c04": {
+       "rationale": "The passage discusses the importance of grounding in external evidence for fact verification but does not directly compare the importance of grounding versus agent agreement.",
+       "label": "unrelated",
+       "confidence": 80
+      },
+      "toolmad_p11_c04": {
+       "rationale": "The passage emphasizes the importance of evidence in multi-agent reasoning and highlights the role of structured debate and adaptive tool use in improving factual grounding.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "toolmad_p3_c01": {
+       "rationale": "The passage highlights the importance of grounding reasoning in curated evidence and criticizes systems that lack iterative refinement and interaction, implying that evidence matters more than agent agreement.",
+       "label": "supports",
+       "confidence": 90
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "I02",
+   "rounds": [
+    {
+     "query": "MARCH results small models competitive factuality judges claim-level rewards",
+     "decision": {
+      "reason": "Multiple pieces of evidence show that MARCH enables small models to become competitive factuality judges through training with claim-level rewards.",
+      "decision": "real",
+      "confidence": 95
+     },
+     "labels": {
+      "march_p7_c03": {
+       "rationale": "The passage states that MARCH demonstrates competitive performance against leading models, implying that smaller models like MARCH can be competitive in factuality judgments.",
+       "label": "supports",
+       "confidence": 75
+      },
+      "march_p7_c02": {
+       "rationale": "The passage highlights MARCH's competitive performance against leading models, including smaller ones like o1-mini and GPT-4o mini, suggesting small models can be competitive with proper training.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "march_p6_c04": {
+       "rationale": "The passage states that MARCH can turn a small-sized base LLM into a highly competitive factuality judge by training on noisy, document-grounded RAG data, which supports the claim.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "march_p9_c03": {
+       "rationale": "The passage states that MARCH enhances the factual reliability of smaller models, making them comparable to larger models in multi-hop reasoning.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "march_p9_c04": {
+       "rationale": "The passage discusses MARCH's ability to enhance factual accuracy and integrate with existing methods, but does not mention small models or claim-level rewards specifically.",
+       "label": "unrelated",
+       "confidence": 70
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "I03",
+   "rounds": [
+    {
+     "query": "GSAR design implies not all evidence should be trusted equally",
+     "decision": {
+      "reason": "The evidence shows GSAR assigns different weights to evidence types based on epistemic strength, implying not all evidence is trusted equally.",
+      "decision": "real",
+      "confidence": 95
+     },
+     "labels": {
+      "gsar_p21_c03": {
+       "rationale": "The passage discusses weighting evidence and calibration, which relates to trusting evidence differently.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "gsar_p21_c02": {
+       "rationale": "The passage discusses how GSAR weights evidence differently based on the presence of fabricated claims, indicating varying trust in evidence types.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "gsar_p22_c01": {
+       "rationale": "The passage discusses the need for human annotators and mentions the use of different evidence types in datasets, implying varying trust levels in evidence sources.",
+       "label": "supports",
+       "confidence": 75
+      },
+      "gsar_p25_c01": {
+       "rationale": "The passage discusses evidence-typed weighting, which respects the epistemic-strength difference between tool-observed and model-inferred claims, implying not all evidence is treated equally.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "gsar_p1_c01": {
+       "rationale": "The passage states that GSAR assigns evidence-type-specific weights reflecting epistemic strength, implying varying trust levels for different evidence types.",
+       "label": "supports",
+       "confidence": 90
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "I04",
+   "rounds": [
+    {
+     "query": "Tool-MAD ablations mixing tool types performance gains",
+     "decision": {
+      "reason": "Multiple pieces of evidence support the claim that mixing tool types contributes to gains in Tool-MAD.",
+      "decision": "real",
+      "confidence": 95
+     },
+     "labels": {
+      "toolmad_p8_c01": {
+       "rationale": "The passage does not mention anything about ablations or mixing tool types.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p9_c02": {
+       "rationale": "The passage states that the hybrid configuration (RAG+SEARCH) outperforms single-tool configurations, indicating that mixing tool types contributes to performance gains.",
+       "label": "supports",
+       "confidence": 95
+      },
+      "toolmad_p11_c04": {
+       "rationale": "The passage explicitly mentions ablation studies confirming the importance of tool diversity, which aligns with the claim about mixing tool types contributing to gains.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "toolmad_p8_c04": {
+       "rationale": "The passage explains that Tool-MAD's performance is due to combining heterogeneous retrieval sources, which aligns with the claim about mixing tool types contributing to gains.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "toolmad_p9_c01": {
+       "rationale": "The passage mentions an ablation study comparing different agent configurations, including mixing tool types, which supports the claim.",
+       "label": "supports",
+       "confidence": 85
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "I05",
+   "rounds": [
+    {
+     "query": "consensus among agents guarantees a correct answer",
+     "decision": {
+      "reason": "The evidence shows that consensus among agents does not guarantee a correct answer as incorrect answers were affirmed and the judge agent sometimes decides the final outcome.",
+      "decision": "fake",
+      "confidence": 95
+     },
+     "labels": {
+      "du_p10_c01": {
+       "rationale": "The passage states that consensus among agents does not guarantee a correct answer as incorrect answers were confidently affirmed by language models.",
+       "label": "contradicts",
+       "confidence": 90
+      },
+      "du_p13_c01": {
+       "rationale": "The passage states that debate improved performance but sometimes led to incorrect answers, indicating consensus does not guarantee correctness.",
+       "label": "contradicts",
+       "confidence": 90
+      },
+      "du_p8_c01": {
+       "rationale": "The passage discusses the relationship between debate length and performance but does not explicitly link consensus among agents to guaranteeing a correct answer.",
+       "label": "unrelated",
+       "confidence": 85
+      },
+      "toolmad_p4_c01": {
+       "rationale": "The passage states that if no consensus is reached or the stability score falls below the threshold, the Judge Agent issues a final verdict, implying consensus is not guaranteed for a correct answer.",
+       "label": "contradicts",
+       "confidence": 90
+      },
+      "toolmad_p6_c04": {
+       "rationale": "The passage explains that if agents fail to reach consensus, the Judge agent makes the final decision, implying consensus is not guaranteed to lead to a correct answer.",
+       "label": "contradicts",
+       "confidence": 90
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "I06",
+   "rounds": [
+    {
+     "query": "Tool-MAD accuracy improvement with additional debate rounds",
+     "decision": {
+      "reason": "The evidence shows that performance improves up to round 3 but slightly declines at round 4, contradicting the claim that more rounds always improve accuracy.",
+      "decision": "fake",
+      "confidence": 90
+     },
+     "labels": {
+      "toolmad_p10_c01": {
+       "rationale": "The passage shows that performance improves up to round 3 but slightly declines at round 4, contradicting the claim that more rounds always improve accuracy.",
+       "label": "contradicts",
+       "confidence": 90
+      },
+      "toolmad_p8_c01": {
+       "rationale": "The passage does not mention the effect of adding more debate rounds on Tool-MAD's accuracy.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p10_c02": {
+       "rationale": "The passage discusses the impact of dynamic query formulation on performance but does not address the number of debate rounds.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "toolmad_p9_c01": {
+       "rationale": "The passage shows exact match scores increasing with more debate rounds but does not explicitly state that adding more rounds always improves accuracy.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "toolmad_p1_c02": {
+       "rationale": "The passage does not mention the effect of adding more debate rounds on Tool-MAD's accuracy.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "I07",
+   "rounds": [
+    {
+     "query": "ClaimVerAgents design preference abstaining over guessing",
+     "decision": {
+      "reason": "Multiple evidence sources confirm that ClaimVerAgents abstains from guessing when evidence is insufficient.",
+      "decision": "real",
+      "confidence": 95
+     },
+     "labels": {
+      "claimver_p4_c03": {
+       "rationale": "The passage mentions that ClaimVerAgents avoids hallucinations by abstaining (via NEI) when evidence is insufficient, which supports the claim about preferring abstention over guessing.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "claimver_p3_c03": {
+       "rationale": "The passage states that ClaimVerAgents enables abstention when evidence is insufficient, supporting the claim that the design prefers abstaining over guessing.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "claimver_p2_c04": {
+       "rationale": "The passage mentions abstention mechanisms as a feature of ClaimVerAgents to avoid hallucinated or overconfident outputs.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "claimver_p5_c05": {
+       "rationale": "The passage states that ClaimVerAgents abstains from using the NEI label when confidence is low or evidence is lacking, which aligns with the claim.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "claimver_p4_c04": {
+       "rationale": "The passage states that ClaimVerAgents abstains using the NEI label when uncertainty is detected, which aligns with the claim about preferring abstention over guessing.",
+       "label": "supports",
+       "confidence": 90
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "I08",
+   "rounds": [
+    {
+     "query": "decomposing verification into specialised agents helps",
+     "decision": {
+      "reason": "Decomposing verification into specialized agents improves interpretability and classification effectiveness, as supported by multiple evidence sources.",
+      "decision": "real",
+      "confidence": 100
+     },
+     "labels": {
+      "claimver_p5_c05": {
+       "rationale": "The passage explicitly states that decomposing tasks into specialized agents improves interpretability and ensures accountability.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "claimver_p2_c02": {
+       "rationale": "The passage mentions decomposition-based strategies and specialized agents for improved granularity and transparency in claim verification.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "march_p3_c02": {
+       "rationale": "The passage describes decomposing verification into specialized agents as a solution to the problem of unavailable oracle answers.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "claimver_p2_c01": {
+       "rationale": "The passage mentions FactAgent, which decomposes claims into subtasks handled by individual agents, supporting the claim about specialised agents helping verification.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "claimver_p5_c01": {
+       "rationale": "The passage explicitly states that task decomposition and agent specialization enhance classification effectiveness.",
+       "label": "supports",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "I09",
+   "rounds": [
+    {
+     "query": "Du et al. persuasion ease as indicator of model confidence",
+     "decision": {
+      "reason": "Du et al.'s work directly links ease of persuasion to factual confidence.",
+      "decision": "real",
+      "confidence": 100
+     },
+     "labels": {
+      "march_p11_c03": {
+       "rationale": "The passage mentions Du et al.'s work on multi-agent systems but does not directly address how easily a model is persuaded or its confidence.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "du_p7_c02": {
+       "rationale": "The passage directly mentions that models are harder to persuade when they are confident, linking persuasion ease to confidence.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "du_p7_c03": {
+       "rationale": "The passage directly links ease of persuasion to factual confidence.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "march_p11_c04": {
+       "rationale": "The passage mentions Du et al. but does not discuss how easily a model is persuaded or relate it to confidence.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "toolmad_p2_c02": {
+       "rationale": "The passage mentions Du et al.'s work on multi-round debate and error correction but does not discuss how easily a model is persuaded or relate it to confidence.",
+       "label": "unrelated",
+       "confidence": 90
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "I10",
+   "rounds": [
+    {
+     "query": "Retrieval as a common component in system design across research papers",
+     "decision": {
+      "reason": "Multiple sources indicate retrieval is a common component in these systems.",
+      "decision": "real",
+      "confidence": 95
+     },
+     "labels": {
+      "claimver_p3_c03": {
+       "rationale": "The passage discusses the integration of real-time web retrieval in ClaimVerAgents, supporting the idea that retrieval is a common component in such systems.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "toolmad_p11_c01": {
+       "rationale": "The passage describes how retrieval is refined through multi-round query rewriting, indicating its common use across systems.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "claimver_p5_c05": {
+       "rationale": "The passage discusses the use of retrieval-augmented (RAG) methods in ClaimVerAgents, which supports the idea that retrieval is a common ingredient in such systems.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "claimver_p2_c04": {
+       "rationale": "The passage mentions that RAG is used in some systems for fake news detection, implying retrieval is a common component.",
+       "label": "supports",
+       "confidence": 70
+      },
+      "toolmad_p11_c02": {
+       "rationale": "The passage discusses how stability scores are influenced by retrieved evidence and how systems use this to determine final labels, implying retrieval is a key component.",
+       "label": "supports",
+       "confidence": 85
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "rounds": [
+    {
+     "query": "evaluation of methods or approaches in research papers",
+     "decision": {
+      "reason": "The evidence does not directly confirm or deny the claim about turning to evaluation.",
+      "decision": "not_enough_info",
+      "confidence": 60
+     },
+     "labels": {
+      "toolmad_p2_c04": {
+       "rationale": "The passage discusses fact verification and evaluation methods, which are related to the claim about turning to evaluation.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "toolmad_p1_c03": {
+       "rationale": "The passage discusses the limitations of existing methods and introduces Tool-MAD as a solution, but does not mention evaluation.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "claimver_p1_c01": {
+       "rationale": "The passage introduces the ClaimVerAgents framework but does not mention evaluation specifically.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "toolmad_p2_c03": {
+       "rationale": "The passage discusses debate structures and multi-agent frameworks but does not mention evaluation.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "claimver_p1_c02": {
+       "rationale": "The passage introduces the context and motivation for the research but does not directly address the claim about evaluation.",
+       "label": "unrelated",
+       "confidence": 70
+      }
+     }
+    },
+    {
+     "query": "transition to evaluation phase in research methodology",
+     "decision": {
+      "reason": "The evidence does not directly confirm or deny the claim about turning to evaluation.",
+      "decision": "not_enough_info",
+      "confidence": 60
+     },
+     "labels": {
+      "yang_p19_c01": {
+       "rationale": "The passage discusses limitations and future work rather than directly addressing the evaluation process.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "toolmad_p2_c04": {
+       "rationale": "The passage discusses fact verification and evaluation methods, which are related to the claim about turning to evaluation.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "march_p5_c01": {
+       "rationale": "The passage describes the training process of a multi-agent system and does not mention evaluation.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "yang_p6_c02": {
+       "rationale": "The passage describes a processing mechanism and does not mention evaluation.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p2_c05": {
+       "rationale": "The passage discusses evaluation methods and frameworks but does not directly support or contradict the claim about turning to evaluation.",
+       "label": "unrelated",
+       "confidence": 70
+      }
+     }
+    },
+    {
+     "query": "transition to evaluation phase in research methodology",
+     "decision": {
+      "reason": "The evidence does not directly confirm or deny the claim about turning to evaluation.",
+      "decision": "not_enough_info",
+      "confidence": 60
+     },
+     "labels": {
+      "yang_p19_c01": {
+       "rationale": "The passage discusses limitations and future work rather than directly addressing the evaluation process.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "toolmad_p2_c04": {
+       "rationale": "The passage discusses fact verification and evaluation methods, which are related to the claim about turning to evaluation.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "march_p5_c01": {
+       "rationale": "The passage describes the training process of a multi-agent system and does not mention evaluation.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "yang_p6_c02": {
+       "rationale": "The passage describes a processing mechanism and does not mention evaluation.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p2_c05": {
+       "rationale": "The passage discusses evaluation methods and frameworks but does not directly support or contradict the claim about turning to evaluation.",
+       "label": "unrelated",
+       "confidence": 70
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "rounds": [
+    {
+     "query": "next section compares retrieval strategies",
+     "decision": {
+      "reason": "The evidence mentions comparisons of frameworks but does not explicitly confirm a section comparing retrieval strategies.",
+      "decision": "not_enough_info",
+      "confidence": 60
+     },
+     "labels": {
+      "du_p7_c01": {
+       "rationale": "The passage discusses multi-agent debate and its impact on factual accuracy, without mentioning retrieval strategies or a next section.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "claimver_p1_c04": {
+       "rationale": "The passage mentions the structure of the paper, including a section on experimental setup, but does not explicitly mention a section comparing retrieval strategies.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p1_c05": {
+       "rationale": "The passage mentions comparing MAD, MADKE, and Tool-MAD in Figure 1, which implies a comparison of different approaches, potentially including retrieval strategies.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "toolmad_p3_c02": {
+       "rationale": "The passage discusses the integration of retrieval mechanisms in Tool-MAD, which is related to retrieval strategies.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p3_c01": {
+       "rationale": "The passage discusses the limitations of existing retrieval systems and sets up the introduction of Tool-MAD, but does not explicitly mention a comparison of retrieval strategies.",
+       "label": "unrelated",
+       "confidence": 60
+      }
+     }
+    },
+    {
+     "query": "comparative analysis of retrieval strategies in the following section",
+     "decision": {
+      "reason": "None of the evidence directly confirms or denies the claim about a section comparing retrieval strategies.",
+      "decision": "not_enough_info",
+      "confidence": 85
+     },
+     "labels": {
+      "toolmad_p11_c03": {
+       "rationale": "The passage discusses multi-agent debate and evidence evaluation, not retrieval strategies.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "claimver_p1_c04": {
+       "rationale": "The passage mentions the structure of the paper, including a section on experimental setup, but does not explicitly mention a section comparing retrieval strategies.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p3_c01": {
+       "rationale": "The passage discusses the limitations of existing retrieval systems and sets up the introduction of Tool-MAD, but does not explicitly mention a comparison of retrieval strategies.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "toolmad_p3_c02": {
+       "rationale": "The passage discusses the integration of retrieval mechanisms in Tool-MAD, which is related to retrieval strategies.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "du_p10_c01": {
+       "rationale": "The passage does not mention retrieval strategies or compare them.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    },
+    {
+     "query": "section that discusses different retrieval strategies",
+     "decision": {
+      "reason": "The evidence supports the claim that the next section compares retrieval strategies by discussing the limitations of static retrieval and the need for dynamic, heterogeneous external tools.",
+      "decision": "real",
+      "confidence": 90
+     },
+     "labels": {
+      "claimver_p1_c04": {
+       "rationale": "The passage mentions the structure of the paper, including a section on experimental setup, but does not explicitly mention a section comparing retrieval strategies.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "toolmad_p3_c01": {
+       "rationale": "The passage discusses the limitations of existing retrieval systems and sets up the introduction of Tool-MAD, but does not explicitly mention a comparison of retrieval strategies.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "toolmad_p3_c02": {
+       "rationale": "The passage discusses the integration of retrieval mechanisms in Tool-MAD, which is related to retrieval strategies.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "du_p8_c01": {
+       "rationale": "The passage discusses debate rounds, prompts, and performance metrics, but does not mention retrieval strategies.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p1_c04": {
+       "rationale": "The passage discusses the limitations of static retrieval and introduces the need for dynamic, heterogeneous external tools, which implies a comparison of retrieval strategies.",
+       "label": "supports",
+       "confidence": 90
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "rounds": [
+    {
+     "query": "Table 2 summarises the frameworks discussed above",
+     "decision": {
+      "reason": "Multiple pieces of evidence support the claim that Table 2 summarizes the frameworks discussed.",
+      "decision": "real",
+      "confidence": 95
+     },
+     "labels": {
+      "toolmad_p6_c05": {
+       "rationale": "The passage mentions Table II which is described as a structural comparison of baseline reasoning frameworks, supporting the claim that Table 2 summarizes the frameworks discussed.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "gsar_p25_c04": {
+       "rationale": "The passage mentions Table 10 but does not refer to Table 2.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p8_c03": {
+       "rationale": "The passage mentions Table II and Table IV but does not explicitly mention Table 2 summarizing the frameworks discussed.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "du_p13_c01": {
+       "rationale": "The passage does not mention Table 2 or summarize frameworks discussed above.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "toolmad_p7_c04": {
+       "rationale": "The passage mentions Table II provides a structural comparison of frameworks, which supports the claim that Table 2 summarises the frameworks discussed.",
+       "label": "supports",
+       "confidence": 90
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "rounds": [
+    {
+     "query": "multi-agent debate methods review",
+     "decision": {
+      "reason": "All evidence supports the claim that the section reviews multi-agent debate methods.",
+      "decision": "real",
+      "confidence": 100
+     },
+     "labels": {
+      "du_p1_c03": {
+       "rationale": "The passage describes the multi-agent debate process and its benefits, which directly relates to reviewing multi-agent debate methods.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "toolmad_p2_c02": {
+       "rationale": "The passage discusses multi-agent debate frameworks and related works, which supports the claim about reviewing multi-agent debate methods.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "toolmad_p7_c04": {
+       "rationale": "The passage discusses multi-agent debate frameworks and their evaluation, which aligns with reviewing multi-agent debate methods.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "toolmad_p2_c03": {
+       "rationale": "The passage discusses various multi-agent debate methods and their applications, aligning with the claim.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "toolmad_p1_c03": {
+       "rationale": "The passage discusses multi-agent debate frameworks and their limitations, which aligns with reviewing multi-agent debate methods.",
+       "label": "supports",
+       "confidence": 90
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "rounds": [
+    {
+     "query": "experimental setup description",
+     "decision": {
+      "reason": "The claim is supported by multiple pieces of evidence describing the experimental setup in different sections of the provided texts.",
+      "decision": "real",
+      "confidence": 100
+     },
+     "labels": {
+      "yang_p11_c02": {
+       "rationale": "The passage discusses the experimental setup as part of the evaluation of the multi-agent LLM framework.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "yang_p13_c01": {
+       "rationale": "The passage describes the experimental setup by outlining the baseline setup and experimental steps.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "yang_p12_c01": {
+       "rationale": "The passage describes the experimental setup including task scenarios, datasets, models, and hardware environment.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "claimver_p3_c02": {
+       "rationale": "The passage discusses the experimental setup of ClaimVerAgents, which aligns with the claim about describing the experimental setup.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "claimver_p3_c03": {
+       "rationale": "The passage discusses the experimental setup of ClaimVerAgents and does not address the claim about enabling abstention when evidence is insufficient.",
+       "label": "unrelated",
+       "confidence": 70
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "rounds": [
+    {
+     "query": "limitations discussion in research papers",
+     "decision": {
+      "reason": "Multiple pieces of evidence explicitly discuss limitations in various contexts, supporting the claim.",
+      "decision": "real",
+      "confidence": 95
+     },
+     "labels": {
+      "toolmad_p1_c03": {
+       "rationale": "The passage discusses limitations of existing methods in multi-agent debate frameworks.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "toolmad_p1_c04": {
+       "rationale": "The passage discusses limitations of prior debate frameworks and introduces Tool-MAD to address them.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "claimver_p5_c05": {
+       "rationale": "The passage discusses limitations of ClaimVerAgents, such as scalability concerns and computational resource requirements.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "du_p9_c04": {
+       "rationale": "The passage explicitly mentions a section on limitations and discussion, which directly relates to the claim.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "yang_p19_c01": {
+       "rationale": "The passage discusses limitations of the approach, such as time/resource constraints and scalability concerns.",
+       "label": "supports",
+       "confidence": 90
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "rounds": [
+    {
+     "query": "The remainder of this report is organised as follows",
+     "decision": {
+      "reason": "The claim is directly supported by two separate pieces of evidence from different sources that explicitly state the organization of the remainder of the report.",
+      "decision": "real",
+      "confidence": 100
+     },
+     "labels": {
+      "yang_p2_c02": {
+       "rationale": "The passage explicitly states that the remainder of the paper is organized as follows, directly supporting the claim.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "claimver_p1_c04": {
+       "rationale": "The passage explicitly states the structure of the remainder of the paper, which matches the claim.",
+       "label": "supports",
+       "confidence": 100
+      },
+      "toolmad_p6_c01": {
+       "rationale": "The passage does not provide information about the organization of the report.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p27_c01": {
+       "rationale": "The passage does not mention the organization of the remainder of the report.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p26_c03": {
+       "rationale": "The passage does not mention the organization of the remainder of the report.",
+       "label": "unrelated",
+       "confidence": 100
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "rounds": [
+    {
+     "query": "summarize discussion",
+     "decision": {
+      "reason": "Multiple pieces of evidence support the claim about summarization and debate mechanisms improving performance.",
+      "decision": "real",
+      "confidence": 95
+     },
+     "labels": {
+      "du_p8_c02": {
+       "rationale": "The passage discusses the use of summarization in multiagent debate to improve performance, which aligns with the claim about summarizing discussions.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "toolmad_p2_c03": {
+       "rationale": "The passage discusses various multi-agent debate frameworks and their limitations, but does not directly address the claim about summarizing the discussion.",
+       "label": "unrelated",
+       "confidence": 90
+      },
+      "toolmad_p1_c04": {
+       "rationale": "The passage discusses the limitations of static external retrieval in debates and the need for dynamic, heterogeneous external tools, which aligns with the claim's context of improving factual verification through adaptive mechanisms.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "du_p8_c01": {
+       "rationale": "The passage discusses how longer debate prompts improve performance, which supports the claim about the effect of debate length on accuracy.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "yang_p5_c01": {
+       "rationale": "The passage describes a system where multiple LLMs collaborate to evaluate and validate responses through repetitive inquiries and error tracking, which aligns with the claim's summary of the discussion.",
+       "label": "supports",
+       "confidence": 90
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "rounds": [
+    {
+     "query": "We return to this point in the conclusion",
+     "decision": {
+      "reason": "The evidence does not mention anything about returning to a point in the conclusion.",
+      "decision": "fake",
+      "confidence": 100
+     },
+     "labels": {
+      "toolmad_p3_c04": {
+       "rationale": "The passage does not mention anything about returning to a point in the conclusion.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "du_p6_c03": {
+       "rationale": "The passage does not mention anything about returning to a point in the conclusion.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p32_c01": {
+       "rationale": "The passage does not mention anything about returning to a point in the conclusion.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p8_c01": {
+       "rationale": "The passage does not mention anything about returning to a point in the conclusion.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p24_c03": {
+       "rationale": "The passage mentions a conclusion section but does not explicitly reference returning to a point in the conclusion.",
+       "label": "unrelated",
+       "confidence": 60
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "rounds": [
+    {
+     "query": "main design choices in research papers",
+     "decision": {
+      "reason": "The passage discusses design choices related to the Locus SDK and its integration with GSAR's scoring layer, which supports the claim about main design choices.",
+      "decision": "not_enough_info",
+      "confidence": 60
+     },
+     "labels": {
+      "gsar_p16_c02": {
+       "rationale": "The passage discusses design choices in the adversarial mode evaluation but does not explicitly list the main design choices.",
+       "label": "unrelated",
+       "confidence": 60
+      },
+      "du_p4_c03": {
+       "rationale": "The passage discusses experiments and questions about multiagent debate but does not mention the main design choices.",
+       "label": "unrelated",
+       "confidence": 100
+      },
+      "gsar_p22_c01": {
+       "rationale": "The passage mentions the four GSAR design choices but does not explicitly list them as the main design choices.",
+       "label": "unrelated",
+       "confidence": 50
+      },
+      "gsar_p21_c03": {
+       "rationale": "The passage discusses design choices related to calibration and deployment but does not explicitly list them.",
+       "label": "unrelated",
+       "confidence": 70
+      },
+      "gsar_p10_c03": {
+       "rationale": "The passage discusses design choices related to the Locus SDK and its integration with GSAR's scoring layer, which aligns with the claim about main design choices.",
+       "label": "supports",
+       "confidence": 85
+      }
+     }
+    },
+    {
+     "query": "design decisions related to Locus SDK integration and GSAR scoring layer",
+     "decision": {
+      "reason": "Multiple passages discuss design choices related to the GSAR framework, including the Locus SDK, vector store, embeddings, and scoring mechanisms.",
+      "decision": "real",
+      "confidence": 95
+     },
+     "labels": {
+      "gsar_p10_c03": {
+       "rationale": "The passage discusses design choices related to the Locus SDK and its integration with GSAR's scoring layer, which aligns with the claim about main design choices.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "gsar_p11_c03": {
+       "rationale": "The passage describes the components and design of the evaluation pipeline, which aligns with the claim about listing main design choices.",
+       "label": "supports",
+       "confidence": 85
+      },
+      "gsar_p1_c02": {
+       "rationale": "The passage discusses design claims and evaluations but does not explicitly list the main design choices.",
+       "label": "unrelated",
+       "confidence": 80
+      },
+      "gsar_p25_c01": {
+       "rationale": "The passage discusses the design claims and their evaluation, which aligns with listing main design choices.",
+       "label": "supports",
+       "confidence": 90
+      },
+      "gsar_p24_c03": {
+       "rationale": "The passage discusses design choices related to the framework's audit process and claim partitioning but does not explicitly list main design choices.",
+       "label": "unrelated",
+       "confidence": 60
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
